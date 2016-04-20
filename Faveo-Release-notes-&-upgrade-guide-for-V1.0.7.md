@@ -22,10 +22,10 @@
 ### Database Update
 To update copy Updatedatabase.sql from Github Project-folder/DB/update from 1.0.6.10 to 1.0.7/Updatedatabase.sql
        
-Please take a backup backup of your database before following this step. Import this file to your existing Faveo database. 
+Please take a backup of your database before following this step. Import this file to your existing Faveo database. 
 
 ### File System update
-Please take a backup backup of your existing Faveo files before following this step. Download latest release files from Github and replace into existing Faveo folder. 
+Please take a backup of your existing Faveo files before following this step. Download latest release files from Github and replace into existing Faveo folder. 
 
 **Don’t replace these files/folder:**
 * .env file in the root directory.
