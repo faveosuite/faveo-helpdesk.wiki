@@ -20,7 +20,7 @@
 
 ## Updating from 1.0.6.10 to 1.0.7
 ### Database Update
-To update copy Updatedatabase.sql from Github Project-folder/DB/update from 1.0.6.10 to 1.0.7/Updatedatabase.sql
+To update copy Updatedatabase.sql from Github Project folder /DB/update from 1.0.6.10 to 1.0.7/Updatedatabase.sql
        
 Please take a backup of your database before following this step. Import this file to your existing Faveo database. 
 
