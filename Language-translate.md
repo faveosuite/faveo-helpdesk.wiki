@@ -1,1 +1,0 @@
-If you have translated Faveo into your native language, do share the language file with us so we can share it with other users of Faveo
