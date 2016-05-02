@@ -1,1 +1,1 @@
-Welcome to the faveo-helpdesk wiki!
+Welcome to the Faveo Helpdesk wiki!
