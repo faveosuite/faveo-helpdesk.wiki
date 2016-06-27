@@ -20,3 +20,5 @@ Incase you have already migrated from 1.0.7.4 to higher version add the key manu
 This issue doesn't occur on all the versions. You need to follow this article only if email functionality on your Faveo has stopped working after the update.
 
 **We are extremely sorry this went unnoticed. We will be following more stringent testing next time**
+
+Incase you want us to correct your copy of Faveo send us and email on support@ladybirdweb.com mention FTP and Faveo login details.
