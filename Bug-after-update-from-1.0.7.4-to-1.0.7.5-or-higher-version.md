@@ -1,4 +1,4 @@
-After you update the software from 1.0.7.4 to any of the higher version. Email functionality might not work.
+After you update Faveo from 1.0.7.4 to any of the higher version. Email functionality might not work.
 
 In Laravel by default encryption key is being saved in config>>app.php
 In the version after 1.0.7.4 we have moved this key from app.php to .env file. So that it is easy to update Faveo in the future. We missed out on making this change in the update script and release notes.
