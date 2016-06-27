@@ -6,7 +6,7 @@ In the version after 1.0.7.4 we have moved this key from app.php to .env file. S
 **Step 1:**
 
 So before you migrate from 1.0.7.4 to any new version make sure you copy the key to .env file in the format 
-APP_KEY=F70u5RfMoiq7ptPR
+_APP_KEY=F70u5RfMoiq7ptPR_
 where F70u5RfMoiq7ptPR is the key
 
 **Step 2:**
