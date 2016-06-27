@@ -18,3 +18,5 @@ After the key has been copied, enter your email address again here **Admin Panel
 Incase you have already migrated from 1.0.7.4 to higher version add the key manually to .env file and then follow step 2. 
 
 This issue doesn't occur on all the versions. You need to follow this article only if email functionality on your Faveo has stopped working after the update.
+
+**We are extremely sorry this went unnoticed. We will be following more stringent testing next time**
