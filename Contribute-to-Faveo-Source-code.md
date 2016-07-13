@@ -1,9 +1,12 @@
+# Introduction
+
 Faveo Helpdesk is an open-source project and anyone may contribute to Faveo for its improvement. We welcome contributors, regardless of skill level, gender, race, religion, or nationality. Having a diverse, vibrant community is one of the core values of the framework!
 
 The Faveo source code is managed on Github
 
 To Contribute to Faveo Helpdesk open source version, do read and follow below guidelines
 
+# Guides
 **Programming Standards:**
 
 **Code of Conduct:**
@@ -19,19 +22,19 @@ https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
 
 **Event List:** https://docs.google.com/document/d/1pXpsQKcTyX5x6H4xA8unYxd5Duw2k94xt7wevTdoF_E/
 
-**Core Development Discussion**
+# Core Development Discussion
 Discussion regarding bugs, new features, and implementation of existing features takes place in the #faveo-community-dev IRC channel (Freenode).
 
 The #faveo-community-dev IRC channel is open to all. All are welcome to join the channel either to participate or simply observe the discussions!
 
-**New Features**
+# New Features
 
 Before sending pull requests for new features, please contact us via the #faveo-community-dev IRC channel (Freenode). If the feature is found to be a good fit for the application, you are free to make a pull request. If the feature is rejected, don't give up! You are still free to turn your feature into a package which can be released to the world via Packagist.
 
 When adding new features, don't forget to add unit tests! Unit tests help ensure the stability and reliability of the framework as new features are added.
 
 
-**Bugs**
+# Bugs
 
 Via Unit Test
 
@@ -41,7 +44,7 @@ If you believe you have found a bug in the framework, but are unsure how to fix 
 
 If are unsure how to write a failing unit test for a bug, review the other unit tests included with the application. If you're still lost, you may ask for help in the #faveo-community-dev IRC channel (Freenode).
 
-**Which Branch?**
+# Which Branch?
 Development Branch: https://github.com/ladybirdweb/faveo-helpdesk/tree/faveo-dev
 
 All bug fixes should be sent to the Development branch. Bug fixes should never be sent to the master branch.
