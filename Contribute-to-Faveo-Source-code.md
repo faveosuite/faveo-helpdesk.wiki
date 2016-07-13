@@ -7,7 +7,7 @@ https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
 
 **PHP code standards tools and their usage:**
 
-**LWS PHP CODING STANDARDS: **
+**PHP CODING STANDARDS:**
 
 **Development Branch:**
 https://github.com/ladybirdweb/faveo-helpdesk/tree/faveo-dev
