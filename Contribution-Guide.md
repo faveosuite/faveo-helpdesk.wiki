@@ -13,7 +13,7 @@ To Contribute to Faveo Helpdesk open source version, do read and follow below gu
 
 **PHP code standards tools and their usage:** https://docs.google.com/document/d/1EfKx04t_wv_e5n8suZsM2MQHv5_ELDgGQ8HfmShCbXo/
 
-**PHP CODING STANDARDS:** https://docs.google.com/document/d/1wgAa8QHWHQPAKdyqu3OzFui58iY2XT5dT_ZnfLK5rdE/
+**PHP Coding Standards:** https://docs.google.com/document/d/1wgAa8QHWHQPAKdyqu3OzFui58iY2XT5dT_ZnfLK5rdE/
 
 **Plugin Creation:** https://docs.google.com/document/d/1PGcpB19Vr42rM_DrCzC3snujzEL8N9Ocy0yewfPNWqU/
 
