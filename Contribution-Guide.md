@@ -46,6 +46,4 @@ If are unsure how to write a failing unit test for a bug, review the other unit 
 # Which Branch?
 Development Branch: https://github.com/ladybirdweb/faveo-helpdesk/tree/faveo-dev
 
-All bug fixes should be sent to the Development branch. Bug fixes should never be sent to the master branch.
-
-Major new features should always be sent to the Development branch.
+All bug fixes & new features should be sent to the Development branch. 
