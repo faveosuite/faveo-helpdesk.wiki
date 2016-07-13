@@ -7,19 +7,19 @@ The Faveo source code is managed on Github
 To Contribute to Faveo Helpdesk open source version, do read and follow below guidelines
 
 # Guides
-**Programming Standards:** https://docs.google.com/document/d/1cPwRfkw5BMD9t0CLxDz-5wnPcpZGUjMT4ZR37CZn49U/
+**Programming standards:** https://docs.google.com/document/d/1cPwRfkw5BMD9t0CLxDz-5wnPcpZGUjMT4ZR37CZn49U/
 
-**Code of Conduct:** https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
+**Code of conduct:** https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
 
 **PHP code standards tools and their usage:** https://docs.google.com/document/d/1EfKx04t_wv_e5n8suZsM2MQHv5_ELDgGQ8HfmShCbXo/
 
-**PHP Coding Standards:** https://docs.google.com/document/d/1wgAa8QHWHQPAKdyqu3OzFui58iY2XT5dT_ZnfLK5rdE/
+**PHP coding standards:** https://docs.google.com/document/d/1wgAa8QHWHQPAKdyqu3OzFui58iY2XT5dT_ZnfLK5rdE/
 
-**Plugin Creation:** https://docs.google.com/document/d/1PGcpB19Vr42rM_DrCzC3snujzEL8N9Ocy0yewfPNWqU/
+**Plugin creation:** https://docs.google.com/document/d/1PGcpB19Vr42rM_DrCzC3snujzEL8N9Ocy0yewfPNWqU/
 
 **API:** https://docs.google.com/document/d/1TEUVyFSzlNRIQGHVK88rzBtYbhyk2FNb3TeekjfsXQA/
 
-**Event List:** https://docs.google.com/document/d/1pXpsQKcTyX5x6H4xA8unYxd5Duw2k94xt7wevTdoF_E/
+**Event list:** https://docs.google.com/document/d/1pXpsQKcTyX5x6H4xA8unYxd5Duw2k94xt7wevTdoF_E/
 
 # Core Development Discussion
 Discussion regarding bugs, new features, and implementation of existing features takes place in the #faveo-dev IRC channel (Freenode).
