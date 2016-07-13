@@ -26,6 +26,8 @@ Discussion regarding bugs, new features, and implementation of existing features
 
 The #faveo-dev IRC channel is open to all. All are welcome to join the channel either to participate or simply observe the discussions!
 
+**Skype Group:** https://join.skype.com/SrIvZgWiFDEN
+
 # New Features
 
 Before sending pull requests for new features, please contact us via the #faveo-dev IRC channel (Freenode). If the feature is found to be a good fit for the application, you are free to make a pull request. If the feature is rejected, don't give up! You are still free to turn your feature into a package which can be released to the world via Packagist.
