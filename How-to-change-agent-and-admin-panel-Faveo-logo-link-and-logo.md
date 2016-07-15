@@ -18,9 +18,10 @@ In this line number you will find **http://www.faveohelpdesk.com** replace this 
 
 **3.** Change Faveo logo.
 
-this file to change the logo
+Change this file to update the logo
+
 **Path:** `public\lb-faveo\media\images\logo.png`
 
-Replace this file with the same name as logo.png with your logo.
+Replace this file with your logo, keep the file name same as logo.png
 
 **PS:** These changes will be lost with every Faveo update and will have to be redone.
