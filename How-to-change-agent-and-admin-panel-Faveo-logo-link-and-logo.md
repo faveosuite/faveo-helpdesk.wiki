@@ -25,3 +25,5 @@ Change this file to update the logo
 Replace this file with your logo, keep the file name same as logo.png
 
 **PS:** These changes will be lost with every Faveo update and will have to be redone.
+
+**Version:** 1.0.7.8 Community Edition
