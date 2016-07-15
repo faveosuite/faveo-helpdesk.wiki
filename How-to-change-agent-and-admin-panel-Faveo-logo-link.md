@@ -18,6 +18,6 @@ In this line number you will find **http://www.faveohelpdesk.com** replace this 
 
 **Change this file to change the logo.**
 
-**Path:** public\lb-faveo\media\images\logo.png
+**Path:** `public\lb-faveo\media\images\logo.png`
 
 Replace this file with the same name as logo.png with your logo.
