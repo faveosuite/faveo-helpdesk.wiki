@@ -15,6 +15,8 @@ In this line number you will find **http://www.faveohelpdesk.com** replace this 
 
 In this line number you will find **http://www.faveohelpdesk.com** replace this with your custom link.
 
+**PS:** These changes will be lost with every Faveo update and will have to be redone.
+
 
 **Change this file to change the logo.**
 
