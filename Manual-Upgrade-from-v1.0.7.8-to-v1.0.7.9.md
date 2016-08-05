@@ -30,4 +30,4 @@ Here :- Root-Path\DB\update from 1.0.7.8 to 1.0.7.9
 Import it to your database.
 
 
-`**Please Note :- Take a back up of both file system and database.**`
+**Please Note :- Take a back up of both file system and database.**
