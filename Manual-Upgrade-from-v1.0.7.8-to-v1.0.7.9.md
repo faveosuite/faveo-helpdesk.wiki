@@ -1,5 +1,3 @@
-# Updating from 1.0.7.8 to 1.0.7.9
-
 ### File System update
 
 Please take a backup of your existing Faveo files before following this step. Download latest release files and replace into existing Faveo folder.
