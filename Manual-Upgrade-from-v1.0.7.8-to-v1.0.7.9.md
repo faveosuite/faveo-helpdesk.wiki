@@ -9,7 +9,7 @@ Please take a backup of your existing Faveo files before following this step. Do
 profilepic
 company
 
-      From :- Root-Path\public\lb-faveo\media 
+      From :- Root-Path\public\lb-faveo\media 
       To :- Root-Path\public\uploads\
 
 
