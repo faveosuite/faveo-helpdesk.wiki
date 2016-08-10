@@ -18,6 +18,11 @@ Copy Your custom lang folder
       From :- Old-Root-Path\resources\lang\ 
       To :- New-Root-Path\resources\lang\
 
+Copy Your old .env file to new path
+
+      From :- Old-Root-Path
+      To :- New-Root-Path
+
 
 ## Database Update
 
