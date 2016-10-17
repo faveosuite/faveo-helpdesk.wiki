@@ -1,7 +1,7 @@
 ## System older than v1.0.7.9
 If you are using an older version of **FAVEO** we recommend you to follow [these steps mentioned in wiki](https://github.com/ladybirdweb/faveo-helpdesk/wiki) as per your version.
 
-Once you've updated your system to v1.7.0.9 you can follow this article to update your **FAVEO** application.
+Once you've updated your system to v1.0.7.9 you can follow this article to update your **FAVEO** application.
 
 ## Steps for update
 > Note: **Please create and save a backup of your running application and database to use in case of failure of system update.**
