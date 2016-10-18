@@ -64,4 +64,4 @@ As notified by various users and recent crash reports we noticed that **Encrypti
 
 * Go to Admin Panel > Emails > Click on edit
 * Check and select your encryption for incoming and outgoing settings
-* Click in update to save settings
+* Click on update to save settings
