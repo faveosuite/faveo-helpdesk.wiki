@@ -57,3 +57,11 @@ Available queue drivers: Laravel supports various drivers to run queue listen
 Except **Sync** and **Database** all other drivers need other dependencies to use them in your application.
 * Select **Sync** if you don't want scheduler to schedule jobs. Listener will execute all jobs right away without waiting.
 * Select **Database** if you want to schedule jobs in database. Listener will listen for jobs in database and execute all jobs in FIFO.
+
+### Update your configured system email(s)
+As notified by various users and recent crash reports we noticed that **Encryption** for incoming settings in configured email(s) is resetting after database update. Please update your system configured mail(s)
+>Note: Do this for all configured mails
+
+* Go to Admin Panel > Emails > Click on edit
+* Check and select your encryption for incoming and outgoing settings
+* Click in update to save settings
