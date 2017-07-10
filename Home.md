@@ -1,6 +1,7 @@
 Welcome to the Faveo Helpdesk wiki!
 
 **Installation and Upgrade Guide**
+* [Manual Install](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Manual-Install)
 * [Server Requirements](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 * [Cron Job or any Job scheduler](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler)
 * [Removing Public from Faveo Help Desk](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Removing-Public-from-Faveo-Help-Desk)
