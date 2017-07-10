@@ -8,8 +8,8 @@ File system further is divided in two kind of storage
 
 Private folder content are not publicly accessible, whereas public folder content are publicly accessible.
 
-Private folder path: storage/app/private
-Public folder path: 
+**Private folder path:** storage/app/private
+**Public folder path:**  Public/Upload
 
 **Tips:**
 * Make sure private folder file permission is changed to 1024 or 0644 so its' not publicly accessible.
