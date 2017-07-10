@@ -163,23 +163,25 @@ And the code directory will look something like this:
 
 **Step 6:** It’s time to edit this file. 
 
-Search for the two Syntax mentioned below:-
+Search for the two Syntax mentioned below:
 
 **Replace:**
 
-require __DIR__.'/../bootstrap/autoload.php';
-With:-
+`require __DIR__.'/../bootstrap/autoload.php';`
 
-require __DIR__.'/code/bootstrap/autoload.php';
+**With:**
+
+`require __DIR__.'/code/bootstrap/autoload.php';`
+
 Similarly
 
 **Replace:**
 
-$app = require_once __DIR__.'/../bootstrap/app.php';
+`$app = require_once __DIR__.'/../bootstrap/app.php';`
 
 **With:**
 
-$app = require_once __DIR__.'/code/bootstrap/app.php';
+`$app = require_once __DIR__.'/code/bootstrap/app.php';`
 
 **Step 7:** Open the file “ConfigServiceProvider.php” under the code/app/Providers
 
@@ -187,19 +189,21 @@ $app = require_once __DIR__.'/code/bootstrap/app.php';
 
 **Replace:**
 
-'lfm.images_dir' => '/public/uploads/',
+`'lfm.images_dir' => '/public/uploads/',`
 
 **With:**
 
-'lfm.images_dir' => '../uploads/',
+`'lfm.images_dir' => '../uploads/',`
+
 Similarly
 
 **Replace:**
 
-'lfm.files_dir'  => '/public/uploads/',
-With:-
+`'lfm.files_dir'  => '/public/uploads/',`
 
-''lfm.files_dir'  => '../uploads/',
+**With:**
+
+`''lfm.files_dir'  => '../uploads/',`
 
 That's all, Faveo will be running now with this URL: 
 
