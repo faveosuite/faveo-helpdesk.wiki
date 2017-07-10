@@ -10,7 +10,8 @@ Depending on your host you can login to your web hosting control panel or server
 
 **Step3: Connection string change**
 
-Go to the root folder and look for example.env file. Rename example.env to .env in the root folder. Update the database connection details here. Default user name & Password to access Faveo will be
+Go to the root folder and look for example.env file. Rename example.env to .env in the root folder. If there is no example.env file then create one .env file.
+Update the database connection details here. Default admin user name & Password to access Faveo will be
 
 * Username: demo_admin
 * Password: demopass
