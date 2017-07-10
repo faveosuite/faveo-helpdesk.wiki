@@ -10,11 +10,12 @@ Once all of the above steps are complete, you can complete the installation and 
 
 **Faveo Web Installation process has following steps:**
 
-* Product Serial Key: Provide the product key and order number that you have received after purchase. Enter the product order number and product key and click on Continue. This step is only for Paid version. Community version this step is not included.
-* License Agreement: Accept the license agreement and click on Continue.
-* Environment Test: Installer will perform the system requirement test and if it spots any errors then it will not allow you to continue until all the requirements are met.
-* Database Setup: Establish the database connection by providing the database details.
-* Locale Information: Provide the system locale information and click on install.
+* **Product Serial Key:** Provide the product key and order number that you have received after purchase. Enter the product order number and product key and click on Continue. This step is only for Paid version. Community version this step is not included.
+* **License Agreement:** Accept the license agreement and click on Continue.
+* **Environment Test:** Installer will perform the system requirement test and if it spots any errors then it will not allow you to continue until all the requirements are met.
+* **Database Setup:** Establish the database connection by providing the database details.
+* **Locale Information:** Provide the system locale information and click on install.
+
 Congratulations! Faveo is installed and operational! Go to browser and open Faveo URL to login.
 
 Note that the installer performs basic configuration, required to get Faveo up and running. Further configuration is required post-install, make the system fully functional.
