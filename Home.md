@@ -3,11 +3,13 @@ Welcome to the Faveo Helpdesk wiki!
 **Installation and Upgrade Guide**
 * Manual install via CLI
 * GUI install via GUI
+* [Faveo Helpdesk Installation on Ubuntu 16.04 LTS](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS)
 
 **Administrator's guide**
 * [Faveo Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Storage)
 * Creating Your Staff Accounts
 * Managing the Organisation Website
+* [Change client side theme color](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Change-client-side-theme-color)
 
 **Release Notes**
 * [Upgrade guide to v1.9.2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Upgrade-guide-to-v1.9.2)
@@ -22,6 +24,8 @@ Welcome to the Faveo Helpdesk wiki!
 * [Bug after update from 1.0.7.4 to 1.0.7.5 or higher version](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Bug-after-update-from-1.0.7.4-to-1.0.7.5-or-higher-version)
 * [Syntax error, unexpected ‘var’(T_VAR), expecting ‘;’](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Syntax-error,-unexpected-‘var’(T_VAR),-expecting-‘;’)
 
-**Contribute**
+**Contribute & Feedback**
 * [Support the community edition](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Support-the-community-edition)
 * [Contribution Guide](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Contribution-Guide)
+* [Faveo Feedback & Customisation](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Feedback-&-Customisation)
+* [Help in language translate](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Help-in-language-translate)
