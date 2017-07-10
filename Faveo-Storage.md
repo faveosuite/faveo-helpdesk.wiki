@@ -12,7 +12,7 @@ File system is further divided in two kind of storage
 
 **Private folder path:** storage/app/private
 
-**Public folder path:**  Public/Upload
+**Public folder path:**  public/upload
 
 **Tips:**
 * To change between database to file system go to Admin Panel >> Settings >> Storage
