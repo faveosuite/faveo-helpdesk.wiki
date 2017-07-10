@@ -1,7 +1,7 @@
 **Description**
-In this document we will learn on how to remove public from Faveo HELPDESK URL.
+In this document we will learn on how to remove public from Faveo Help Desk URL.
 
-The Directory structure of Faveo contains the following files & folders:-
+**The Directory structure of Faveo contains the following files & folders:**
 
 `--app`
 
@@ -53,8 +53,7 @@ The Directory structure of Faveo contains the following files & folders:-
 
 `server.php`
 
-### Step by step instructions to remove public
- 
+### Step by step instructions to remove public 
 
 **Step 1:** Create a new folder by the name “code”.
 
@@ -65,7 +64,6 @@ The Directory structure of Faveo contains the following files & folders:-
 `public`
  
 **Step 3:** Move all the files from the “public” folder to out of the “public” folder.
-
 
 Project Directory => Code Directory =>
 The Project directory will look some what like below:-
@@ -205,14 +203,9 @@ Similarly
 
 `''lfm.files_dir'  => '../uploads/',`
 
-That's all, Faveo will be running now with this URL: 
+**That's all, Faveo will be running now with this URL: **
 
 http://www.yourwebsite.com/helpdesk
 
 Also URL in some case where you are hosting Faveo directly on the domain root or sub domain directory, will be:
-
-http://www.yourhelpdesk.com
-
-or
-
-http://helpdesk.yourwebsite.com
+http://www.yourhelpdesk.com or http://helpdesk.yourwebsite.com
