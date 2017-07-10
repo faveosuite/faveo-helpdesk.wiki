@@ -11,6 +11,7 @@ File system is further divided in two kind of storage
 * Database storage is always private
 
 **Private folder path:** storage/app/private
+
 **Public folder path:**  Public/Upload
 
 **Tips:**
