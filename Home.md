@@ -9,15 +9,16 @@ Welcome to the Faveo Helpdesk wiki!
 * [Faveo Helpdesk Installation on Ubuntu 16.04 LTS](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS)
 
 
-**Administrator's guide**
+**Administrator's Guide**
 * [Faveo File Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-File-Storage)
 * [Change client side theme color](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Change-client-side-theme-color)
 * [How to edit or change the footer in faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-edit-or-change-the-footer-in-faveo)
 * [How to change agent and admin panel Faveo logo link and logo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-change-agent-and-admin-panel-Faveo-logo-link-and-logo)
 
-**Email integration**
+**Email Integration**
 
 * [How to check if outgoing email is working](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-check-if-outgoing-email-is-working)
+* [Attaching an email address with Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Attaching-an-email-address-with-Faveo)
 
 **Release Notes**
 * [Upgrade guide to v1.9.2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Upgrade-guide-to-v1.9.2)
