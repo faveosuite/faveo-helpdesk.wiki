@@ -17,6 +17,7 @@ Copy the text under each repo by creating the corresponding file
 useradd -r www-data && usermod -G www-data www-data
 
 yum install wget sudo nano 
+
 vi /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -178,13 +179,21 @@ enabled=1
 yum update -y
 
 #Install Common Packages and PHP with Extensions
+
 #In this step we install following
+
 #PHP
+
 #Required PHP Extension
+
 #MariaDB
+
 #Git
+
 #Curl
+
 #OpenSSL
+
 yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y                                                                             
 
 systemctl stop nginx && systemctl stop php-fpm
