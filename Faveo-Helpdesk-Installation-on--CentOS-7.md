@@ -1,6 +1,6 @@
 # Introduction
 
-This document will list steps with screenshots on how to install Faveo Help Desk on a new Ubuntu server.
+This document will list steps with screenshots on how to install Faveo Help Desk on a new CentOS server.
 
 We will install following dependencies in order to make Faveo Help Desk work
 - Apache/NGINX
@@ -199,17 +199,14 @@ vi /etc/nginx/nginx.conf
 user www-data;
 worker_processes 2;
 pid /var/run/nginx.pid;
-
 events {
     worker_connections 1024;
 }
-
 http {
 
     log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
                       '$status $body_bytes_sent "$http_referer" '
                       '"$http_user_agent" "$http_x_forwarded_for"';
-
     access_log  /var/log/nginx/access.log  main;
     error_log /var/log/nginx/error.log;
     include       /etc/nginx/mime.types;
