@@ -31,5 +31,5 @@ On screen you can see migrations table created success message and seeded tables
 ![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/7.jpg)
 
 * On installation admin user will be created, id & password is displayed on screen. 
-* Finally you should give your portal URL (with www/non www and/or http/https ). You can change these setting later from Admin Panel >> Settings >> System setting
+* Finally you should give your Helpdesk URL e.g https://www.faveohelpdesk.com/support (with www/non www and/or http/https ). You can change these setting later from Admin Panel >> Settings >> System setting Please be careful with this and give correct URL, else Faveo will not work post installation.
 * For security reason you should change the password after installation. 
