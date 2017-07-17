@@ -144,6 +144,7 @@ Copy the below content into this file
 `name=Remi's RPM repository for Enterprise Linux 7 - $basearch - debuginfo`
 
 `baseurl=http://rpms.remirepo.net/enterprise/7/debug-remi/$basearch/`
+
 `enabled=0`
 
 `gpgcheck=1`
@@ -155,6 +156,7 @@ Copy the below content into this file
 `name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch - debuginfo`
 
 `baseurl=http://rpms.remirepo.net/enterprise/7/debug-php56/$basearch/`
+
 `enabled=0`
 
 `gpgcheck=1`
