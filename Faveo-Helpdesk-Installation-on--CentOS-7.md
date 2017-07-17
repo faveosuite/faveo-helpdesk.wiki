@@ -11,9 +11,9 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Cron Job
 
 ## Step 1: 
-Create a user for faveo and update all the repos. 
+# Create a user for faveo and update all the repos. 
 
-Copy the text under each repo by creating the corresponding file.
+# Copy the text under each repo by creating the corresponding file.
 
 `useradd -r www-data && usermod -G www-data www-data`
 
@@ -82,102 +82,102 @@ Copy the text under each repo by creating the corresponding file.
 
 `vi /etc/yum.repos.d/remi-php56-safe.repo`
 
-#Remi repo with php5.6 enabled
+`#Remi repo with php5.6 enabled`
 
-[remi-safe]
+`[remi-safe]`
 
-name=Safe Remi's RPM repository for Enterprise Linux 7 - $basearch
-#baseurl=http://rpms.remirepo.net/enterprise/7/safe/$basearch/
-mirrorlist=http://rpms.remirepo.net/enterprise/7/safe/mirror
-enabled=1
-gpgcheck=1
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
+`name=Safe Remi's RPM repository for Enterprise Linux 7 - $basearch`
+`#baseurl=http://rpms.remirepo.net/enterprise/7/safe/$basearch/`
+`mirrorlist=http://rpms.remirepo.net/enterprise/7/safe/mirror`
+`enabled=1`
+`gpgcheck=1`
+`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
-[remi]
+`[remi]`
 
-name=Remi's RPM repository for Enterprise Linux 7 - $basearch
-#baseurl=http://rpms.remirepo.net/enterprise/7/remi/$basearch/
-mirrorlist=http://rpms.remirepo.net/enterprise/7/remi/mirror
-enabled=1
-gpgcheck=1
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
+`name=Remi's RPM repository for Enterprise Linux 7 - $basearch`
+`#baseurl=http://rpms.remirepo.net/enterprise/7/remi/$basearch/`
+`mirrorlist=http://rpms.remirepo.net/enterprise/7/remi/mirror`
+`enabled=1`
+`gpgcheck=1`
+`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
-[remi-php56]
+`[remi-php56]`
 
-name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch
-#baseurl=http://rpms.remirepo.net/enterprise/7/php56/$basearch/
-mirrorlist=http://rpms.remirepo.net/enterprise/7/php56/mirror
-#NOTICE: common dependencies are in "remi-safe"
-enabled=1
-gpgcheck=1
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
+`name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch`
+`#baseurl=http://rpms.remirepo.net/enterprise/7/php56/$basearch/`
+`mirrorlist=http://rpms.remirepo.net/enterprise/7/php56/mirror`
+`#NOTICE: common dependencies are in "remi-safe"`
+`enabled=1`
+`gpgcheck=1`
+`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
-[remi-debuginfo]
+`[remi-debuginfo]`
 
-name=Remi's RPM repository for Enterprise Linux 7 - $basearch - debuginfo
-baseurl=http://rpms.remirepo.net/enterprise/7/debug-remi/$basearch/
-enabled=0
-gpgcheck=1
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
+`name=Remi's RPM repository for Enterprise Linux 7 - $basearch - debuginfo`
+`baseurl=http://rpms.remirepo.net/enterprise/7/debug-remi/$basearch/`
+`enabled=0`
+`gpgcheck=1`
+`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
-[remi-php56-debuginfo]
+`[remi-php56-debuginfo]`
 
-name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch - debuginfo
-baseurl=http://rpms.remirepo.net/enterprise/7/debug-php56/$basearch/
-enabled=0
-gpgcheck=1
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
+`name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch - debuginfo`
+`baseurl=http://rpms.remirepo.net/enterprise/7/debug-php56/$basearch/`
+`enabled=0`
+`gpgcheck=1`
+`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
-vi /etc/yum.repos.d/epel.repo
+`vi /etc/yum.repos.d/epel.repo`
 
-[epel]
+`[epel]`
 
-name=Extra Packages for Enterprise Linux 7 - $basearch
-#baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch
-mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-7&arch=$basearch
-failovermethod=priority
-enabled=1
-gpgcheck=1
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
+`name=Extra Packages for Enterprise Linux 7 - $basearch`
+`#baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch`
+`mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-7&arch=$basearch`
+`failovermethod=priority`
+`enabled=1`
+`gpgcheck=1`
+`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
 
-[epel-debuginfo]
+`[epel-debuginfo]`
 
-name=Extra Packages for Enterprise Linux 7 - $basearch - Debug
-#baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch/debug
-mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-debug-7&arch=$basearch
-failovermethod=priority
-enabled=0
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
-gpgcheck=1
+`name=Extra Packages for Enterprise Linux 7 - $basearch - Debug`
+`#baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch/debug`
+`mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-debug-7&arch=$basearch`
+`failovermethod=priority`
+`enabled=0`
+`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
+`gpgcheck=1`
 
-[epel-source]
+`[epel-source]`
 
-name=Extra Packages for Enterprise Linux 7 - $basearch - Source
-#baseurl=http://download.fedoraproject.org/pub/epel/7/SRPMS
-mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-source-7&arch=$basearch
-failovermethod=priority
-enabled=0
-gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
+`name=Extra Packages for Enterprise Linux 7 - $basearch - Source`
+`#baseurl=http://download.fedoraproject.org/pub/epel/7/SRPMS`
+`mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-source-7&arch=$basearch`
+`failovermethod=priority`
+`enabled=0`
+`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
 
-vi /etc/yum.repos.d/MariaDB.repo
+`vi /etc/yum.repos.d/MariaDB.repo`
 
-[mariadb]
+`[mariadb]`
 
-name=MariaDB
-baseurl=http://yum.mariadb.org/5.5/centos7-amd64
-gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
-gpgcheck=1
+`name=MariaDB`
+`baseurl=http://yum.mariadb.org/5.5/centos7-amd64`
+`gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB`
+`gpgcheck=1`
 
-vi /etc/yum.repos.d/Nginx-stable.repo
+`vi /etc/yum.repos.d/Nginx-stable.repo`
 
-[nginx]
+`[nginx]`
 
-name=nginx repo
-baseurl=http://nginx.org/packages/centos/7/$basearch/
-gpgcheck=0
-enabled=1
+`name=nginx repo`
+`baseurl=http://nginx.org/packages/centos/7/$basearch/`
+`gpgcheck=0`
+`enabled=1`
 
-yum update -y
+`yum update -y`
 
 #Install Common Packages and PHP with Extensions
 
@@ -195,162 +195,162 @@ yum update -y
 
 #OpenSSL
 
-yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y                                                                             
+`yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y`                                                                             
 
-systemctl stop nginx && systemctl stop php-fpm
+`systemctl stop nginx && systemctl stop php-fpm`
 
 #Configure Nginx
-mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back
+`mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back`
 
-vi /etc/nginx/nginx.conf
+`vi /etc/nginx/nginx.conf`
 
 #Copy the contents 
  
-user www-data;
+`user www-data;`
 
-worker_processes 2;
-pid /var/run/nginx.pid;
-events {
-    worker_connections 1024;
-}
-http {
+`worker_processes 2;`
+`pid /var/run/nginx.pid;`
+`events {`
+    `worker_connections 1024;`
+`}`
+`http {`
 
-    log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
-                      '$status $body_bytes_sent "$http_referer" '
-                      '"$http_user_agent" "$http_x_forwarded_for"';
-    access_log  /var/log/nginx/access.log  main;
-    error_log /var/log/nginx/error.log;
-    include       /etc/nginx/mime.types;
-    default_type  application/octet-stream;
-    server_tokens off;
-    gzip on;
-    gzip_disable "msie[1-6]";
-    gzip_vary on;
-    gzip_proxied any;
-    gzip_comp_level 6;
-    gzip_buffers 16 8k;
-    gzip_min_length 256;
-    gzip_types text/plain text/css application/json application/x-javascript text/xml application/xml application/xml+rss text/javascript application/vnd.ms-fontobject application/x-font-ttf font/opentype image/svg+xml image/x-icon;    
-    ignore_invalid_headers on;
-    max_ranges 1;
-    read_ahead 512K;
-    reset_timedout_connection on;
-    keepalive_timeout 600;
-    sendfile on;
-    include /etc/nginx/conf.d/*.conf;
-}
+    `log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '`
+                      `'$status $body_bytes_sent "$http_referer" '`
+                      `'"$http_user_agent" "$http_x_forwarded_for"';`
+    `access_log  /var/log/nginx/access.log  main;`
+    `error_log /var/log/nginx/error.log;`
+    `include       /etc/nginx/mime.types;`
+    `default_type  application/octet-stream;`
+    `server_tokens off;`
+    `gzip on;`
+    `gzip_disable "msie[1-6]";`
+    `gzip_vary on;`
+    `gzip_proxied any;`
+    `gzip_comp_level 6;`
+    `gzip_buffers 16 8k;`
+    `gzip_min_length 256;`
+    `gzip_types text/plain text/css application/json application/x-javascript text/xml application/xml application/xml+rss text/javascript application/vnd.ms-fontobject application/x-font-ttf font/opentype image/svg+xml image/x-icon;    `
+    `ignore_invalid_headers on;`
+    `max_ranges 1;`
+    `read_ahead 512K;`
+    `reset_timedout_connection on;`
+    `keepalive_timeout 600;`
+    `sendfile on;`
+    `include /etc/nginx/conf.d/*.conf;`
+`}`
 
-vi /etc/nginx/conf.d/faveo-helpdesk.conf
+`vi /etc/nginx/conf.d/faveo-helpdesk.conf`
 
 #Copy the contents below and edit the servername
 
-upstream faveo_php {
-    server unix://opt/faveo/run/faveo_php.socket;
-}
+`upstream faveo_php {`
+    `server unix://opt/faveo/run/faveo_php.socket;`
+`}`
 
-server {
-    listen 80;
-    listen 127.0.0.1:80;
-        # Edit the following line with the correct information.
-    server_name %(SERVERNAME)s;
-    error_log /opt/faveo/log/faveo_error_log;
-    access_log /opt/faveo/log/faveo_access_log;
-    root /opt/faveo/faveo-helpdesk/public;
-    index index.php index.html index.htm;
+`server {`
+    `listen 80;`
+    `listen 127.0.0.1:80;`
+        `# Edit the following line with the correct information.`
+    `server_name %(SERVERNAME)s;`
+    `error_log /opt/faveo/log/faveo_error_log;`
+    `access_log /opt/faveo/log/faveo_access_log;`
+    `root /opt/faveo/faveo-helpdesk/public;`
+    `index index.php index.html index.htm;`
 
-    error_page 403 404 405 500 501 502 503 504 @error;
+    `error_page 403 404 405 500 501 502 503 504 @error;`
 
-    try_files $uri $uri/ /index.php?$args;
+    `try_files $uri $uri/ /index.php?$args;`
 
-    location @error {
-        rewrite ^/(.*)$ /index.php?$1;
-    }
+    `location @error {`
+        `rewrite ^/(.*)$ /index.php?;`
+    `}`
 
-    location ~ /\. {
-        deny all;
-    }
+    `location ~ /\. {`
+        `deny all;`
+    `}`
 
-    location ~ /(artisan|composer.json|composer.lock|gulpfile.js|LICENSE|package.json|phpspec.yml|phpunit.xml|README.md|readme.txt|release-notes.txt|server.php) {
-        deny all;
-    }
+    `location ~ /(artisan|composer.json|composer.lock|gulpfile.js|LICENSE|package.json|phpspec.yml|phpunit.xml|README.md|readme.txt|release-notes.txt|server.php) {`
+        `deny all;`
+    `}`
 
-    location ~ [^/]\.php(/|$) {
-        fastcgi_split_path_info ^(.+?\.php)(/.*)$;
-        if (!-f $document_root$fastcgi_script_name) {
-            return 404;
-        }
-        include /etc/nginx/fastcgi_params;
-        fastcgi_index index.php;
-        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        fastcgi_pass faveo_php;
-    }
-}
+    `location ~ [^/]\.php(/|$) {`
+        `fastcgi_split_path_info ^(.+?\.php)(/.*)$;`
+        `if (!-f $document_root$fastcgi_script_name) {`
+            `return 404;`
+        `}`
+        `include /etc/nginx/fastcgi_params;`
+        `fastcgi_index index.php;`
+        `fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;`
+        `fastcgi_pass faveo_php;`
+    `}`
+`}`
 
-rm -rf /etc/nginx/conf.d/default.conf
+`rm -rf /etc/nginx/conf.d/default.conf`
 
-vi /etc/php-fpm.d/faveo_php.conf
+`vi /etc/php-fpm.d/faveo_php.conf`
 
 #Copy the contents below
 
-[faveo_php]
-user = www-data
-group = www-data
-listen = /opt/faveo/run/faveo_php.socket
-listen.owner = www-data
-listen.group = www-data
-pm = dynamic
-pm.max_children = 5
-pm.start_servers = 2
-pm.min_spare_servers = 1
-pm.max_spare_servers = 3
-chdir = /
+`[faveo_php]`
+`user = www-data`
+`group = www-data`
+`listen = /opt/faveo/run/faveo_php.socket`
+`listen.owner = www-data`
+`listen.group = www-data`
+`pm = dynamic`
+`pm.max_children = 5`
+`pm.start_servers = 2`
+`pm.min_spare_servers = 1`
+`pm.max_spare_servers = 3`
+`chdir = /`
 
 #Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
 
- mkdir -p /opt/faveo/log && mkdir -p /opt/faveo/run
+ `mkdir -p /opt/faveo/log && mkdir -p /opt/faveo/run`
 
- git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-helpdesk
+ `git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-helpdesk`
 
-chown -R www-data:www-data /opt/faveo 
+`chown -R www-data:www-data /opt/faveo `
 
-chmod -R 755  /opt/faveo
+`chmod -R 755  /opt/faveo`
 
-rm -rf /opt/faveo/faveo-helpdesk/example.env
+`rm -rf /opt/faveo/faveo-helpdesk/example.env`
 
 
 #Start Mysql and Create Database for faveo
 
-service mysql start
+`service mysql start`
 
-mysql_secure_installation
+`mysql_secure_installation`
 
-mysql -u root -p
+`mysql -u root -p`
 
-CREATE DATABASE faveo;
+`CREATE DATABASE faveo;`
 
-GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';
+`GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';`
 
-FLUSH PRIVILEGES;
+`FLUSH PRIVILEGES;`
 
-quit
+`quit`
 
 #Start all services
 
-service php-fpm start
+`service php-fpm start`
 
-service nginx start
+`service nginx start`
 
-service mysql start
+`service mysql start`
 
 #Install Composer by changing the directory to faveo folder
 
-curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+`curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`
 
 #Setup Cron
 
-crontab -e
+`crontab -e`
 
-* * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1
+`* * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1`
 
 
 
