@@ -10,10 +10,9 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Composer
 - Cron Job
 
-## Step 1: 
-# Create a user for faveo and update all the repos. 
+##Create a user for faveo and update all the repos. 
 
-# Copy the text under each repo by creating the corresponding file.
+##Copy the text under each repo by creating the corresponding file.
 
 `useradd -r www-data && usermod -G www-data www-data`
 
@@ -81,8 +80,6 @@ We will install following dependencies in order to make Faveo Help Desk work
 `-----END PGP PUBLIC KEY BLOCK-----`
 
 `vi /etc/yum.repos.d/remi-php56-safe.repo`
-
-`#Remi repo with php5.6 enabled`
 
 `[remi-safe]`
 
@@ -179,32 +176,30 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `yum update -y`
 
-#Install Common Packages and PHP with Extensions
+## Install Common Packages and PHP with Extensions
 
-#In this step we install following
+## In this step we install following
 
-#PHP
+-PHP and Extensions
 
-#Required PHP Extension
+-MariaDB
 
-#MariaDB
+-Git
 
-#Git
+-Curl
 
-#Curl
-
-#OpenSSL
+-Openssl
 
 `yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y`                                                                             
 
 `systemctl stop nginx && systemctl stop php-fpm`
 
-#Configure Nginx
+## Configure Nginx
 `mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back`
 
 `vi /etc/nginx/nginx.conf`
 
-#Copy the contents 
+## Copy the contents 
  
 `user www-data;`
 
@@ -242,7 +237,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `vi /etc/nginx/conf.d/faveo-helpdesk.conf`
 
-#Copy the contents below and edit the servername
+## Copy the contents below and edit the servername
 
 `upstream faveo_php {`
     `server unix://opt/faveo/run/faveo_php.socket;`
@@ -290,22 +285,33 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `vi /etc/php-fpm.d/faveo_php.conf`
 
-#Copy the contents below
+## Copy the contents below
 
 `[faveo_php]`
+
 `user = www-data`
+
 `group = www-data`
+
 `listen = /opt/faveo/run/faveo_php.socket`
+
 `listen.owner = www-data`
+
 `listen.group = www-data`
+
 `pm = dynamic`
+
 `pm.max_children = 5`
+
 `pm.start_servers = 2`
+
 `pm.min_spare_servers = 1`
+
 `pm.max_spare_servers = 3`
+
 `chdir = /`
 
-#Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
+## Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
 
  `mkdir -p /opt/faveo/log && mkdir -p /opt/faveo/run`
 
@@ -318,7 +324,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 `rm -rf /opt/faveo/faveo-helpdesk/example.env`
 
 
-#Start Mysql and Create Database for faveo
+## Start Mysql and Create Database for faveo
 
 `service mysql start`
 
@@ -334,7 +340,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `quit`
 
-#Start all services
+## Start all services
 
 `service php-fpm start`
 
@@ -342,11 +348,11 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `service mysql start`
 
-#Install Composer by changing the directory to faveo folder
+## Install Composer by changing the directory to faveo folder
 
 `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`
 
-#Setup Cron
+## Setup Cron
 
 `crontab -e`
 
