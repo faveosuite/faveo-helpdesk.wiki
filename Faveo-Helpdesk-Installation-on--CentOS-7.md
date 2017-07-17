@@ -98,45 +98,67 @@ Copy the below content into this file
 `[remi-safe]`
 
 `name=Safe Remi's RPM repository for Enterprise Linux 7 - $basearch`
+
 `#baseurl=http://rpms.remirepo.net/enterprise/7/safe/$basearch/`
+
 `mirrorlist=http://rpms.remirepo.net/enterprise/7/safe/mirror`
+
 `enabled=1`
+
 `gpgcheck=1`
+
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
 `[remi]`
 
 `name=Remi's RPM repository for Enterprise Linux 7 - $basearch`
+
 `#baseurl=http://rpms.remirepo.net/enterprise/7/remi/$basearch/`
+
 `mirrorlist=http://rpms.remirepo.net/enterprise/7/remi/mirror`
+
 `enabled=1`
+
 `gpgcheck=1`
+
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
 `[remi-php56]`
 
 `name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch`
+
 `#baseurl=http://rpms.remirepo.net/enterprise/7/php56/$basearch/`
+
 `mirrorlist=http://rpms.remirepo.net/enterprise/7/php56/mirror`
+
 `#NOTICE: common dependencies are in "remi-safe"`
+
 `enabled=1`
+
 `gpgcheck=1`
+
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
 `[remi-debuginfo]`
 
 `name=Remi's RPM repository for Enterprise Linux 7 - $basearch - debuginfo`
+
 `baseurl=http://rpms.remirepo.net/enterprise/7/debug-remi/$basearch/`
 `enabled=0`
+
 `gpgcheck=1`
+
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
 `[remi-php56-debuginfo]`
 
 `name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch - debuginfo`
+
 `baseurl=http://rpms.remirepo.net/enterprise/7/debug-php56/$basearch/`
 `enabled=0`
+
 `gpgcheck=1`
+
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
 Save the file and quit. Use command `:wq` to save and quit
@@ -152,30 +174,46 @@ Copy the below content into this file
 `[epel]`
 
 `name=Extra Packages for Enterprise Linux 7 - $basearch`
+
 `#baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch`
+
 `mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-7&arch=$basearch`
+
 `failovermethod=priority`
+
 `enabled=1`
+
 `gpgcheck=1`
+
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
 
 `[epel-debuginfo]`
 
 `name=Extra Packages for Enterprise Linux 7 - $basearch - Debug`
+
 `#baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch/debug`
+
 `mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-debug-7&arch=$basearch`
 `failovermethod=priority`
+
 `enabled=0`
+
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
+
 `gpgcheck=1`
 
 `[epel-source]`
 
 `name=Extra Packages for Enterprise Linux 7 - $basearch - Source`
+
 `#baseurl=http://download.fedoraproject.org/pub/epel/7/SRPMS`
+
 `mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-source-7&arch=$basearch`
+
 `failovermethod=priority`
+
 `enabled=0`
+
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
 
 Save the file and quit. Use command `:wq` to save and quit
@@ -189,8 +227,11 @@ Copy the below content into this file
 `[mariadb]`
 
 `name=MariaDB`
+
 `baseurl=http://yum.mariadb.org/5.5/centos7-amd64`
+
 `gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB`
+
 `gpgcheck=1`
 
 Save the file and quit. Use command `:wq` to save and quit
@@ -204,8 +245,11 @@ Copy the below content into this file
 `[nginx]`
 
 `name=nginx repo`
+
 `baseurl=http://nginx.org/packages/centos/7/$basearch/`
+
 `gpgcheck=0`
+
 `enabled=1`
 
 Save the file and quit. Use command `:wq` to save and quit
@@ -413,10 +457,12 @@ Save the file and quit. Use command `:wq` to save and quit
 `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`
 
 ## Setup Cron
+Path can vary according to your server.
+This cron is set for every 1 minute fetching.
 
 `crontab -e`
 
-`* * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1`
+`* * * * * php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1`
 
 ## Install Faveo
 Now you can install Faveo via GUI Wizard or CLI.
