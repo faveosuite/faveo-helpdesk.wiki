@@ -2,16 +2,33 @@
 The initial command to install faveo using CLI
 `php artisan install:faveo `
 
-**PS:** In pro installation you will need serial key and order number but in community this is not required
+![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/1.jpg)
 
 It shows your current php environment with loaded extensions
 
+![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/2.jpg)
+
+![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/3.jpg)
+
+In pro installation you will need serial key and order number but in community this is not required
+
+![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/3.jpg)
+
+Fill in the database details
+
+![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/4.jpg)
 
 ## Step 2
 Once faveo has completed the initial checking, you can run command for Migrating and seeding database. 
 `php artisan install:db` 
 
+![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/5.jpg)
+
+![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/6.jpg)
+
 On screen you can see migrations table created success message and seeded tables success message.
+
+![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/7.jpg)
 
 * On installation admin user will be created, id & password is displayed on screen. 
 * Finally you should give your portal URL (with www/non www and/or http/https ). You can change these setting later from Admin Panel >> Settings >> System setting
