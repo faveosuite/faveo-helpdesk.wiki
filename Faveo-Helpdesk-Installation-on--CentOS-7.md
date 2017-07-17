@@ -10,9 +10,9 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Composer
 - Cron Job
 
-##Create a user for faveo and update all the repos. 
+## Create a user for faveo and update all the repos. 
 
-##Copy the text under each repo by creating the corresponding file.
+Copy the text under each repo by creating the corresponding file.
 
 `useradd -r www-data && usermod -G www-data www-data`
 
@@ -178,7 +178,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ## Install Common Packages and PHP with Extensions
 
-## In this step we install following
+**In this step we install following**
 
 -PHP and Extensions
 
@@ -199,7 +199,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `vi /etc/nginx/nginx.conf`
 
-## Copy the contents 
+**Copy the contents **
  
 `user www-data;`
 
