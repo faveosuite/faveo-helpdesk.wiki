@@ -14,6 +14,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 useradd -r www-data && usermod -G www-data www-data
 yum install wget sudo nano 
 vi /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
+
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Version: GnuPG v1.4.11 (GNU/Linux)
 
@@ -45,6 +46,7 @@ RjsC7FDbL017qxS+ZVA/HGkyfiu4cpgV8VUnbql5eAZ+1Ll6Dw==
 -----END PGP PUBLIC KEY BLOCK-----
 
  vi /etc/pki/rpm-gpg/RPM-GPG-KEY-remi
+
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 Version: GnuPG v1.4.7 (GNU/Linux)
 
@@ -71,6 +73,7 @@ gC5ns/82kSprzBOU0BNwUeXZAJ0cvNmY7rvbyiJydyLsSxh/la6HKw==
 -----END PGP PUBLIC KEY BLOCK-----
 
  vi /etc/yum.repos.d/remi-php56-safe.repo
+
 # Remi repo with php5.6 enabled
 
 [remi-safe]
@@ -113,6 +116,7 @@ gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
 
 vi /etc/yum.repos.d/epel.repo
+
 [epel]
 name=Extra Packages for Enterprise Linux 7 - $basearch
 #baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch
@@ -121,8 +125,6 @@ failovermethod=priority
 enabled=1
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
-
-
 
 [epel-debuginfo]
 name=Extra Packages for Enterprise Linux 7 - $basearch - Debug
@@ -142,6 +144,7 @@ enabled=0
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 
 vi /etc/yum.repos.d/MariaDB.repo
+
 [mariadb]
 name=MariaDB
 baseurl=http://yum.mariadb.org/5.5/centos7-amd64
@@ -149,6 +152,7 @@ gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
 gpgcheck=1
 
 vi /etc/yum.repos.d/Nginx-stable.repo
+
 [nginx]
 name=nginx repo
 baseurl=http://nginx.org/packages/centos/7/$basearch/
