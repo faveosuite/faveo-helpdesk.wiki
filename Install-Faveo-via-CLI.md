@@ -1,5 +1,5 @@
 ## Step 1 
-The initial command to install faveo using CLI
+The initial command to install faveo using CLI is
 `php artisan install:faveo `
 
 ![CLI Install](http://www.faveohelpdesk.com/user-manual/images/cli-install/1.jpg)
