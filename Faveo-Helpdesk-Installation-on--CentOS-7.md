@@ -218,15 +218,11 @@ Save the file and quit. Use command `:wq` to save and quit
 
 **In this step we install following**
 
--PHP and Extensions
-
--MariaDB
-
--Git
-
--Curl
-
--Openssl
+- PHP and Extensions
+- MariaDB
+- Git
+- Curl
+- Openssl
 
 ### Start Installation
 
@@ -235,6 +231,9 @@ Save the file and quit. Use command `:wq` to save and quit
 `systemctl stop nginx && systemctl stop php-fpm`
 
 ## Configure Nginx
+
+Create copy of Nginx config file
+
 `mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back`
 
 `vi /etc/nginx/nginx.conf`
@@ -290,12 +289,19 @@ Copy the below content into this file
 
 `server {`
     `listen 80;`
+
     `listen 127.0.0.1:80;`
+
         `# Edit the following line with the correct information.`
-    `server_name %(**SERVERNAME**)s;`
+
+    `server_name SERVERNAME;`
+
     `error_log /opt/faveo/log/faveo_error_log;`
+
     `access_log /opt/faveo/log/faveo_access_log;`
+
     `root /opt/faveo/faveo-helpdesk/public;`
+
     `index index.php index.html index.htm;`
 
     `error_page 403 404 405 500 501 502 503 504 @error;`
