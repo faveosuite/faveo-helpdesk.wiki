@@ -10,12 +10,15 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Composer
 - Cron Job
 
+We are using vi editor throughout to open and edit file, you can use nano editor also
+
 ## Create a user for faveo and update all the repos. 
 
+We will create web user in this step
 
 `useradd -r www-data && usermod -G www-data www-data`
 
-`yum install wget sudo nano` 
+## Create EPEL keys
 
 `vi /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
 
@@ -86,6 +89,8 @@ Copy the below content into this file
 
 Save the file and quit. Use command `:wq` to save and quit
 
+## Creating PHP Repo
+
 `vi /etc/yum.repos.d/remi-php56-safe.repo`
 
 Copy the below content into this file
@@ -136,6 +141,10 @@ Copy the below content into this file
 
 Save the file and quit. Use command `:wq` to save and quit
 
+## Creating EPEL Repo
+
+epel-release' package includes gpg keys for package signing and repository information
+
 `vi /etc/yum.repos.d/epel.repo`
 
 Copy the below content into this file
@@ -171,6 +180,8 @@ Copy the below content into this file
 
 Save the file and quit. Use command `:wq` to save and quit
 
+## Creating MariaDB Repo
+
 `vi /etc/yum.repos.d/MariaDB.repo`
 
 Copy the below content into this file
@@ -183,6 +194,8 @@ Copy the below content into this file
 `gpgcheck=1`
 
 Save the file and quit. Use command `:wq` to save and quit
+
+## Creating Nginx Repo
 
 `vi /etc/yum.repos.d/Nginx-stable.repo`
 
