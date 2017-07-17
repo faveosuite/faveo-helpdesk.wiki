@@ -178,21 +178,21 @@ enabled=1
 
 yum update -y
 
-# Install Common Packages and PHP with Extensions
+#Install Common Packages and PHP with Extensions
 
-# In this step we install following
+#In this step we install following
 
-# PHP
+#PHP
 
-# Required PHP Extension
+#Required PHP Extension
 
-# MariaDB
+#MariaDB
 
-# Git
+#Git
 
-# Curl
+#Curl
 
-# OpenSSL
+#OpenSSL
 
 yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y                                                                             
 
