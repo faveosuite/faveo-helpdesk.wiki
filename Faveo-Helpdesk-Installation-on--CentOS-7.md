@@ -12,13 +12,14 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ## Create a user for faveo and update all the repos. 
 
-Copy the text under each repo by creating the corresponding file.
 
 `useradd -r www-data && usermod -G www-data www-data`
 
 `yum install wget sudo nano` 
 
 `vi /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
+
+Copy the below content into this file
 
 `-----BEGIN PGP PUBLIC KEY BLOCK-----`
 
@@ -51,7 +52,11 @@ Copy the text under each repo by creating the corresponding file.
 
 `-----END PGP PUBLIC KEY BLOCK-----`
 
+Save the file and quit. Use command `:wq` to save and quit
+
 ` vi /etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
+
+Copy the below content into this file
 
 `-----BEGIN PGP PUBLIC KEY BLOCK-----`
 
@@ -79,7 +84,11 @@ Copy the text under each repo by creating the corresponding file.
 
 `-----END PGP PUBLIC KEY BLOCK-----`
 
+Save the file and quit. Use command `:wq` to save and quit
+
 `vi /etc/yum.repos.d/remi-php56-safe.repo`
+
+Copy the below content into this file
 
 `[remi-safe]`
 
@@ -125,7 +134,11 @@ Copy the text under each repo by creating the corresponding file.
 `gpgcheck=1`
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi`
 
+Save the file and quit. Use command `:wq` to save and quit
+
 `vi /etc/yum.repos.d/epel.repo`
+
+Copy the below content into this file
 
 `[epel]`
 
@@ -156,7 +169,11 @@ Copy the text under each repo by creating the corresponding file.
 `enabled=0`
 `gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7`
 
+Save the file and quit. Use command `:wq` to save and quit
+
 `vi /etc/yum.repos.d/MariaDB.repo`
+
+Copy the below content into this file
 
 `[mariadb]`
 
@@ -165,7 +182,11 @@ Copy the text under each repo by creating the corresponding file.
 `gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB`
 `gpgcheck=1`
 
+Save the file and quit. Use command `:wq` to save and quit
+
 `vi /etc/yum.repos.d/Nginx-stable.repo`
+
+Copy the below content into this file
 
 `[nginx]`
 
@@ -173,6 +194,10 @@ Copy the text under each repo by creating the corresponding file.
 `baseurl=http://nginx.org/packages/centos/7/$basearch/`
 `gpgcheck=0`
 `enabled=1`
+
+Save the file and quit. Use command `:wq` to save and quit
+
+## Download and keep the packages ready for installtion
 
 `yum update -y`
 
@@ -190,6 +215,8 @@ Copy the text under each repo by creating the corresponding file.
 
 -Openssl
 
+### Start Installation
+
 `yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y`                                                                             
 
 `systemctl stop nginx && systemctl stop php-fpm`
@@ -199,7 +226,7 @@ Copy the text under each repo by creating the corresponding file.
 
 `vi /etc/nginx/nginx.conf`
 
-**Copy the contents **
+Copy the below content into this file
  
 `user www-data;`
 
@@ -235,9 +262,14 @@ Copy the text under each repo by creating the corresponding file.
     `include /etc/nginx/conf.d/*.conf;`
 `}`
 
+Save the file and quit. Use command `:wq` to save and quit
+
+## Edit domain
+Put your domain name or IP address in this file and replace SERVERNAME
+ 
 `vi /etc/nginx/conf.d/faveo-helpdesk.conf`
 
-## Copy the contents below and edit the servername
+Copy the below content into this file
 
 `upstream faveo_php {`
     `server unix://opt/faveo/run/faveo_php.socket;`
@@ -247,7 +279,7 @@ Copy the text under each repo by creating the corresponding file.
     `listen 80;`
     `listen 127.0.0.1:80;`
         `# Edit the following line with the correct information.`
-    `server_name %(SERVERNAME)s;`
+    `server_name %(**SERVERNAME**)s;`
     `error_log /opt/faveo/log/faveo_error_log;`
     `access_log /opt/faveo/log/faveo_access_log;`
     `root /opt/faveo/faveo-helpdesk/public;`
@@ -281,11 +313,16 @@ Copy the text under each repo by creating the corresponding file.
     `}`
 `}`
 
+Save the file and quit. Use command `:wq` to save and quit
+
+Remove default config file
 `rm -rf /etc/nginx/conf.d/default.conf`
+
+## Create config file for PHP FPM
 
 `vi /etc/php-fpm.d/faveo_php.conf`
 
-## Copy the contents below
+Copy the below content into this file
 
 `[faveo_php]`
 
@@ -310,6 +347,9 @@ Copy the text under each repo by creating the corresponding file.
 `pm.max_spare_servers = 3`
 
 `chdir = /`
+
+Save the file and quit. Use command `:wq` to save and quit
+
 
 ## Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
 
@@ -357,9 +397,6 @@ Copy the text under each repo by creating the corresponding file.
 `crontab -e`
 
 `* * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1`
-
-
-
 
 
 
