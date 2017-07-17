@@ -316,6 +316,7 @@ Copy the below content into this file
 Save the file and quit. Use command `:wq` to save and quit
 
 Remove default config file
+
 `rm -rf /etc/nginx/conf.d/default.conf`
 
 ## Create config file for PHP FPM
@@ -398,5 +399,6 @@ Save the file and quit. Use command `:wq` to save and quit
 
 `* * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1`
 
-
-
+## Install Faveo
+Now you can install Faveo via GUI Wizard or CLI.
+You can access Faveo url in the browser
