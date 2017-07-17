@@ -206,6 +206,7 @@ vi /etc/nginx/nginx.conf
 #Copy the contents 
  
 user www-data;
+
 worker_processes 2;
 pid /var/run/nginx.pid;
 events {
