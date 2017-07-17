@@ -2,6 +2,8 @@
 The initial command to install faveo using CLI
 `php artisan install:faveo `
 
+**PS:** In pro installation you will need serial key and order number but in community this is not required
+
 It shows your current php environment with loaded extensions
 
 
