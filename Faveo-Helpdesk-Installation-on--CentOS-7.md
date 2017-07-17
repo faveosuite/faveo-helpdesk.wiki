@@ -9,13 +9,18 @@ We will install following dependencies in order to make Faveo Help Desk work
 - MySQL/MariaDB
 - Composer
 - Cron Job
-#Create a user for faveo and update all the repos
-#Copy the text under each repo by creating the corresponding file
+
+Create a user for faveo and update all the repos 
+
+Copy the text under each repo by creating the corresponding file
+
 useradd -r www-data && usermod -G www-data www-data
+
 yum install wget sudo nano 
 vi /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 
 -----BEGIN PGP PUBLIC KEY BLOCK-----
+
 Version: GnuPG v1.4.11 (GNU/Linux)
 
 mQINBFKuaIQBEAC1UphXwMqCAarPUH/ZsOFslabeTVO2pDk5YnO96f+rgZB7xArB
@@ -41,13 +46,14 @@ VoPubgQdtJZJkVZAkaHrMu8AytwT62Q4eNqmJI1aWbZQNI5jWYqc6RKuCK6/F99q
 thFT9gJO17+yRuL6Uv2/vgzVR1RGdwVLKwlUjGPAjYflpCQwWMAASxiv9uPyYPHc
 ErSrbRG0wjIfAR3vus1OSOx3xZHZpXFfmQTsDP7zVROLzV98R3JwFAxJ4/xqeON4
 vCPFU6OsT3lWQ8w7il5ohY95wmujfr6lk89kEzJdOTzcn7DBbUru33CQMGKZ3Evt
-RjsC7FDbL017qxS+ZVA/HGkyfiu4cpgV8VUnbql5eAZ+1Ll6Dw==
-=hdPa
+RjsC7FDbL017qxS+ZVA/HGkyfiu4cpgV8VUnbql5eAZ+1Ll6Dw===hdPa
+
 -----END PGP PUBLIC KEY BLOCK-----
 
  vi /etc/pki/rpm-gpg/RPM-GPG-KEY-remi
 
 -----BEGIN PGP PUBLIC KEY BLOCK-----
+
 Version: GnuPG v1.4.7 (GNU/Linux)
 
 mQGiBEJny1wRBACRnbQgZ6qLmJSuGvi/EwrRL6aW610BbdpLQRL3dnwy5wI5t9T3
@@ -68,8 +74,8 @@ o+HVmEITYi6s+Csrs+saYUcjhu9zhyBfAAMFA/9Rmfj9/URdHfD1u0RXuvFCaeOw
 CYfH2/nvkx+bAcSIcbVm+tShA66ybdZ/gNnkFQKyGD9O8unSXqiELGcP8pcHTHsv
 JzdD1k8DhdFNhux/WPRwbo/es6QcpIPa2JPjBCzfOTn9GXVdT4pn5tLG2gHayudK
 8Sj1OI2vqGLMQzhxw4hJBBgRAgAJBQJCZ8tdAhsMAAoJEABOb0cA+X9WcSAAn11i
-gC5ns/82kSprzBOU0BNwUeXZAJ0cvNmY7rvbyiJydyLsSxh/la6HKw==
-=6Rbg
+gC5ns/82kSprzBOU0BNwUeXZAJ0cvNmY7rvbyiJydyLsSxh/la6HKw===6Rbg
+
 -----END PGP PUBLIC KEY BLOCK-----
 
  vi /etc/yum.repos.d/remi-php56-safe.repo
@@ -77,6 +83,7 @@ gC5ns/82kSprzBOU0BNwUeXZAJ0cvNmY7rvbyiJydyLsSxh/la6HKw==
 # Remi repo with php5.6 enabled
 
 [remi-safe]
+
 name=Safe Remi's RPM repository for Enterprise Linux 7 - $basearch
 #baseurl=http://rpms.remirepo.net/enterprise/7/safe/$basearch/
 mirrorlist=http://rpms.remirepo.net/enterprise/7/safe/mirror
@@ -85,6 +92,7 @@ gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
 
 [remi]
+
 name=Remi's RPM repository for Enterprise Linux 7 - $basearch
 #baseurl=http://rpms.remirepo.net/enterprise/7/remi/$basearch/
 mirrorlist=http://rpms.remirepo.net/enterprise/7/remi/mirror
@@ -93,6 +101,7 @@ gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
 
 [remi-php56]
+
 name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch
 #baseurl=http://rpms.remirepo.net/enterprise/7/php56/$basearch/
 mirrorlist=http://rpms.remirepo.net/enterprise/7/php56/mirror
@@ -102,6 +111,7 @@ gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
 
 [remi-debuginfo]
+
 name=Remi's RPM repository for Enterprise Linux 7 - $basearch - debuginfo
 baseurl=http://rpms.remirepo.net/enterprise/7/debug-remi/$basearch/
 enabled=0
@@ -109,6 +119,7 @@ gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
 
 [remi-php56-debuginfo]
+
 name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch - debuginfo
 baseurl=http://rpms.remirepo.net/enterprise/7/debug-php56/$basearch/
 enabled=0
@@ -118,6 +129,7 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
 vi /etc/yum.repos.d/epel.repo
 
 [epel]
+
 name=Extra Packages for Enterprise Linux 7 - $basearch
 #baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch
 mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-7&arch=$basearch
@@ -127,6 +139,7 @@ gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 
 [epel-debuginfo]
+
 name=Extra Packages for Enterprise Linux 7 - $basearch - Debug
 #baseurl=http://download.fedoraproject.org/pub/epel/7/$basearch/debug
 mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-debug-7&arch=$basearch
@@ -136,6 +149,7 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 gpgcheck=1
 
 [epel-source]
+
 name=Extra Packages for Enterprise Linux 7 - $basearch - Source
 #baseurl=http://download.fedoraproject.org/pub/epel/7/SRPMS
 mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-source-7&arch=$basearch
@@ -146,6 +160,7 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7
 vi /etc/yum.repos.d/MariaDB.repo
 
 [mariadb]
+
 name=MariaDB
 baseurl=http://yum.mariadb.org/5.5/centos7-amd64
 gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
@@ -154,6 +169,7 @@ gpgcheck=1
 vi /etc/yum.repos.d/Nginx-stable.repo
 
 [nginx]
+
 name=nginx repo
 baseurl=http://nginx.org/packages/centos/7/$basearch/
 gpgcheck=0
@@ -169,12 +185,17 @@ yum update -y
 #Git
 #Curl
 #OpenSSL
-yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json                                                                                        php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y                                                                             
+yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y                                                                             
+
 systemctl stop nginx && systemctl stop php-fpm
+
 #Configure Nginx
 mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back
+
 vi /etc/nginx/nginx.conf
-#Copy the contents below 
+
+#Copy the contents 
+ 
 user www-data;
 worker_processes 2;
 pid /var/run/nginx.pid;
@@ -212,7 +233,9 @@ http {
 }
 
 vi /etc/nginx/conf.d/faveo-helpdesk.conf
+
 #Copy the contents below and edit the servername
+
 upstream faveo_php {
     server unix://opt/faveo/run/faveo_php.socket;
 }
@@ -256,8 +279,11 @@ server {
 }
 
 rm -rf /etc/nginx/conf.d/default.conf
+
 vi /etc/php-fpm.d/faveo_php.conf
+
 #Copy the contents below
+
 [faveo_php]
 user = www-data
 group = www-data
@@ -272,31 +298,50 @@ pm.max_spare_servers = 3
 chdir = /
 
 #Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
+
  mkdir -p /opt/faveo/log && mkdir -p /opt/faveo/run
+
  git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-helpdesk
+
 chown -R www-data:www-data /opt/faveo 
+
 chmod -R 755  /opt/faveo
+
 rm -rf /opt/faveo/faveo-helpdesk/example.env
 
+
 #Start Mysql and Create Database for faveo
+
 service mysql start
+
 mysql_secure_installation
+
 mysql -u root -p
+
 CREATE DATABASE faveo;
+
 GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';
+
 FLUSH PRIVILEGES;
+
 quit
 
 #Start all services
+
 service php-fpm start
+
 service nginx start
+
 service mysql start
 
 #Install Composer by changing the directory to faveo folder
+
 curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
 
 #Setup Cron
+
 crontab -e
+
 * * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1
 
 
