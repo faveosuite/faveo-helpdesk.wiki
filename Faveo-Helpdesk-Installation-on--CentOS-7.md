@@ -78,7 +78,7 @@ gC5ns/82kSprzBOU0BNwUeXZAJ0cvNmY7rvbyiJydyLsSxh/la6HKw===6Rbg
 
 -----END PGP PUBLIC KEY BLOCK-----
 
- vi /etc/yum.repos.d/remi-php56-safe.repo
+vi /etc/yum.repos.d/remi-php56-safe.repo
 
 # Remi repo with php5.6 enabled
 
@@ -105,7 +105,7 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
 name=Remi's PHP 5.6 RPM repository for Enterprise Linux 7 - $basearch
 #baseurl=http://rpms.remirepo.net/enterprise/7/php56/$basearch/
 mirrorlist=http://rpms.remirepo.net/enterprise/7/php56/mirror
-# NOTICE: common dependencies are in "remi-safe"
+#NOTICE: common dependencies are in "remi-safe"
 enabled=1
 gpgcheck=1
 gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-remi
