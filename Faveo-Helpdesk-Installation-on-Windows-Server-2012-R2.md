@@ -35,13 +35,13 @@ Select the Server Roles
 
 - Web Server(IIS)
 
+![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/1.jpg)
+
 Select the Features
 
 - .NET Framework 3.5 (Full package)
 
 - .NET Framework 4.5 (Full Package)
-
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/1.jpg)
 
 ![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/2.jpg)
 
