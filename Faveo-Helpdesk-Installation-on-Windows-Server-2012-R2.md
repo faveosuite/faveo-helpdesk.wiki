@@ -18,14 +18,14 @@ We will install following dependencies in order to make Faveo Help Desk work
 # Prepare your Server for Faveo Installation
 
 
-1.	Download & install Web platform installer. 
+**1. Download & install Web platform installer**
 
 To make the installation easy and smooth , we will be using Web platform Installer . It is a special tool provided by Microsoft for quick installation of most of your requirement. You can download it from following link 
 
 `https://www.microsoft.com/web/downloads/platform.aspx`
 
 
-2.      Install IIS server.
+**2. Install IIS server**
 
 To install IIS, open windows manager and go to Manage button on top. Click add/remover role and select IIS in server Roles and click next..
 
@@ -46,7 +46,7 @@ Click Next and confirm the settings. It will get the IIS installed on the server
 `http://localhost`
 
 
-3.      Installation of Packages
+**3. Installation of Packages**
 
 Open the Web Platform Installer and search the following Extensions to add
 
@@ -63,7 +63,7 @@ Click on install. It will ask you to set password for mysql ‘root’ user. Ent
 The installation should take few minutes to complete
 
 
-4.      Create Database
+**4. Create Database**
 
 Now we need to create a database to be used for Faveo installation. You can use any mysql interface to perform mysql operation. For this tutorial, we will be using Heidi SQL which is freely available and easy to use. Download and Install Heidi SQL from web.
 
@@ -72,14 +72,14 @@ After installation , open the heidi sql and login to Databse with username and p
 Once logged in create a database in the name of 'faveo'.
 
 
-5.      Installation of Faveo
+**5. Installation of Faveo**
 
 You need to download Faveo Helpdesk from faveo billing account or from from github community . Extract the faveo content to some folder. 
 
 Copy the Faveo folder to `c:/inetpub/wwwroot/ `
 
 
-6.      Import Demo Database for MySQL
+**6. Import Demo Database for MySQL**
 
 Now we need to import demo database to our mysql database which we just created. 
 
@@ -88,7 +88,7 @@ Open up the Heidi Sql and go to File -> load SQL
 Select demodatabase.sql from DB folder in /faveo/DB/ and execute the sql script by pressing play button.
 
 
-7.      Configure .env file for MySQL
+**7. Configure .env file for MySQL**
 
 Remove the example.env file from the Faveo folder and Create a new file say '.env'
 
@@ -132,7 +132,7 @@ Copy the Contents Below and change the 'DB_PASSWORD' to your specified password 
 `QUEUE_DRIVER=sync`
 
  
-`8.      Configure web.config file for IIS`
+**8. Configure web.config file for IIS**
 
 `Copy the Contents Below and save the file under /faveo/public/ path as web.config.`
 
@@ -171,7 +171,7 @@ Copy the Contents Below and change the 'DB_PASSWORD' to your specified password 
 `</configuration>`
 
 
-9.      Give Permissions to the Faveo folder
+**9. Give Permissions to the Faveo folder**
 
 We need to give full write permission to following folders 
 
@@ -186,8 +186,8 @@ To give the full write permission right click the folder and go to **properties 
 `- IIS_USERS`
 
 
-10.      Configure IIS Hosting
-
+**10. Configure IIS Hosting**
+ 
 Open IIS and go to default website.
 
 Click on Basic Setting on the right pane. And set the path of root folder to following 
@@ -201,7 +201,7 @@ Go to Bindings option on right pane and select “HTTP” and edit the hostname 
 Now you can open the browser and enter the IP or Domain Name to open the Faveo
 
 
-11.      Cron Job(Task Scheduler
+**11. Cron Job(Task Scheduler**
 
 To Setup Schedule task for Faveo. Open Task scheduler on server and follow this steps
 
