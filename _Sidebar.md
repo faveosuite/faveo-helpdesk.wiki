@@ -9,6 +9,8 @@
 * [Faveo Helpdesk Installation on CentOS 7](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--CentOS-7)
 * [Faveo Helpdesk Installation on Debian 8](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--Debian-8)
 
+* [Faveo Helpdesk Installation on Windows Server 2012](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Windows-Server-2012-R2)
+
 **Administrator's Guide**
 * [Faveo File Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-File-Storage)
 * [Change client side theme color](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Change-client-side-theme-color)
