@@ -221,6 +221,8 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ## Install Composer
 
+#Change the directory to faveo
+
 `composer install --no-dev -o`
 
 `/etc/init.d/nginx restart`
