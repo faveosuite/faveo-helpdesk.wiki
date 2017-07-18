@@ -449,6 +449,10 @@ Save the file and quit. Use command `:wq` to save and quit
 
 ## Start all services
 
+`setenforce 0`
+
+`iptables -F`
+
 `service php-fpm start`
 
 `service nginx start`
@@ -468,5 +472,9 @@ This cron is set for every 1 minute fetching.
 `* * * * * php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1`
 
 ## Install Faveo
+
 Now you can install Faveo via GUI Wizard or CLI.
+
 You can access Faveo url in the browser
+
+Please make note of that you have reset the firewall and iptables to your specifications
