@@ -6,23 +6,16 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Web Platform Installer
 
 - PHP 5.6 Manager for IIS
-
 - PHP 5.6 
-
 - MySQL Server
-
 - UrlRewrite
-
 - Cron Job(Task Scheduler)
 
 # Prepare your Server for Faveo Installation
 
-
 **1. Download & install Web platform installer**
 
-To make the installation easy and smooth , we will be using Web platform Installer . It is a special tool provided by Microsoft for quick installation of most of your requirement. You can download it from following link 
-
-`https://www.microsoft.com/web/downloads/platform.aspx`
+To make the installation easy and smooth , we will be using Web platform Installer . It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link [https://www.microsoft.com/web/downloads/platform.aspx](https://www.microsoft.com/web/downloads/platform.aspx)
 
 
 **2. Install IIS server**
@@ -32,7 +25,6 @@ To install IIS, open windows manager and go to Manage button on top. Click add/r
 Select the Server Roles
 
 - File and Storage Services
-
 - Web Server(IIS)
 
 ![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/1.jpg)
@@ -40,13 +32,12 @@ Select the Server Roles
 Select the Features
 
 - .NET Framework 3.5 (Full package)
-
 - .NET Framework 4.5 (Full Package)
 
 ![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/2.jpg)
 
 
-Click Next and confirm the settings. It will get the IIS installed on the server. To verify the installation , you can type the following url in the browser 
+Click Next and confirm the settings. It will get the IIS installed on the server. To verify the installation, you can type the following url in the browser 
 
 `http://localhost`
 
@@ -56,15 +47,11 @@ Click Next and confirm the settings. It will get the IIS installed on the server
 Open the Web Platform Installer and search the following Extensions to add
 
 - PHP 5.6
- 
 - PHP Manager for IIS
-
 - URLRewrite
-
 - MySQL for Windows 5.5
 
 ![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/3.jpg)
-
 
 Click on install. It will ask you to set password for mysql ‘root’ user. Enter some strong password and remember it for later use. 
 
@@ -194,7 +181,9 @@ We need to give full write permission to following folders
 To give the full write permission right click the folder and go to **properties -> security** . Click on edit button and check full control and write option for following users 
 
 `- Creator`
+
 `- System`
+
 `- IIS_USERS`
 
 
@@ -219,7 +208,7 @@ Go to Bindings option on right pane and select “HTTP” and edit the hostname 
 Now you can open the browser and enter the IP or Domain Name to open the Faveo
 
 
-**11. Cron Job(Task Scheduler**
+**11. Cron Job(Task Scheduler)**
 
 To Setup Schedule task for Faveo. Open Task scheduler on server and follow this steps
 
@@ -239,7 +228,7 @@ Add following value in Argument :
 
 ![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/9.jpg)
 
-After that , the schedule task should appear on the list. Right click the task and go to properties -> Triggers
+After that, the schedule task should appear on the list. Right click the task and go to properties -> Triggers
 
 Select the schedule and click Edit and set the cron to run every 10 minutes. You can change according to your needs.
 
