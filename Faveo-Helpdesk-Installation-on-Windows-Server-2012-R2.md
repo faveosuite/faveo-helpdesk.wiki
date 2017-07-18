@@ -198,6 +198,8 @@ To give the full write permission right click the folder and go to **properties 
 `- IIS_USERS`
 
 
+![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.png)
+
 **10. Configure IIS Hosting**
  
 Open IIS and go to default website.
