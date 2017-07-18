@@ -25,7 +25,7 @@ To make the installation easy and smooth , we will be using Web platform Install
 `https://www.microsoft.com/web/downloads/platform.aspx`
 
 
-2.      Install IIS server 
+2.      Install IIS server.
 
 To install IIS, open windows manager and go to Manage button on top. Click add/remover role and select IIS in server Roles and click next..
 
