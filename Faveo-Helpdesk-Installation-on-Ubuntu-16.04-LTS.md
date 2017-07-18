@@ -161,7 +161,7 @@ Change the directory to faveo folder
  
 ## Setup Cron Job
 
-We are using default localhost URL where Faveo is installed here, you can change the URL based on your system setting and IP address
+We are using default localhost URL where Faveo is installed, you can change the URL based on your system setting and IP address
 
 `crontab -e`
 
