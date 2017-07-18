@@ -1,6 +1,6 @@
 # Introduction
 
-This document will list steps with screenshots on how to install Faveo Help Desk on a new Ubuntu server.
+This document will list on how to install Faveo Help Desk on a new Ubuntu server.
 
 We will install following dependencies in order to make Faveo Help Desk work
 - Apache/NGINX
