@@ -40,13 +40,15 @@ In this step we install following
  
 `apt-get install curl software-properties-common git sl mlocate dos2unix bash-completion openssl mariadb-server php5.6-soap php5.6-json php5.6-fpm php5.6-cli php5.6-gd php5.6-mbstring php5.6-common php5.6-mcrypt php5.6-xml php5.6-curl php5.6-imap php5.6-mysql php5.6-xmlrpc -y && updatedb`
 
-` service php5.6-fpm Install NGINX Web Server and update the config files
+` service php5.6-fpm stop` 
 
-You can install either NGINX or Apache web server
+Install NGINX Web Server and update the config files
+
+Installing Nginx Web Server
 
 `apt-get install nginx`
 
-Service nginx stop
+`service nginx stop`
 
 `mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back`
 
