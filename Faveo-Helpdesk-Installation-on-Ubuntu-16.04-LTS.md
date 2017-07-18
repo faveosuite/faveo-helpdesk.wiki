@@ -70,7 +70,7 @@ In this step we install following
 
 `wget -O /etc/nginx/conf.d/faveo-helpdesk.conf http://ladybirdweb.com/support/uploads/ubuntu16.04/faveo-helpdesk-conf.txt`
 
-**Edit the faveo-helpdesk.conf with your domain name	**
+**Edit the faveo-helpdesk.conf with your domain name**
 
 `rm -rf /etc/nginx/conf.d/default.conf`
 
@@ -78,7 +78,7 @@ In this step we install following
 
 ## PHP FPM Configuration file content
 
-In the above link doesn’t work, you can edit the config file manually and put this content
+If the above link doesn’t work, you can edit the config file manually and put this content
 
 `[faveo_php]`
 
@@ -146,6 +146,7 @@ Start Mysql and create database for Faveo
 
 `quit`
 
+## Start all services
 `service php5.6-fpm start`
 
 `service nginx start`
