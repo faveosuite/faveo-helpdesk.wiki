@@ -4,7 +4,6 @@ This document will list steps with screenshots on how to install Faveo Helpdesk 
 
 We will install following dependencies in order to make Faveo Help Desk work
 - Web Platform Installer
-
 - PHP 5.6 Manager for IIS
 - PHP 5.6 
 - MySQL Server
