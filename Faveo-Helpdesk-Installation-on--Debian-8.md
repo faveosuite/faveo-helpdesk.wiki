@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 This document will list steps to install Faveo Helpdesk on a new CentOS server.
 
@@ -10,7 +10,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Composer
 - Cron Job
 
-# Configure IPtables
+## Configure IPtables
 
 `iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT`
 
@@ -40,7 +40,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `vi /etc/apt/sources.list`
 
-## Copy the contents
+**Copy this content to above file**
 
 `deb [arch=amd64,i386] http://mariadb.biz.net.id/repo/10.2/debian jessie main `
 
@@ -55,7 +55,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 `deb-src http://packages.dotdeb.org wheezy-php56 all`
 
 
-## Install MariaDB
+## Install MariaDB and create DB
 
 `apt-get update`
 
@@ -85,6 +85,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `vim /etc/nginx/sites-available/faveo`
 
+**Copy the below content to above file**
 
 `server {`
 
@@ -176,6 +177,8 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `nano /etc/php5/fpm/pool.d/www-data.conf`
 
+Copy the below content into this file
+
 `[www-data]`
 
 `user = www-data`
@@ -200,8 +203,13 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `chdir = /`
 
+Save and quit
+
+Removing default file
 
 `rm /etc/php5/fpm/pool.d/www.conf `
+
+Restart PHP FPM service
 
 `service php5-fpm restart`
 
@@ -235,7 +243,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ## Install Composer
 
-#Change the directory to faveo
+**Change the directory to faveo**
 
 `composer install --no-dev -o`
 
@@ -247,13 +255,6 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `* * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1`
 
+## Start Installation
 
-
-
-
-
-
-
-
-
-
+Open Faveo Helpdesk URL in the browser and follow the installation wizard
