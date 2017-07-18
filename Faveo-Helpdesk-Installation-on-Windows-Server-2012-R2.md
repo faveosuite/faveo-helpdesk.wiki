@@ -14,7 +14,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 **1. Download & install Web platform installer**
 
-To make the installation easy and smooth , we will be using Web platform Installer . It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link [https://www.microsoft.com/web/downloads/platform.aspx](https://www.microsoft.com/web/downloads/platform.aspx)
+To make the installation easy and smooth, we will be using Web platform Installer. It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link [https://www.microsoft.com/web/downloads/platform.aspx](https://www.microsoft.com/web/downloads/platform.aspx)
 
 
 **2. Install IIS server**
@@ -63,7 +63,7 @@ Now we need to create a database to be used for Faveo installation. You can use 
 
 ![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/4.jpg)
 
-After installation , open the heidi sql and login to Databse with username and password of the mysql server. 
+After installation, open the Heidi sql and login to Database with username and password of the mysql server. 
 
 Once logged in create a database in the name of 'faveo'.
 
@@ -72,7 +72,7 @@ Once logged in create a database in the name of 'faveo'.
 
 **5. Installation of Faveo**
 
-You need to download Faveo Helpdesk from faveo billing account or from from github community . Extract the faveo content to some folder. 
+You need to download Faveo Helpdesk from Faveo billing account or from from Github community. Extract the Faveo content to some folder. 
 
 Copy the Faveo folder to `c:/inetpub/wwwroot/ `
 
@@ -88,7 +88,7 @@ Select demodatabase.sql from DB folder in /faveo/DB/ and execute the sql script 
 
 **7. Configure .env file for MySQL**
 
-Remove the example.env file from the Faveo folder and Create a new file say '.env'
+Remove the example.env file from the Faveo folder and Create a new file named '.env' in case example.env doesn't exist, just create a new file .env
 
 Copy the Contents Below and change the 'DB_PASSWORD' to your specified password and save the file.
 
@@ -109,7 +109,7 @@ Copy the Contents Below and change the 'DB_PASSWORD' to your specified password 
 
 `DB_USERNAME=root`
 
-`DB_PASSWORD=**Qazwsx@123**`
+`DB_PASSWORD=PASSWORD`
 
 `DB_INSTALL=%0%`
 
@@ -132,7 +132,7 @@ Copy the Contents Below and change the 'DB_PASSWORD' to your specified password 
  
 **8. Configure web.config file for IIS**
 
-`Copy the Contents Below and save the file under /faveo/public/ path as web.config.`
+Copy the Contents Below and save the file under /faveo/public/ path as web.config.
 
 `<?xml version="1.0" encoding="UTF-8"?>`
 
@@ -204,7 +204,7 @@ Go to Bindings option on right pane and select “HTTP” and edit the hostname 
 
 ![](![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/7.jpg))
 
-Now you can open the browser and enter the IP or Domain Name to open the Faveo
+Now you can open the browser and enter the IP or Domain Name to open Faveo
 
 
 **11. Cron Job(Task Scheduler)**
