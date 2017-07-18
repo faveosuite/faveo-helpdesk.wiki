@@ -251,6 +251,8 @@ Restart PHP FPM service
 
 ## Setup Cron
 
+We are using default localhost URL where Faveo is installed, you can change the URL based on your system setting and IP address
+
 `crontab -e`
 
 `* * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1`
