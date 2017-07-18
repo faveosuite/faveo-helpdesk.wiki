@@ -10,7 +10,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Composer
 - Cron Job
 
-#Please note that you have make changes in the iptables configurations
+## Please note that you have make changes in the iptables configurations
 
 `iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT`
 
@@ -24,7 +24,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT`
 
-#Create a user for faveo and update all the repos
+## Create a user for Faveo and update all the repos
 
 `useradd -r www-data && usermod -G www-data www-data`
 
@@ -42,7 +42,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ` apt-get update && apt-get upgrade -y`
 
-Install Common Packages and PHP with Extensions
+## Install Common Packages and PHP with Extensions
 
 In this step we install following
 - PHP
@@ -56,9 +56,9 @@ In this step we install following
 
 ` service php5.6-fpm stop` 
 
-Install NGINX Web Server and update the config files
+## Install NGINX Web Server and update the config files
 
-Installing Nginx Web Server
+**Installing Nginx Web Server**
 
 `apt-get install nginx`
 
@@ -70,13 +70,13 @@ Installing Nginx Web Server
 
 `wget -O /etc/nginx/conf.d/faveo-helpdesk.conf http://ladybirdweb.com/support/uploads/ubuntu16.04/faveo-helpdesk-conf.txt`
 
-Edit the faveo-helpdesk.conf with your domain name	
+**Edit the faveo-helpdesk.conf with your domain name	**
 
 `rm -rf /etc/nginx/conf.d/default.conf`
 
 `wget -O /etc/php/5.6/fpm/pool.d/faveo_php.conf http://ladybirdweb.com/support/uploads/ubuntu16.04/faveo_php-conf.txt`
 
-PHP FPM Configuration file content
+## PHP FPM Configuration file content
 
 In the above link doesn’t work, you can edit the config file manually and put this content
 
@@ -104,7 +104,7 @@ In the above link doesn’t work, you can edit the config file manually and put 
 
 `chdir = /`
 
-Copy Faveo Help Desk from Github
+## Copy Faveo Help Desk from Github
 
 Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
 
@@ -122,7 +122,7 @@ Create a folder for Faveo and clone Faveo Help Desk Community latest release fro
 
 `curl http://ladybirdweb.com/support/uploads/ubuntu16.04/nginx-help.txt`
 
-Copy Faveo Help Desk via SSH
+## Copy Faveo Help Desk via SSH
 
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step
 
@@ -134,7 +134,7 @@ Start Mysql and create database for Faveo
 
 `mysql_secure_installation`
 
-In this method enable mysql with strong password
+## In this method enable mysql with strong password
 
 `mysql -u root -p`
 
@@ -152,13 +152,13 @@ In this method enable mysql with strong password
 
 `service mysql start`
 
-Install Composer
+## Install Composer
 
 Change the directory to faveo folder
 
 `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`
  
-Setup Cron Job
+## Setup Cron Job
 
 We are using default localhost URL where Faveo is installed here, you can change the URL based on your system setting and IP address
 
@@ -166,10 +166,6 @@ We are using default localhost URL where Faveo is installed here, you can change
 
 `* * * * * php /path/to/faveo/artisan schedule:run >> /dev/null 2>&1`
  
-Start Installation
+## Start Installation
 
 Open Faveo Helpdesk URL in the browser and follow the installation wizard
- 
- 
- 
-``
