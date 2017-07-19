@@ -92,8 +92,11 @@ Remove default config file
 
 `chmod -R 755  /opt/faveo`
 
-`rm -rf /opt/faveo/faveo-helpdesk/example.env`
+`chmod -R 755  /opt/faveo/faveo-helpdesk`
 
+`chmod -R 755  /opt/faveo/faveo-helpdesk/storage`
+
+`rm -rf /opt/faveo/faveo-helpdesk/example.env`
 
 ## Start Mysql and Create Database for faveo
 
