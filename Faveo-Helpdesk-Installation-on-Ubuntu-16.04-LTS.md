@@ -30,7 +30,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `wget -O /tmp/nginx-gpg.key http://nginx.org/keys/nginx_signing.key && apt-key add /tmp/nginx-gpg.key`
 
-`  wget -O /etc/apt/sources.list.d/Nginx-stable.list http://ladybirdweb.com/support/uploads/ubuntu16.04/nginx-stable-repo.txt   `
+` wget -O /etc/apt/sources.list.d/Nginx-stable.list http://ladybirdweb.com/support/uploads/ubuntu16.04/nginx-stable-repo.txt   `
 
 `wget -O /tmp/ondrej-ppa-gpg.key http://ladybirdweb.com/support/uploads/ubuntu16.04/ppa_ondrej-php-gpg-key.txt && apt-key add /tmp/ondrej-ppa-gpg.key `
 
@@ -38,7 +38,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ` wget -O /tmp/mariadb-gpg.key http://ladybirdweb.com/support/uploads/ubuntu16.04/mariadb-gpg-key.txt && apt-key add /tmp/mariadb-gpg.key`
 
-`  wget -O /etc/apt/sources.list.d/MariaDB101.list http://ladybirdweb.com/support/uploads/ubuntu16.04/mariadb101-repo.txt`
+` wget -O /etc/apt/sources.list.d/MariaDB101.list http://ladybirdweb.com/support/uploads/ubuntu16.04/mariadb101-repo.txt`
 
 ` apt-get update && apt-get upgrade -y`
 
@@ -137,7 +137,7 @@ We are using default localhost URL where Faveo is installed, you can change the 
 
 `crontab -e`
 
-`* * * * * php /path/to/faveo/artisan schedule:run >> /dev/null 2>&1`
+`* * * * * php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1`
  
 ## Start Installation
 
