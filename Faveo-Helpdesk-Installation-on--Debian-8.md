@@ -85,7 +85,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `wget -O /etc/nginx/sites-available/faveo https://www.faveohelpdesk.com/user-manual/code/debian8/sitesavailable.txt`
 
-`vim /etc/nginx/sites-available/faveo`
+`vi /etc/nginx/sites-available/faveo`
 
 #Change your_faveo_site with your domain name and change the faveo path in line 12 /root
 
@@ -128,6 +128,10 @@ Restart PHP FPM service
 `chown -R www-data:www-data /opt/faveo`
 
 `chmod -R 755  /opt/faveo`
+
+`chmod -R 755  /opt/faveo/faveo-helpdesk`
+
+`chmod -R 755  /opt/faveo/faveo-helpdesk/storage`
 
 `rm -rf /opt/faveo/faveo-helpdesk/example.env`
 
