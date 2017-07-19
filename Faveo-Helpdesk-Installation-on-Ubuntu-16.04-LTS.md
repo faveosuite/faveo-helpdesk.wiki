@@ -76,34 +76,6 @@ In this step we install following
 
 `wget -O /etc/php/5.6/fpm/pool.d/faveo_php.conf http://ladybirdweb.com/support/uploads/ubuntu16.04/faveo_php-conf.txt`
 
-## PHP FPM Configuration file content
-
-If the above link doesn’t work, you can edit the config file manually and put this content
-
-`[faveo_php]`
-
-`user = www-data`
-
-`group = www-data`
-
-`listen = /opt/faveo/run/faveo_php.socket`
-
-`listen.owner = www-data`
-
-`listen.group = www-data`
-
-`pm = dynamic`
-
-`pm.max_children = 5`
-
-`pm.start_servers = 2`
-
-`pm.min_spare_servers = 1`
-
-`pm.max_spare_servers = 3`
-
-`chdir = /`
-
 ## Copy Faveo Help Desk from Github
 
 Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
