@@ -69,9 +69,10 @@ Create copy of Nginx default config file
 `wget -O /etc/nginx/nginx.conf https://www.faveohelpdesk.com/user-manual/code/centos7/nginx-conf.txt`
 
 ## Edit domain
-Put your domain name or IP address in this file and replace SERVERNAME
- 
+
 `wget -O /etc/nginx/conf.d/faveo-helpdesk.conf	https://www.faveohelpdesk.com/user-manual/code/centos7/faveo-helpdesk-conf.txt`
+
+Open the file and replace SERVERNAME with you domain name or IP
 
 Remove default config file
 
