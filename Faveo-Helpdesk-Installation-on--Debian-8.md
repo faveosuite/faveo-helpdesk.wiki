@@ -145,7 +145,7 @@ We are using default localhost URL where Faveo is installed, you can change the 
 
 `crontab -e`
 
-`* * * * * php /path/to/run/artisan schedule:run >> /dev/null 2>&1`
+`* * * * * php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1`
 
 ## Start Installation
 
