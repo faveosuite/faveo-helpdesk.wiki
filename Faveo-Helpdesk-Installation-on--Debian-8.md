@@ -83,91 +83,9 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `mv composer.phar /usr/local/bin/composer`
 
+`wget -O /etc/nginx/sites-available/faveo https://www.faveohelpdesk.com/user-manual/code/debian8/sitesavailable.txt`
+
 `vim /etc/nginx/sites-available/faveo`
-
-**Copy the below content to above file**
-
-`server {`
-
-`listen 443 default;`
-
-`server_name your_faveo_site;`
-
-`ssl on;`
-
-`ssl_certificate /etc/nginx/ssl/faveo.crt;`
-
-`ssl_certificate_key /etc/nginx/ssl/faveo.key;`
-
-`ssl_session_timeout 5m;`
-
-`ssl_ciphers 'AES128+EECDH:AES128+EDH:!aNULL';`
-
-`ssl_protocols TLSv1 TLSv1.1 TLSv1.2;`
-
-`ssl_prefer_server_ciphers on;`
-
-`root  /path/to/faveo;`
-
-`index index.html index.htm index.php;`
-
-`charset utf-8;`
-
-`location / {`
-
-`try_files $uri $uri/ /index.php?$query_string;`
-
-`}`
-
-`location = /favicon.ico { access_log off; log_not_found off; }`
-
-`location = /robots.txt { access_log off; log_not_found off; }`
-
-`access_log /var/log/nginx/faveo.access.log;`
-
-`error_log /var/log/nginx/faveo.error.log;`
-
-`sendfile off;`
-
-`location ~ \.php$ {`
-
-`fastcgi_split_path_info ^(.+\.php)(/.+)$;`
-
-`fastcgi_pass unix:/var/run/php5-fpm-www-data.sock;`
-
-`fastcgi_index index.php;`
-
-`include fastcgi_params;`
-
-`fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;`
-
-`fastcgi_intercept_errors off;`
-
-`fastcgi_buffer_size 16k;`
-
-`fastcgi_buffers 4 16k;`
-
-`}fig`
-
-`location ~ /\.ht {`
-
-`deny all;`
-
-`}`
-
-`}`
-
-`server {`
-
-`listen 80;`
-
-`server_name your_faveo_site;`
-
-`add_header Strict-Transport-Security max-age=2592000;`
-
-`rewrite ^ https://$server_name$request_uri? permanent;`
-
-`}`
 
 #Change your_faveo_site with your domain name and change the faveo path in line 12 /root
 
@@ -175,35 +93,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ## Configure PHP-FPM
 
-`nano /etc/php5/fpm/pool.d/www-data.conf`
-
-Copy the below content into this file
-
-`[www-data]`
-
-`user = www-data`
-
-`group = www-data`
-
-`listen = /var/run/php5-fpm-www-data.sock `
-
-`listen.owner = www-data`
-
-`listen.group = www-data`
-
-`listen.mode = 0666 `
-
-`pm = ondemand `
-
-`pm.max_children = 5 `
-
-`pm.process_idle_timeout = 10s; `
-
-`pm.max_requests = 200 `
-
-`chdir = /`
-
-Save and quit
+`wget -O /etc/php5/fpm/pool.d/www-data.conf https://www.faveohelpdesk.com/user-manual/code/debian8/php-fpm.txt`
 
 Removing default file
 
