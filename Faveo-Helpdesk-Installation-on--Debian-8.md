@@ -46,10 +46,6 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `deb-src http://mariadb.biz.net.id/repo/10.2/debian jessie main`
 
-`deb http://packages.dotdeb.org jessie-nginx-http2 all`
-
-`deb-src http://packages.dotdeb.org jessie-nginx-http2 all`
-
 `deb http://packages.dotdeb.org wheezy all`
 
 `deb-src http://packages.dotdeb.org wheezy-php56 all`
