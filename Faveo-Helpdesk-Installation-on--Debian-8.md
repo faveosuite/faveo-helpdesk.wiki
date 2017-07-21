@@ -1,6 +1,6 @@
 ## Introduction
 
-This document will list steps to install Faveo Helpdesk on a new CentOS server.
+This document will list steps to install Faveo Helpdesk on a new Debian server.
 
 We will install following dependencies in order to make Faveo Help Desk work
 - NGINX
@@ -85,9 +85,9 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `wget -O /etc/nginx/sites-available/faveo https://www.faveohelpdesk.com/user-manual/code/debian8/sitesavailable.txt`
 
-`vi /etc/nginx/sites-available/faveo`
-
 #Change your_faveo_site with your domain name and change the faveo path in line 12 /root
+
+`vi /etc/nginx/sites-available/faveo`
 
 `ln -s /etc/nginx/sites-available/faveo /etc/nginx/sites-enabled/faveo`
 
