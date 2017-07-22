@@ -75,10 +75,6 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `php5enmod mcrypt`
 
-`curl -sS https://getcomposer.org/installer | php`
-
-`mv composer.phar /usr/local/bin/composer`
-
 `wget -O /etc/nginx/sites-available/faveo https://www.faveohelpdesk.com/user-manual/code/debian8/sitesavailable.txt`
 
 #Change your_faveo_site with your domain name and change the faveo path in line 12 /root
@@ -134,6 +130,12 @@ Restart PHP FPM service
 ## Install Composer
 
 **Change the directory to faveo**
+
+`cd /opt/faveo/faveo-helpdesk`
+
+`curl -sS https://getcomposer.org/installer | php`
+
+`mv composer.phar /usr/local/bin/composer`
 
 `composer install --no-dev -o`
 
