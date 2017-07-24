@@ -113,17 +113,23 @@ Change the directory to faveo folder
 Copy the contents below to above file
 
 ** <VirtualHost *:80>**
+
     **ServerName localhost**
 
     **ServerAdmin webmaster@localhost**
+
     **DocumentRoot /var/www/html/faveo/public**
 
     **<Directory /var/www/html/faveo>**
+
         **AllowOverride All**
+
     **</Directory>**
 
     **ErrorLog ${APACHE_LOG_DIR}/error.log**
+
     **CustomLog ${APACHE_LOG_DIR}/access.log combined**
+
 **</VirtualHost>**
 
 `a2ensite faveo.conf`
