@@ -105,6 +105,20 @@ Change the directory to faveo folder
 `php composer-setup.php --install-dir=/usr/local/bin --filename=composer`
 
 `php -r "unlink('composer-setup.php');"`
+
+## Create a Virtual Host Configuration
+
+`vim /etc/apache2/sites-available/faveo.conf`
+
+`a2ensite faveo.conf`
+
+`a2dissite 000-default.conf`
+
+`service apache2 restart`
+
+`service php5.6-fpm restart`
+
+`service mysql restart`
  
 ## Setup Cron Job
 
