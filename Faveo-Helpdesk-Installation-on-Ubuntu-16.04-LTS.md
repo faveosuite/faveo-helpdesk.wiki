@@ -2,11 +2,11 @@
 
 This document will list on how to install Faveo Help Desk on a new Ubuntu server.
 
-We will install following dependencies in order to make Faveo Help Desk work
-- Apache/NGINX
+We will install following dependencies in order to make Faveo Helpdesk work
+- NGINX
 - PHP 5.6
 - PHP Extensions: 
-- MySQL/MariaDB
+- MariaDB
 - Composer
 - Cron Job
 
@@ -137,7 +137,7 @@ We are using default localhost URL where Faveo is installed, you can change the 
 
 `crontab -e`
 
-`* * * * * php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1`
+`* * * * * /usr/bin/php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1`
  
 ## Start Installation
 
