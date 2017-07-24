@@ -110,6 +110,22 @@ Change the directory to faveo folder
 
 `vim /etc/apache2/sites-available/faveo.conf`
 
+# Copy the contents below to above file
+
+`<VirtualHost *:80>`
+    `ServerName localhost`
+
+    `ServerAdmin webmaster@localhost`
+    `DocumentRoot /var/www/html/faveo/public`
+
+    `<Directory /var/www/html/faveo>`
+        `AllowOverride All`
+    `</Directory>`
+
+    `ErrorLog ${APACHE_LOG_DIR}/error.log`
+    `CustomLog ${APACHE_LOG_DIR}/access.log combined`
+`</VirtualHost>`
+
 `a2ensite faveo.conf`
 
 `a2dissite 000-default.conf`
