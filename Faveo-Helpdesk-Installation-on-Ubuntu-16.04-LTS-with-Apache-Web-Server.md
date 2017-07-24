@@ -112,7 +112,7 @@ Change the directory to faveo folder
 
 Copy the contents below to above file
 
-** <VirtualHost *:80>**
+**<VirtualHost *:80>**
 
     **ServerName localhost**
 
