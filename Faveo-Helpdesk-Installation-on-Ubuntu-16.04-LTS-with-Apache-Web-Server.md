@@ -110,7 +110,7 @@ Change the directory to faveo folder
 
 `vim /etc/apache2/sites-available/faveo.conf`
 
-# Copy the contents below to above file
+Copy the contents below to above file
 
 `<VirtualHost *:80>`
     `ServerName localhost`
