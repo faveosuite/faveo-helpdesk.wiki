@@ -52,15 +52,15 @@ We will install following dependencies in order to make Faveo Helpdesk work
 
 `quit`
 
-## Install Common Packages and PHP with Extensions
+## Install Apache and PHP with Extensions
 
 In this step we install following
 - PHP
 - Required PHP Extension
-- MariaDB
 - Git
 - Curl
 - OpenSSL
+- Apache
 
 `apt-get -y install php5.6-bz2 php5.6-cli php5.6-curl php5.6-json php5.6-mbstring php5.6-mcrypt php5.6-mysql php5.6-readline php5.6-sqlite3 php5.6-xml php5.6-xsl php5.6-zip php5.6-fpm php5.6-common php-xdebug apache2 libapache2-mod-php5.6 php5.6-imap git curl`
 
