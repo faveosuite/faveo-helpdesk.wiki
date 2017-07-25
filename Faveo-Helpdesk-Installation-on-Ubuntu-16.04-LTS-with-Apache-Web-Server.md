@@ -52,7 +52,7 @@ We will install following dependencies in order to make Faveo Helpdesk work
 
 `quit`
 
-## Install Apache and PHP with Extensions
+## Install Common Packages and PHP with Extensions
 
 In this step we install following
 - PHP
@@ -61,7 +61,6 @@ In this step we install following
 - Git
 - Curl
 - OpenSSL
-- Apache
 
 `apt-get -y install php5.6-bz2 php5.6-cli php5.6-curl php5.6-json php5.6-mbstring php5.6-mcrypt php5.6-mysql php5.6-readline php5.6-sqlite3 php5.6-xml php5.6-xsl php5.6-zip php5.6-fpm php5.6-common php-xdebug apache2 libapache2-mod-php5.6 php5.6-imap git curl`
 
@@ -82,9 +81,9 @@ Create a folder for Faveo and clone Faveo Help Desk Community latest release fro
 
 `chmod -R 755  /var/www/html/faveo`
 
-`chmod -R 755  /var/www/html/faveo/storage`
+`chmod -R 755  /opt/faveo/faveo-helpdesk/storage`
 
-`chmod -R 755  /var/www/html/faveo/bootstrap`
+`chmod -R 755  /opt/faveo/faveo-helpdesk/bootstrap`
 
 `rm /var/www/html/faveo/example.env`
 
@@ -115,25 +114,25 @@ Change the directory to faveo folder
 
 Copy the contents below to above file
 
-**<VirtualHost *:80>**
+` <VirtualHost *:80> `
 
-    **ServerName localhost**
+`ServerName localhost`
 
-    **ServerAdmin webmaster@localhost**
+`ServerAdmin webmaster@localhost`
 
-    **DocumentRoot /var/www/html/faveo/public**
+`DocumentRoot /var/www/html/faveo/public`
 
-    **<Directory /var/www/html/faveo>**
+`<Directory /var/www/html/faveo>`
 
-        **AllowOverride All**
+`AllowOverride All`
 
-    **</Directory>**
+`</Directory>`
 
-    **ErrorLog ${APACHE_LOG_DIR}/error.log**
+`ErrorLog ${APACHE_LOG_DIR}/error.log`
 
-    **CustomLog ${APACHE_LOG_DIR}/access.log combined**
+`CustomLog ${APACHE_LOG_DIR}/access.log combined`
 
-**</VirtualHost>**
+`</VirtualHost>`
 
 `a2ensite faveo.conf`
 
