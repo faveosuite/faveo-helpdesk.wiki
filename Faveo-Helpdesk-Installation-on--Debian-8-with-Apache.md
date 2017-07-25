@@ -69,7 +69,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `MariaDB [(none)]> \q`
 
-## Install PHP and its Extensions
+## Install Apache and PHP with extensions
 
 `apt-get install apache2 libapache2-mod-php5 php5-fpm php5-cli php5-mcrypt php5-gd php5-mysql php5-imap php5-curl -y`
 
@@ -112,6 +112,8 @@ We will install following dependencies in order to make Faveo Help Desk work
 ## Create Virtual Config file for Apache
 
 `vi /etc/apache2/sites-available/faveo.conf`
+
+# Start All Services
 
 `a2ensite faveo.conf`
 
