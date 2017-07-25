@@ -111,7 +111,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ## Create Virtual Config file for Apache
 
-`vim /etc/apache2/sites-available/faveo.conf`
+`vi /etc/apache2/sites-available/faveo.conf`
 
 `a2ensite faveo.conf`
 
