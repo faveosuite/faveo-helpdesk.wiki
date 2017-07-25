@@ -69,7 +69,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `MariaDB [(none)]> \q`
 
-## Install PHP and its Extensions
+## Install Nginx and PHP with extensions
 
 `apt-get install nginx php5-fpm php5-cli php5-mcrypt php5-gd php5-mysql php5-imap php5-curl -y`
 
