@@ -26,14 +26,14 @@ Select the Server Roles
 - File and Storage Services
 - Web Server(IIS)
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/1.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/1.jpg)
 
 Select the Features
 
 - .NET Framework 3.5 (Full package)
 - .NET Framework 4.5 (Full Package)
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/2.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/2.jpg)
 
 
 Click Next and confirm the settings. It will get the IIS installed on the server. To verify the installation, you can type the following url in the browser 
@@ -50,7 +50,7 @@ Open the Web Platform Installer and search the following Extensions to add
 - URLRewrite
 - MySQL for Windows 5.5
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/3.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/3.jpg)
 
 Click on install. It will ask you to set password for mysql ‘root’ user. Enter some strong password and remember it for later use. 
 
@@ -67,7 +67,7 @@ After installation, open the Heidi sql and login to Database with username and p
 
 Once logged in create a database in the name of 'faveo'.
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/5.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/5.jpg)
 
 
 **5. Installation of Faveo**
@@ -186,7 +186,7 @@ To give the full write permission right click the folder and go to **properties 
 `- IIS_USERS`
 
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.png)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.png)
 
 **10. Configure IIS Hosting**
  
@@ -196,13 +196,13 @@ Click on Basic Setting on the right pane. And set the path of root folder to fol
 
 `C:\inetpub\wwwroot\public`
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/6.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/6.jpg)
 
 To Open the Faveo on your your domain , you must set the binding.
 
 Go to Bindings option on right pane and select “HTTP” and edit the hostname to your concern.
 
-![](![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/7.jpg))
+![](![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/7.jpg))
 
 Now you can open the browser and enter the IP or Domain Name to open Faveo
 
@@ -213,7 +213,7 @@ To Setup Schedule task for Faveo. Open Task scheduler on server and follow this 
 
 Right click Task scheduler and select “create basic task” and enter a name
 
-![](![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/8.jpg))
+![](![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/8.jpg))
 
 Select the Task Running options Daily
 
@@ -225,13 +225,13 @@ Add following value in Argument :
 
 `/c php "c:\inetpub\wwwroot\artisan" schedule:run`
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/9.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/9.jpg)
 
 After that, the schedule task should appear on the list. Right click the task and go to properties -> Triggers
 
 Select the schedule and click Edit and set the cron to run every 10 minutes. You can change according to your needs.
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/10.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/10.jpg)
 
 
 
