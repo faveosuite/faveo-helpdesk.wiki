@@ -61,7 +61,7 @@ The installation should take few minutes to complete
 
 Now we need to create a database to be used for Faveo installation. You can use any mysql interface to perform mysql operation. For this tutorial, we will be using Heidi SQL which is freely available and easy to use. Download and Install Heidi SQL from web.
 
-![](http://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/4.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/4.jpg)
 
 After installation, open the Heidi sql and login to Database with username and password of the mysql server. 
 
