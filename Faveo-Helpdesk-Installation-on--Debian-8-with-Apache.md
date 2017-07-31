@@ -113,6 +113,26 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `vi /etc/apache2/sites-available/faveo.conf`
 
+` <VirtualHost *:80> `
+
+`ServerName localhost`
+
+`ServerAdmin webmaster@localhost`
+
+`DocumentRoot /var/www/html/faveo/public`
+
+`<Directory /var/www/html/faveo>`
+
+`AllowOverride All`
+
+`</Directory>`
+
+`ErrorLog ${APACHE_LOG_DIR}/error.log`
+
+`CustomLog ${APACHE_LOG_DIR}/access.log combined`
+
+`</VirtualHost>`
+
 # Start All Services
 
 `a2ensite faveo.conf`
