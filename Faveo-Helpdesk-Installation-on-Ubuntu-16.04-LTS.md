@@ -92,8 +92,6 @@ Create a folder for Faveo and clone Faveo Help Desk Community latest release fro
 
 `chmod -R 755  /opt/faveo/faveo-helpdesk/bootstrap`
 
-`curl http://ladybirdweb.com/support/uploads/ubuntu16.04/nginx-help.txt`
-
 ## Copy Faveo Help Desk via SSH
 
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step
