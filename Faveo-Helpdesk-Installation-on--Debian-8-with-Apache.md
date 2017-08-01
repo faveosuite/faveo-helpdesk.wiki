@@ -97,8 +97,6 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 ## Install Composer
 
-**Change the directory to faveo**
-
 `cd /var/www/html/faveo`
 
 `php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"`
