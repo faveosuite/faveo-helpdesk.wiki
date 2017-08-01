@@ -77,7 +77,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `wget -O /etc/nginx/sites-available/faveo https://www.faveohelpdesk.com/user-manual/code/debian8/sitesavailable.txt`
 
-#Change your_faveo_site with your domain name and change the faveo path in line 12 /root
+#Change your_faveo_site with your domain name
 
 `vi /etc/nginx/sites-available/faveo`
 
