@@ -96,8 +96,6 @@ Incase you want to upload the Faveo files from your local system to your server 
  
 ## Install Composer
 
-Change the directory to faveo folder
-
 `cd /var/www/html/faveo`
 
 `php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"`
@@ -133,6 +131,7 @@ Copy the contents below to above file
 `CustomLog ${APACHE_LOG_DIR}/access.log combined`
 
 `</VirtualHost>`
+
 
 `a2ensite faveo.conf`
 
