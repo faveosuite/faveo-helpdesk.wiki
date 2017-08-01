@@ -128,6 +128,8 @@ Incase you want to upload the Faveo files from your local system to your server 
 Change the directory to faveo folder
 
 `curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer`
+
+`composer install`
  
 ## Setup Cron Job
 
