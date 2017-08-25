@@ -6,7 +6,7 @@ The Faveo has a few system requirements.
 * Mbstring PHP Extension
 * Tokenizer PHP Extension
 * Disable asp tags in php
-These are the major extension we have listed which are usualy not enabled or disabled on the server, there might be many other extension or commonly used extension which we have not listed.
+These are the major extension we have listed which are usually not enabled or disabled on the server, there might be many other extension or commonly used extension which we have not listed.
 
 **Web Server:**
 
