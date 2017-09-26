@@ -186,7 +186,7 @@ To give the full write permission right click the folder and go to **properties 
 `- IIS_USERS`
 
 
-![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.png)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.jpg)
 
 **10. Configure IIS Hosting**
  
