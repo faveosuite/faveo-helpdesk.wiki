@@ -12,4 +12,5 @@ To know your Cron Job URL go to follwing path in Faveo
 Use either one
 
 **CLI Cron** - This is a single cron URL for all services. This is preferred URL and use this link in cron job.
+
 **Curl Cron** - This has multiple cron URL's for different services. This is not preferred, for some reason if CLI doesn't work on your server then use this
