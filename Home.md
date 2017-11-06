@@ -13,6 +13,7 @@ Welcome to the Faveo Helpdesk wiki!
 * [Faveo Helpdesk Installation on Windows Server 2012](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Windows-Server-2012-R2)
 * [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Apache](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Apache-Web-Server)
 * [Faveo Helpdesk Installation on Debian 8 with Apache](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--Debian-8-with-Apache)
+* [Migrating Faveo from one server to another](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Migrating-Faveo-from-one-server-to-another)
 
 **Administrator's Guide**
 * [Faveo File Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-File-Storage)
