@@ -132,41 +132,41 @@ Copy the Contents Below and change the 'DB_PASSWORD' to your specified password 
  
 **8. Configure web.config file for IIS**
 
-Copy the Contents Below and save the file under /faveo/public/ path as web.config.
+Copy the Contents Below and save the file under /faveo/public/ as web.config.
 
 `<?xml version="1.0" encoding="UTF-8"?>`
 
 `<configuration>`
 
-    `<system.webServer>`
+    <system.webServer>
 
-        `<rewrite>`
+        <rewrite>
 
-            `<rules>`
+            <rules>
 
-                `<rule name="Imported Rule 1" stopProcessing="true">`
+                <rule name="Imported Rule 1" stopProcessing="true">`
 
-                    `<match url="^" ignoreCase="false" />`
+                    <match url="^" ignoreCase="false" />
 
-                    `<conditions logicalGrouping="MatchAll">`
+                    <conditions logicalGrouping="MatchAll">
 
-                        `<add input="{REQUEST_FILENAME}" matchType="IsDirectory" ignoreCase="false" negate="true" />`
+                        <add input="{REQUEST_FILENAME}" matchType="IsDirectory" ignoreCase="false" negate="true" />
 
-                        `<add input="{REQUEST_FILENAME}" matchType="IsFile" ignoreCase="false" negate="true" />`
+                        <add input="{REQUEST_FILENAME}" matchType="IsFile" ignoreCase="false" negate="true" />
 
-                    `</conditions>`
+                    </conditions>
 
-                    `<action type="Rewrite" url="index.php" />`
+                    <action type="Rewrite" url="index.php" />
 
-                `</rule>`
+                </rule>
 
-            `</rules>`
+            </rules>
 
-        `</rewrite>`
+        </rewrite>
 
-    `</system.webServer>`
+    </system.webServer>
 
-`</configuration>`
+</configuration>
 
 
 **9. Give Permissions to the Faveo folder**
