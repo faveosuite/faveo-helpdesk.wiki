@@ -10,7 +10,7 @@ We will install following dependencies in order to make Faveo Helpdesk work
 - Composer
 - Cron Job
 
-## Please note that you have make changes in the iptables configurations
+## Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
 
 `iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT`
 
