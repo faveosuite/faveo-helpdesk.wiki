@@ -87,8 +87,6 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 `chmod -R 755 /var/www/html/faveo`
 
-`chmod -R 755 /opt/faveo/faveo-helpdesk/storage`
-
 `chmod -R 755 /var/www/html/faveo/storage`
 
 `chmod -R 755 /var/www/html/faveo/bootstrap/`
