@@ -81,9 +81,9 @@ Create a folder for Faveo and clone Faveo Help Desk Community latest release fro
 
 `chmod -R 755  /var/www/html/faveo`
 
-`chmod -R 755  /opt/faveo/faveo-helpdesk/storage`
+`chmod -R 755  /var/www/html/faveo/storage`
 
-`chmod -R 755  /opt/faveo/faveo-helpdesk/bootstrap`
+`chmod -R 755  /var/www/html/faveo/bootstrap`
 
 `rm /var/www/html/faveo/example.env`
 
