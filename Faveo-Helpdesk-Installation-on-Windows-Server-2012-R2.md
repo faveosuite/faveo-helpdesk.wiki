@@ -166,7 +166,7 @@ Copy the Contents Below and save the file under /faveo/public/ as web.config.
 
     </system.webServer>
 
-</configuration>
+`</configuration>`
 
 
 **9. Give Permissions to the Faveo folder**
