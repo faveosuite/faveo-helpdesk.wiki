@@ -1,11 +1,10 @@
 # Introduction
 
-This document will list steps with screenshots on how to install Faveo Helpdesk on a new Windows Server 2012 
+This walkthrough will list steps with screenshots on how to install Faveo Helpdesk on a new Windows Server 2012R2. And if you don't have Windows Server 2012R2. <a href="https://www.microsoft.com/en-in/evalcenter/evaluate-windows-server-2012-r2"> Download it from here. </a>
 
 We will install following dependencies in order to make Faveo Help Desk work
 - Web Platform Installer
-- PHP 5.6 Manager for IIS
-- PHP 5.6 
+- PHP 7.1 for IIS Express 
 - MySQL Server
 - UrlRewrite
 - Cron Job(Task Scheduler)
@@ -45,16 +44,20 @@ Click Next and confirm the settings. It will get the IIS installed on the server
 
 Open the Web Platform Installer and search the following Extensions to add
 
-- PHP 5.6
+- PHP 7.1
 - PHP Manager for IIS
 - URLRewrite
 - MySQL for Windows 5.5
 
-![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/3.jpg)
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/3.png)
 
 Click on install. It will ask you to set password for mysql ‘root’ user. Enter some strong password and remember it for later use. 
 
 The installation should take few minutes to complete
+
+<u><b>Note:</b> The location of PHP 7.1 in IIS Server is following. You will need this location to add extensions in your websites.</u>
+
+![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/12.png)
 
 
 **4. Create Database**
@@ -209,6 +212,8 @@ Now you can open the browser and enter the IP or Domain Name to open Faveo
 
 **11. Cron Job(Task Scheduler)**
 
+In Windows there is a task scheduler. You open it by pressing ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/windows.png) + R and Type "taskschd.msc".
+
 To Setup Schedule task for Faveo. Open Task scheduler on server and follow this steps
 
 Right click Task scheduler and select “create basic task” and enter a name
@@ -232,6 +237,8 @@ After that, the schedule task should appear on the list. Right click the task an
 Select the schedule and click Edit and set the cron to run every 10 minutes. You can change according to your needs.
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/10.jpg)
+
+Thanks for choosing us. 
 
 
 
