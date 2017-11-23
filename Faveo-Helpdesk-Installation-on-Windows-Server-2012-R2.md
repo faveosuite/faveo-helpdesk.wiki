@@ -188,6 +188,8 @@ To give the full write permission right click the folder and go to **properties 
 
 `- IIS_USERS`
 
+Note:
+
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.jpg)
 
@@ -212,7 +214,7 @@ Now you can open the browser and enter the IP or Domain Name to open Faveo
 
 **11. Cron Job(Task Scheduler)**
 
-In Windows there is a task scheduler. You open it by pressing ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/windows.png) + R and Type "taskschd.msc".
+In Windows there is a task scheduler. You open it by pressing  ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/windows.png)  +  R and Type "taskschd.msc".
 
 To Setup Schedule task for Faveo. Open Task scheduler on server and follow this steps
 
@@ -238,7 +240,8 @@ Select the schedule and click Edit and set the cron to run every 10 minutes. You
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/10.jpg)
 
-Thanks for choosing us. 
+
+<i><u>Thanks for choosing us. We would love to here from you.</u></i> 
 
 
 
