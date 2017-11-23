@@ -11,12 +11,12 @@ We will install following dependencies in order to make Faveo Help Desk work
 
 # Prepare your Server for Faveo Installation
 
-**1. Download & install Web platform installer**
+**STEP 1. Download & install Web platform installer**
 
 To make the installation easy and smooth, we will be using Web platform Installer. It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link [https://www.microsoft.com/web/downloads/platform.aspx](https://www.microsoft.com/web/downloads/platform.aspx)
 
 
-**2. Install IIS server**
+**STEP 2. Install IIS server**
 
 To install IIS, open windows manager and go to Manage button on top. Click add/remover role and select IIS in server Roles and click next..
 
@@ -40,7 +40,7 @@ Click Next and confirm the settings. It will get the IIS installed on the server
 `http://localhost`
 
 
-**3. Installation of Packages**
+**STEP 3. Installation of Packages**
 
 Open the Web Platform Installer and search the following Extensions to add
 
@@ -60,7 +60,7 @@ The installation should take few minutes to complete
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/12.png)
 
 
-**4. Create Database**
+**STEP 4. Create Database**
 
 Now we need to create a database to be used for Faveo installation. You can use any mysql interface to perform mysql operation. For this tutorial, we will be using Heidi SQL which is freely available and easy to use. Download and Install Heidi SQL from web.
 
@@ -73,14 +73,14 @@ Once logged in create a database in the name of 'faveo'.
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/5.jpg)
 
 
-**5. Installation of Faveo**
+**STEP 5. Installation of Faveo**
 
 You need to download Faveo Helpdesk from Faveo billing account or from from Github community. Extract the Faveo content to some folder. 
 
 Copy the Faveo folder to `c:/inetpub/wwwroot/ `
 
 
-**6. Import Demo Database for MySQL**
+**STEP 6. Import Demo Database for MySQL**
 
 Now we need to import demo database to our mysql database which we just created. 
 
@@ -89,7 +89,7 @@ Open up the Heidi Sql and go to File -> load SQL
 Select demodatabase.sql from DB folder in /faveo/DB/ and execute the sql script by pressing play button.
 
 
-**7. Configure .env file for MySQL**
+**STEP 7. Configure .env file for MySQL**
 
 Remove the example.env file from the Faveo folder and Create a new file named '.env' in case example.env doesn't exist, just create a new file .env
 
@@ -133,7 +133,7 @@ Copy the Contents Below and change the 'DB_PASSWORD' to your specified password 
 `QUEUE_DRIVER=sync`
 
  
-**8. Configure web.config file for IIS**
+**STEP 8. Configure web.config file for IIS**
 
 Copy the Contents Below and save the file under /faveo/public/ as web.config.
 
@@ -172,7 +172,7 @@ Copy the Contents Below and save the file under /faveo/public/ as web.config.
 `</configuration>`
 
 
-**9. Give Permissions to the Faveo folder**
+**STEP 9. Give Permissions to the Faveo folder**
 
 We need to give full write permission to following folders 
 
@@ -193,7 +193,7 @@ Note:
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.jpg)
 
-**10. Configure IIS Hosting**
+**STEP 10. Configure IIS Hosting**
  
 Open IIS and go to default website.
 
@@ -212,7 +212,7 @@ Go to Bindings option on right pane and select “HTTP” and edit the hostname 
 Now you can open the browser and enter the IP or Domain Name to open Faveo
 
 
-**11. Cron Job(Task Scheduler)**
+**STEP 11. Cron Job(Task Scheduler)**
 
 In Windows there is a task scheduler. You open it by pressing  ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/windows.png)  +  R and Type "taskschd.msc".
 
@@ -234,7 +234,7 @@ Add following value in Argument :
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/9.jpg)
 
-After that, the schedule task should appear on the list. Right click the task and go to properties -> Triggers
+After that, the schedule task would appear on the list. Right click the task and go to properties -> Triggers
 
 Select the schedule and click Edit and set the cron to run every 10 minutes. You can change according to your needs.
 
