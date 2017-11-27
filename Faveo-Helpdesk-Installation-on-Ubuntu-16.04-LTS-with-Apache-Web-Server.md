@@ -4,7 +4,7 @@ This document will list on how to install Faveo Help Desk on a new Ubuntu server
 
 We will install following dependencies in order to make Faveo Helpdesk work
 - Apache
-- PHP 5.6
+- PHP 7.1
 - PHP Extensions 
 - MySQL
 - Composer
