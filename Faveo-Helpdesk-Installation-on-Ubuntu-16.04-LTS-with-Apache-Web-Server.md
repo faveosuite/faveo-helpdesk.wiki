@@ -6,7 +6,7 @@ We will install following dependencies in order to make Faveo Helpdesk work
 - Apache
 - PHP 7.1
 - PHP Extensions 
-- MySQL
+- MariaDb
 - Composer
 - Cron Job
 
@@ -34,9 +34,26 @@ We will install following dependencies in order to make Faveo Helpdesk work
 
 `apt-get update && apt-get -y install software-properties-common python-software-properties`
 
-## Install MySQL Server and Configure a Database for Faveo
+
+## Install Apache and PHP with Extensions
+
+In this step we install following
+- PHP
+- Required PHP Extension
+- Git
+- MariaDb
+- Curl
+- OpenSSL
+- Apache
+
+`apt-get install curl software-properties-common git sl mlocate dos2unix bash-completion openssl mariadb-server php7.1-xml php7.1-xsl php7.1-mbstring php7.1-readline php7.1-zip php7.1-mysql php7.1-phpdbg php7.1-interbase php7.1-sybase php7.1 php7.1-sqlite3 php7.1-tidy php7.1-opcache php7.1-pspell php7.1-json php7.1-xmlrpc php7.1-curl php7.1-ldap php7.1-bz2 php7.1-cgi php7.1-imap php7.1-cli php7.1-dba php7.1-dev php7.1-intl php7.1-fpm php7.1-recode php7.1-odbc php7.1-gmp php7.1-common php7.1-pgsql php7.1-bcmath php7.1-snmp php7.1-soap php7.1-mcrypt php7.1-gd php7.1-enchant libapache2-mod-php7.1 libphp7.1-embed -y && updatedb`
+
+`a2enmod rewrite`
+
+`a2enmod proxy_fcgi setenvif`
+
+## Configure a Database for Faveo in MySQL
  
-`apt-get -y install mysql-server mysql-client`
 
 `service mysql start`
 
@@ -52,21 +69,6 @@ We will install following dependencies in order to make Faveo Helpdesk work
 
 `quit`
 
-## Install Apache and PHP with Extensions
-
-In this step we install following
-- PHP
-- Required PHP Extension
-- Git
-- Curl
-- OpenSSL
-- Apache
-
-`apt-get install curl software-properties-common git sl mlocate dos2unix bash-completion openssl mariadb-server php7.1-xml php7.1-xsl php7.1-mbstring php7.1-readline php7.1-zip php7.1-mysql php7.1-phpdbg php7.1-interbase php7.1-sybase php7.1 php7.1-sqlite3 php7.1-tidy php7.1-opcache php7.1-pspell php7.1-json php7.1-xmlrpc php7.1-curl php7.1-ldap php7.1-bz2 php7.1-cgi php7.1-imap php7.1-cli php7.1-dba php7.1-dev php7.1-intl php7.1-fpm php7.1-recode php7.1-odbc php7.1-gmp php7.1-common php7.1-pgsql php7.1-bcmath php7.1-snmp php7.1-soap php7.1-mcrypt php7.1-gd php7.1-enchant libapache2-mod-php7.1 libphp7.1-embed -y && updatedb`
-
-`a2enmod rewrite`
-
-`a2enmod proxy_fcgi setenvif`
 
 
 ## Copy Faveo Help Desk from Github
@@ -141,7 +143,7 @@ Copy the contents below to above file
 
 `service apache2 restart`
 
-`service php5.6-fpm restart`
+`service php7.1-fpm restart`
 
 `service mysql restart`
  
