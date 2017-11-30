@@ -22,3 +22,6 @@ Redis is written in ANSI C and runs on POSIX systems such as Linux, Mac OS X and
 <b>Quick tip :</b> Redis, by default, binds itself to localhost (127.0.0.1), if you want to change the address, just update the “bind” key in the config file “/etc/redis/redis.conf”
 
    `    bind 10.10.100.10`
+
+
+
