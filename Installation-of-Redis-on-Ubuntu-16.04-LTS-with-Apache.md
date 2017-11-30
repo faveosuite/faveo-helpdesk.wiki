@@ -1,8 +1,8 @@
 # Introduction
 
-Redis is an open source key-value database. Data in a key-value database has two parts: the key and the value. Because Redis can accept keys in a wide range of formats, operations can be executed on the server and reduce the client's workload. Redis is often used for cache management and speeding up web applications.
-
 Redis is written in ANSI C and runs on POSIX systems such as Linux, Mac OS X and Solaris. It can be accessed by applications through its client API library. Redis, which has a relatively rich set of data types when compared to many key-value data stores, holds its database entirely in memory, using the disk only for persistence.
+
+Using Redis with Faveo will maximize the performance  with its queue feature. You can keep track of sent mails, unsent mails and delayed mails. Redis has also another feature of caching.  
 
 # Installation steps
 
