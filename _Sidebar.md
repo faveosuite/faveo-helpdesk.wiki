@@ -13,6 +13,8 @@
 * [Faveo Helpdesk Installation on Debian 8 with Apache](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--Debian-8-with-Apache)
 * [Migrating Faveo from one server to another](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Migrating-Faveo-from-one-server-to-another)
 * [Installation of Redis on Ubuntu 16.04 LTS with Apache](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installation-of-Redis-on-Ubuntu-16.04-LTS-with-Apache)
+* [Configuration of Redis with Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configuration-of-Redis-with-Faveo)
+
 
 
 **Administrator's Guide**
