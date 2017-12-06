@@ -1,6 +1,6 @@
 The Faveo has a few system requirements.
 
-* PHP >= 5.6
+* PHP >= 7.
 * OpenSSL PHP Extension
 * PDO PHP Extension
 * Mbstring PHP Extension
