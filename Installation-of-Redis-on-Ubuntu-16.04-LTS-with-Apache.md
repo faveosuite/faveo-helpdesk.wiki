@@ -23,5 +23,33 @@ Using Redis with Faveo will maximize the performance  with its queue feature. Yo
 
    `    bind 10.10.100.10`
 
+>>PhpRedis for PHP 7
+
+Install required package
+    $ apt-get install php7.0-dev
+
+Download PhpRedis
+cd /tmp
+    $wget https://github.com/phpredis/phpredis/archive/php7.zip -O phpredis.zip
+
+Unpack, compile and install PhpRedis
+    
+$unzip -o /tmp/phpredis.zip && mv /tmp/phpredis-* /tmp/phpredis && cd /tmp/phpredis && phpize && ./configure && make && sudo make install
+
+Now it is necessary to add compiled extension to php config
+Add PhpRedis extension to PHP 7
+
+$sudo touch /etc/php/mods-available/redis.ini && echo extension=redis.so > /etc/php/mods-available/redis.ini
+$sudo ln -s /etc/php/mods-available/redis.ini /etc/php/7.0/apache2/conf.d/redis.ini
+$sudo ln -s /etc/php/mods-available/redis.ini /etc/php/7.0/fpm/conf.d/redis.ini
+$sudo ln -s /etc/php/mods-available/redis.ini /etc/php/7.0/cli/conf.d/redis.ini
+
+Final steps
+
+Restart PHP-FPM if you have PHP 7
+  $sudo service php7.0-fpm restart
+
+Restart Apache
+sudo service apache2 restart
 
 
