@@ -37,7 +37,7 @@ Unpack, compile and install PhpRedis
     $ unzip -o /tmp/phpredis.zip && mv /tmp/phpredis-* /tmp/phpredis && cd /tmp/phpredis && phpize && ./configure && make && sudo make install
 
 Now it is necessary to add compiled extension to php config
-Add PhpRedis extension to PHP 7
+Add PhpRedis extension to PHP 7.1
 
 $sudo touch /etc/php/mods-available/redis.ini && echo extension=redis.so > /etc/php/mods-available/redis.ini
 
@@ -49,9 +49,9 @@ $sudo ln -s /etc/php/mods-available/redis.ini /etc/php/7.0/cli/conf.d/redis.ini
 
 Final steps
 
-Restart PHP-FPM if you have PHP 7
+Restart PHP-FPM if you have PHP 7.1
 
-  $sudo service php7.0-fpm restart
+  $sudo service php7.1-fpm restart
 
 Restart Apache
 
