@@ -24,6 +24,7 @@ Using Redis with Faveo will maximize the performance  with its queue feature. Yo
    `    bind 10.10.100.10`
 
 ## PhpRedis for PHP 7.1
+After Redis is installed on the server, it needs to be configured for PHP
 
 Install required package
     $ apt-get install php7.1-dev
