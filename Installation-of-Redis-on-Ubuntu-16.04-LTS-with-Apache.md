@@ -41,20 +41,31 @@ and save the configuration
 
 <b>Step 7:</b> Once supervisor is installed then configure it from 
    
-'$ vi /etc/supervisor/supervisord.conf' by adding the below entries
+$ vi /etc/supervisor/supervisord.conf' by adding the below entries
 
-                   '      [program:faveo-worker]
+                   '    
+[program:faveo-worker]
+
 process_name=%(program_name)s_%(process_num)02d
+
 command=php /opt/faveo/faveo-helpdesk/artisan queue:work redis --sleep=3 --tries=3
+
 autostart=true
+
 autorestart=true
+
 numprocs=8
+
 redirect_stderr=true
+
 stdout_logfile=/opt/faveo/faveo-helpdesk/storage/logs/worker.log
-'
+
 
 After configuring run the following command
-  ' $ supervisorctl reread'
-   '$ supervisorctl update'
-   '$ supervisorctl start faveo-worker:*'             
+   
+ '$ supervisorctl reread'
+
+ '$ supervisorctl update'
+
+ '$ supervisorctl start faveo-worker:*'             
           
