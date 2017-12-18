@@ -12,9 +12,9 @@ Using Redis with Faveo will maximize the performance  with its queue feature. Yo
 
 <b>Step 2:</b> Once the packages and dependencies are installed correctly, type this command
     
-   '$ service redis-server start
+   > '$ service redis-server start
 
-   '$ redis-cli ping
+   > '$ redis-cli ping
 
 <b>Step 3:</b> Once you get the pong reply, then configure the /opt/faveo/faveo-helpdesk/config/queue.php by changing 
                                  'Default' => 'sync'  to   'Default' => 'redis' 
