@@ -23,9 +23,13 @@ and save the configuration
 <b>Step 4:</b> Change the directory to /opt/faveo/faveo-helpdesk and run the PHP artisan commands
 
    $ cd /opt/faveo/faveo-helpdesk
+
    $ php artisan config:clear
+
    $ php artisan cache:clear
+
    $ php artisan route:clear
+
    $ php artisan view:clear
 
 <b>Step 5:</b> Activate the redis from the admin panel by selecting the queue settings and activating redis from the option
