@@ -23,25 +23,25 @@ and save the configuration
 
 <b>Step 4:</b> Change the directory to /opt/faveo/faveo-helpdesk and run the PHP artisan commands
 
- $ cd /opt/faveo/faveo-helpdesk
+ > $ cd /opt/faveo/faveo-helpdesk
 
- $ php artisan config:clear
+ > $ php artisan config:clear
 
- $ php artisan cache:clear
+ > $ php artisan cache:clear
 
- $ php artisan route:clear
+ > $ php artisan route:clear
 
- $ php artisan view:clear
+ > $ php artisan view:clear
 
 <b>Step 5:</b> Activate the redis from the admin panel by selecting the queue settings and activating redis from the option
 
 <b>Step 6:</b> After activating redis we have to install supervisor
 
- $ apt-get install supervisor
+> $ apt-get install supervisor
 
 <b>Step 7:</b> Once supervisor is installed then configure it from 
    
- $ vi /etc/supervisor/supervisord.conf' by adding the below entries
+> $ vi /etc/supervisor/supervisord.conf' by adding the below entries
 
                        
 [program:faveo-worker]
@@ -63,9 +63,9 @@ stdout_logfile=/opt/faveo/faveo-helpdesk/storage/logs/worker.log
 
 After configuring run the following command
    
-  $ supervisorctl reread
+ >  $ supervisorctl reread
 
-  $ supervisorctl update
+ >   $ supervisorctl update
 
-  $ supervisorctl start faveo-worker:*             
+ >  $ supervisorctl start faveo-worker:*             
           
