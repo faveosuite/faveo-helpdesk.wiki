@@ -14,48 +14,40 @@ Using Redis with Faveo will maximize the performance  with its queue feature. Yo
     
   `$ service redis-server start`
 
-<b>Step 3:</b> To run this at startup of your computer. Type this command:
+   $ redis-cli ping
 
-  `$ update-rc.d redis-server enable` <br />
-  `$ update-rc.d redis-server defaults`
+<b>Step 3:</b> Once you get the pong reply, then configure the /opt/faveo/faveo-helpdesk/config/queue.php by changing 
+                                 'Default' => 'sync'  to   'Default' => 'redis' 
+and save the configuration
 
-<b>Quick tip :</b> Redis, by default, binds itself to localhost (127.0.0.1), if you want to change the address, just update the “bind” key in the config file “/etc/redis/redis.conf”
+<b>Step 4:</b> Change the directory to /opt/faveo/faveo-helpdesk and run the PHP artisan commands
 
-   `    bind 10.10.100.10`
+   $ cd /opt/faveo/faveo-helpdesk
+   $ php artisan config:clear
+   $ php artisan cache:clear
+   $ php artisan route:clear
+   $ php artisan view:clear
 
-## PhpRedis for PHP 7.1
-After Redis is installed on the server, it needs to be configured for PHP
+<b>Step 5:</b> Activate the redis from the admin panel by selecting the queue settings and activating redis from the option
 
-Install required package
-    $ apt-get install php7.1-dev
+<b>Step 6:</b> After activating redis we have to install supervisor
 
-Download PhpRedis
-    $ cd /tmp
-    $ wget https://github.com/phpredis/phpredis/archive/php7.zip -O phpredis.zip
+   $ apt-get install supervisor
 
-Unpack, compile and install PhpRedis
-    
-    $ unzip -o /tmp/phpredis.zip && mv /tmp/phpredis-* /tmp/phpredis && cd /tmp/phpredis && phpize && ./configure && make && sudo make install
+<b>Step 7:</b> Once supervisor is installed then configure it from 
+   $ vi /etc/supervisor/supervisord.conf by adding the below entries
 
-Now it is necessary to add compiled extension to php config
-Add PhpRedis extension to PHP 7.1
+                         [program:faveo-worker]
+process_name=%(program_name)s_%(process_num)02d
+command=php /opt/faveo/faveo-helpdesk/artisan queue:work redis --sleep=3 --tries=3
+autostart=true
+autorestart=true
+numprocs=8
+redirect_stderr=true
+stdout_logfile=/opt/faveo/faveo-helpdesk/storage/logs/worker.log
 
-$sudo touch /etc/php/mods-available/redis.ini && echo extension=redis.so > /etc/php/mods-available/redis.ini
-
-$sudo ln -s /etc/php/mods-available/redis.ini /etc/php/7.0/apache2/conf.d/redis.ini
-
-$sudo ln -s /etc/php/mods-available/redis.ini /etc/php/7.0/fpm/conf.d/redis.ini
-
-$sudo ln -s /etc/php/mods-available/redis.ini /etc/php/7.0/cli/conf.d/redis.ini
-
-Final steps
-
-Restart PHP-FPM if you have PHP 7.1
-
-  $sudo service php7.1-fpm restart
-
-Restart Apache
-
-sudo service apache2 restart
-
-
+After configuring run the following command
+   $ supervisorctl reread
+   $ supervisorctl update
+   $ supervisorctl start faveo-worker:*             
+          
