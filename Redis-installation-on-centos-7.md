@@ -124,10 +124,13 @@ You will need to create that file, containing the above script, and make sure it
 
 You will now have access to the following commands to control Supervisor:
     
-$ service supervisord start
-$ service supervisord stop
-$ service supervisord status
-$ service supervisord restart
+               $ service supervisord start
+
+               $ service supervisord stop
+
+               $ service supervisord status
+
+               $ service supervisord restart
 
 **### Step8**
 
