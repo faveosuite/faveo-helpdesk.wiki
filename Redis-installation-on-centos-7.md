@@ -4,18 +4,25 @@ Redis is written in ANSI C and runs on POSIX systems such as Linux, Mac OS X and
 Using Redis with Faveo will maximize the performance with its queue feature. You can keep track of sent mails, unsent mails and delayed mails. Redis has also another feature of caching.
 
 # Installation steps
-**### Step1**
+
+**Step1**
+
  Open command terminal and type following command
                          $ yum install redis -y
-**### Step2**
+**Step2**
+
  Once the packages and dependencies are installed correctly, type this command
                          $ systemctl start redis.service
  To check the status of Redis type the command
                          $ systemctl status redis.service
                          $ redis-cli ping
- **### Step3**        
+ 
+**### Step3**
+        
  Once you get the pong reply, then configure the **/opt/faveo/faveo-helpdesk/config/queue.php** by changing **'Default' => 'sync'** to **'Default' => 'redis'** and save the configuration 
- **### Step4**  
+ 
+**Step4** 
+ 
  Change the directory to /opt/faveo/faveo-helpdesk and run the PHP artisan commands
                         
 $ cd /opt/faveo/faveo-helpdesk
@@ -28,10 +35,12 @@ $ php artisan route:clear
 
 $ php artisan view:clear
 
- **### Step5**
+ **Step5**
+
  Activate the redis from the admin panel by selecting the queue settings and activating redis from the option
 
- **### Step6**
+ **Step6**
+
  After activating redis we have to install supervisor
 
              $ yum install python-setuptools
@@ -41,7 +50,8 @@ $ php artisan view:clear
 
            $ echo_supervisord_conf > /etc/supervisord.conf
   
-  **### Step7** 
+  **Step7** 
+
  After installing the supervisor You will need to create that file, containing the above script, and make sure it's executable.
 so copy the following script into  /etc/rc.d/init.d/supervisord
 
@@ -114,6 +124,7 @@ $ service supervisord status
 $ service supervisord restart
 
 **### Step8**
+
 Once supervisor is installed and restarted then configure it from /etc/supervisord.conf' by adding the below entries
 
 $ vim /etc/supervisord.conf
@@ -134,7 +145,7 @@ redirect_stderr=true
 
 stdout_logfile=/opt/faveo/faveo-helpdesk/storage/logs/worker.log
 
-**### Step9**
+**Step9**
 After configuring the /etc/supervisord.conf file run the following commands
 
 $ supervisorctl reread
