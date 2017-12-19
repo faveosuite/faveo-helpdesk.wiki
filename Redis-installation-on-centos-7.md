@@ -30,15 +30,15 @@ Using Redis with Faveo will maximize the performance with its queue feature. You
  
  Change the directory to /opt/faveo/faveo-helpdesk and run the PHP artisan commands
                         
-$ cd /opt/faveo/faveo-helpdesk
+                                    $ cd /opt/faveo/faveo-helpdesk
 
-$ php artisan config:clear
+                                      $ php artisan config:clear
 
-$ php artisan cache:clear
+                                      $ php artisan cache:clear
 
-$ php artisan route:clear
+                                      $ php artisan route:clear
 
-$ php artisan view:clear
+                                      $ php artisan view:clear
 
  **Step5**
 
