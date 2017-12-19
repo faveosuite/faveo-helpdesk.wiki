@@ -60,9 +60,10 @@ Using Redis with Faveo will maximize the performance with its queue feature. You
  After installing the supervisor You will need to create that file, containing the above script, and make sure it's executable.
 so copy the following script into  /etc/rc.d/init.d/supervisord
 
-$ nano /etc/rc.d/init.d/supervisord 
+                          $ nano /etc/rc.d/init.d/supervisord 
 
-                #!/bin/bash
+
+#!/bin/bash
  
 . /etc/init.d/functions
  
