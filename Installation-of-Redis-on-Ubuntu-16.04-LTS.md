@@ -12,7 +12,7 @@ Open command terminal and type following command
 
                 $ sudo apt-get update && sudo apt-get install redis-server -y
 
-**Step2 **
+**Step2**
 
  Once the packages and dependencies are installed correctly, type this command
     
