@@ -1,4 +1,5 @@
-#Introduction
+# **Introduction**
+
 Redis is written in ANSI C and runs on POSIX systems such as Linux, Mac OS X and Solaris. It can be accessed by applications through its client API library. Redis, which has a relatively rich set of data types when compared to many key-value data stores, holds its database entirely in memory, using the disk only for persistence.
 
 Using Redis with Faveo will maximize the performance with its queue feature. You can keep track of sent mails, unsent mails and delayed mails. Redis has also another feature of caching.
@@ -24,7 +25,11 @@ Using Redis with Faveo will maximize the performance with its queue feature. You
  
 **Step3**
         
- Once you get the pong reply, then configure the **/opt/faveo/faveo-helpdesk/config/queue.php** by changing **'Default' => 'sync'** to **'Default' => 'redis'** and save the configuration 
+ Once you get the pong reply, then configure the **/opt/faveo/faveo-helpdesk/config/queue.php** by changing 
+
+                            Default' => 'sync' to 'Default' => 'redis' 
+ 
+ and save the configuration 
  
 **Step4** 
  
@@ -132,7 +137,7 @@ You will now have access to the following commands to control Supervisor:
 
                $ service supervisord restart
 
-**### Step8**
+**Step8**
 
 Once supervisor is installed and restarted then configure it from /etc/supervisord.conf' by adding the below entries
 
