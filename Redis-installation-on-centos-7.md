@@ -8,15 +8,19 @@ Using Redis with Faveo will maximize the performance with its queue feature. You
 **Step1**
 
  Open command terminal and type following command
-                         $ yum install redis -y
+                         
+                                  $ yum install redis -y
 
 **Step2**
 
  Once the packages and dependencies are installed correctly, type this command
-                         $ systemctl start redis.service
+
+                          $ systemctl start redis.service
+
  To check the status of Redis type the command
-                         $ systemctl status redis.service
-                         $ redis-cli ping
+
+                          $ systemctl status redis.service
+                          $ redis-cli ping
  
 **Step3**
         
