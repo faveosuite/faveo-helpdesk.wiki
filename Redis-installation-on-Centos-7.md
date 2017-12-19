@@ -60,73 +60,6 @@ Using Redis with Faveo will maximize the performance with its queue feature. You
 
            $ echo_supervisord_conf > /etc/supervisord.conf
   
-  **Step7** 
-
- After installing the supervisor You will need to create that file, containing the above script, and make sure it's executable.
-so copy the following script into  /etc/rc.d/init.d/supervisord
-
-                          $ nano /etc/rc.d/init.d/supervisord 
-
-
-                    #!/bin/bash
- 
-                    . /etc/init.d/functions
- 
-                    DAEMON=/usr/bin/supervisord
-                    PIDFILE=/var/run/supervisord.pid
- 
-                    [ -x "$DAEMON" ] || exit 0
- 
-                    start() {
-                            echo -n "Starting supervisord: "
-                            if [ -f $PIDFILE ]; then
-                                    PID=`cat $PIDFILE`
-                                    echo supervisord already running: $PID
-                                    exit 2;
-                            else
-                                    daemon  $DAEMON --pidfile=$PIDFILE -c /etc/supervisord.conf
-                                    RETVAL=$?
-                                     echo
-                                    [ $RETVAL -eq 0 ] && touch /var/lock/subsys/supervisord
-                                    return $RETVAL
-                            fi
- 
-                   }
- 
-                    stop() {
-                            echo -n "Shutting down supervisord: "
-                            echo
-                           killproc -p $PIDFILE supervisord
-                           echo
-                            rm -f /var/lock/subsys/supervisord
-                            return 0
-                    }
- 
-                      case "$1" in
-                        start)
-                           start
-                            ;;
-                         stop)
-                            stop
-                            ;;
-                        status)
-                            status supervisord
-                            ;;
-                        restart)
-                             stop
-                            start
-                            ;;
-                        *)
-                            echo "Usage:  {start|stop|status|restart}"
-                            exit 1
-                           ;;
-                    esac
-                    exit $?
-
-You will need to create that file, containing the above script, and make sure it's executable:
-
-         $ chmod 755 /etc/rc.d/init.d/supervisord
-
 You will now have access to the following commands to control Supervisor:
     
                $ service supervisord start
@@ -137,7 +70,7 @@ You will now have access to the following commands to control Supervisor:
 
                $ service supervisord restart
 
-**Step8**
+**Step7**
 
 Once supervisor is installed and restarted then configure it from /etc/supervisord.conf' by adding the below entries
 
@@ -159,7 +92,7 @@ Once supervisor is installed and restarted then configure it from /etc/superviso
 
                 stdout_logfile=/opt/faveo/faveo-helpdesk/storage/logs/worker.log
 
-**Step9**
+**Step8**
 After configuring the /etc/supervisord.conf file run the following commands
 
               $ supervisorctl reread
