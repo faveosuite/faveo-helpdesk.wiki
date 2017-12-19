@@ -6,13 +6,13 @@ Using Redis with Faveo will maximize the performance  with its queue feature. Yo
 
 # Installation steps
 
-**Step1** 
+### **Step1** 
 
 Open command terminal and type following command
 
                 $ sudo apt-get update && sudo apt-get install redis-server -y
 
-**Step2**
+### **Step2**
 
  Once the packages and dependencies are installed correctly, type this command
     
@@ -20,13 +20,15 @@ Open command terminal and type following command
 
                              $ redis-cli ping
 
-**Step3**
+### **Step3**
 
- Once you get the pong reply, then configure the /opt/faveo/faveo-helpdesk/config/queue.php by changing 
-                                 'Default' => 'sync'  to   'Default' => 'redis' 
+ Once you get the pong reply, then configure the **/opt/faveo/faveo-helpdesk/config/queue.php** by changing 
+                                
+ 'Default' => 'sync'  to   'Default' => 'redis' 
+
 and save the configuration
 
-**Step4**
+### **Step4**
 
  Change the directory to /opt/faveo/faveo-helpdesk and run the PHP artisan commands
 
@@ -40,21 +42,21 @@ and save the configuration
 
                      $ php artisan view:clear
 
-**Step5**
+### **Step5**
 
  Activate the Redis from the admin panel by selecting the queue settings and activating Redis from the option
 
-**Step6**
+### **Step6**
 
  After activating redis we have to install supervisor
 
                        $ apt-get install supervisor
 
-**Step7**
+### **Step7**
 
  Once supervisor is installed then configure it from 
    
-                      $ vi /etc/supervisor/supervisord.conf' 
+                      $ vi /etc/supervisor/supervisord.conf 
 
 by adding the below entries
 
@@ -76,13 +78,13 @@ by adding the below entries
                 stdout_logfile=/opt/faveo/faveo-helpdesk/storage/logs/worker.log
 
 
-**Step8**
+### **Step8**
 
 After configuring run the following command
    
                       $ supervisorctl reread
 
-                     $ supervisorctl update
+                      $ supervisorctl update
 
-                    $ supervisorctl start faveo-worker:*             
+                      $ supervisorctl start faveo-worker:*             
           
