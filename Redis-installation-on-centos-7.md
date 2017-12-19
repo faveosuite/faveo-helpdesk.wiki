@@ -136,29 +136,29 @@ You will now have access to the following commands to control Supervisor:
 
 Once supervisor is installed and restarted then configure it from /etc/supervisord.conf' by adding the below entries
 
-$ vim /etc/supervisord.conf
+               $ vim /etc/supervisord.conf
 
-[program:faveo-worker]
+                [program:faveo-worker]
 
-process_name=%(program_name)s_%(process_num)02d
+                process_name=%(program_name)s_%(process_num)02d
 
-command=php /opt/faveo/faveo-helpdesk/artisan queue:work redis --sleep=3 --tries=3
+                command=php /opt/faveo/faveo-helpdesk/artisan queue:work redis --sleep=3 --tries=3
 
-autostart=true
+                autostart=true
 
-autorestart=true
+                autorestart=true
 
-numprocs=8
+                numprocs=8
 
-redirect_stderr=true
+                redirect_stderr=true
 
-stdout_logfile=/opt/faveo/faveo-helpdesk/storage/logs/worker.log
+                stdout_logfile=/opt/faveo/faveo-helpdesk/storage/logs/worker.log
 
 **Step9**
 After configuring the /etc/supervisord.conf file run the following commands
 
-$ supervisorctl reread
+              $ supervisorctl reread
 
-$ supervisorctl update
+              $ supervisorctl update
 
-$ supervisorctl start faveo-worker:*
+              $ supervisorctl start faveo-worker:*
