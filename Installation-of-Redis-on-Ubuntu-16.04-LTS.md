@@ -22,14 +22,6 @@ Open command terminal and type following command
 
 ### **Step3**
 
- Once you get the pong reply, then configure the **/opt/faveo/faveo-helpdesk/config/queue.php** by changing 
-                                
- 'Default' => 'sync'  to   'Default' => 'redis' 
-
-and save the configuration
-
-### **Step4**
-
  Change the directory to /opt/faveo/faveo-helpdesk and run the PHP artisan commands
 
                      $ cd /opt/faveo/faveo-helpdesk
@@ -42,11 +34,11 @@ and save the configuration
 
                      $ php artisan view:clear
 
-### **Step5**
+### **Step4**
 
  Activate the Redis from the admin panel by selecting the queue settings and activating Redis from the option
 
-### **Step6**
+### **Step5**
  
  **Implementing supervisor**
 
@@ -57,7 +49,7 @@ and save the configuration
 
                        $ apt-get install supervisor
 
-### **Step7**
+### **Step6**
 
  Once supervisor is installed then configure it from 
    
@@ -108,7 +100,7 @@ Daemon : Running queue:work with --daemon option forces the queue worker to cont
 Once the configuration file has been created, we have to update the Supervisor configuration and start the processes using 
 the following commands:
 
-### **Step8**
+### **Step7**
 
 After configuring run the following command
    
