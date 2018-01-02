@@ -23,15 +23,7 @@ Using Redis with Faveo will maximize the performance with its queue feature. You
                           $ systemctl status redis.service
                           $ redis-cli ping
  
-**Step3**
-        
- Once you get the pong reply, then configure the **/opt/faveo/faveo-helpdesk/config/queue.php** by changing 
-
-                            Default' => 'sync' to 'Default' => 'redis' 
- 
- and save the configuration 
- 
-**Step4** 
+**Step3** 
  
  Change the directory to /opt/faveo/faveo-helpdesk and run the PHP artisan commands
                         
@@ -45,11 +37,11 @@ Using Redis with Faveo will maximize the performance with its queue feature. You
 
                                       $ php artisan view:clear
 
- **Step5**
+ **Step4**
 
  Activate the redis from the admin panel by selecting the queue settings and activating redis from the option
 
- **Step6**
+ **Step5**
 
  **Implementing supervisor**
 
@@ -75,7 +67,7 @@ You will now have access to the following commands to control Supervisor:
 
                $ service supervisord restart
 
-**Step7**
+**Step6**
 
 Once supervisor is installed and restarted then configure it from /etc/supervisord.conf' by adding the below entries
 
@@ -118,7 +110,7 @@ Tries : This flag defines the maximum number of times a job should be attempted 
 
 Once the configuration file has been created, we have to update the Supervisor configuration and start the processes using the following commands:
 
-**Step8**
+**Step7**
 After configuring the /etc/supervisord.conf file run the following commands
 
               $ supervisorctl reread
