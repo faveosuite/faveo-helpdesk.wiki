@@ -18,6 +18,7 @@ UDP: 3527, 1801
 * These port numbers may be incremented by 11 if the initial choice of RPC port is being used when Message Queuing initializes. Port 135 is queried to discover the 2xxx ports.
 
 **# Install Message Queuing**
+
 Applies To: Windows 7, Windows 8, Windows Server 2008 R2, Windows Server 2012
 
 Use this procedure to install a Message Queuing server on a computer running Windows® 7 or Windows Server® 2008 R2. A Message Queuing server can perform the following actions:
