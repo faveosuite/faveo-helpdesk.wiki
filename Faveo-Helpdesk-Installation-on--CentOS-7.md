@@ -36,20 +36,6 @@ We will create web user in this step
 
  rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm## Update PHP Repo
 
-Add MariaDB repo:
-
-vim /etc/yum.repos.d/mariadb.repo
-  
-  add
-
-# MariaDB 10.2 CentOS repository 
-# http://downloads.mariadb.org/mariadb/repositories/
-[mariadb]
-name = MariaDB
-baseurl = http://yum.mariadb.org/10.2/centos7-amd64
-gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
-gpgcheck=1
-
 ## Update Yum 
 
 `yum update -y`
@@ -79,7 +65,6 @@ php71w-xml.x86_64 \
 mod_php71w \
 php71w-opcache                                                                             
 
- yum -y install MariaDB-server MariaDB-client
 
 `systemctl stop nginx && systemctl stop php-fpm`
 
