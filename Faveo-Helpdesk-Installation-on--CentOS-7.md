@@ -32,13 +32,23 @@ We will create web user in this step
 
 ## Download EPEL keys
 
-`wget -O /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-7 https://www.faveohelpdesk.com/user-manual/code/centos7/RPM-GPG-KEY-EPEL-7.txt`
+ rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 
-`wget -O /etc/pki/rpm-gpg/RPM-GPG-KEY-remi https://www.faveohelpdesk.com/user-manual/code/centos7/RPM-GPG-KEY-remi.txt`
+ rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm## Update PHP Repo
 
-## Update PHP Repo
+Add MariaDB repo:
 
-`wget -O /etc/yum.repos.d/remi-php56-safe.repo https://www.faveohelpdesk.com/user-manual/code/centos7/repoall.txt`
+vim /etc/yum.repos.d/mariadb.repo
+  
+  add
+
+# MariaDB 10.2 CentOS repository 
+# http://downloads.mariadb.org/mariadb/repositories/
+[mariadb]
+name = MariaDB
+baseurl = http://yum.mariadb.org/10.2/centos7-amd64
+gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
+gpgcheck=1
 
 ## Update Yum 
 
@@ -56,7 +66,20 @@ We will create web user in this step
 
 ### Start Installation
 
-`yum install php-cli phpunit php-fpm php-mysql php-mcrypt php-gd php-json php-curl php-imap php-mbstring php-gd php-xmlrpc php-pdo nginx git sl mlocate dos2unix bash-completion openssl mariadb-server -y`                                                                             
+yum -y install php71w-cli.x86_64 \
+php71w-common.x86_64 \
+php71w-fpm.x86_64 \
+php71w-gd.x86_64 \
+php71w-mbstring.x86_64 \
+php71w-mcrypt.x86_64 \
+php71w-mysql.x86_64 \
+php71w-odbc.x86_64 \
+php71w-pdo.x86_64 \
+php71w-xml.x86_64 \
+mod_php71w \
+php71w-opcache                                                                             
+
+ yum -y install MariaDB-server MariaDB-client
 
 `systemctl stop nginx && systemctl stop php-fpm`
 
