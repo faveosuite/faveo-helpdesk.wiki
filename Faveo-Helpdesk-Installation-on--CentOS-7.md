@@ -52,18 +52,7 @@ We will create web user in this step
 
 ### Start Installation
 
-yum -y install php71w-cli.x86_64 \
-php71w-common.x86_64 \
-php71w-fpm.x86_64 \
-php71w-gd.x86_64 \
-php71w-mbstring.x86_64 \
-php71w-mcrypt.x86_64 \
-php71w-mysql.x86_64 \
-php71w-odbc.x86_64 \
-php71w-pdo.x86_64 \
-php71w-xml.x86_64 \
-mod_php71w \
-php71w-opcache                                                                             
+yum -y install php71w-cli.x86_64 php71w-common.x86_64 php71w-fpm.x86_64 php71w-gd.x86_64 php71w-mbstring.x86_64 php71w-mcrypt.x86_64 php71w-mysql.x86_64 php71w-odbc.x86_64 php71w-pdo.x86_64 php71w-xml.x86_64 mod_php71w php71w-opcache                                                                             
 
 
 `systemctl stop nginx && systemctl stop php-fpm`
