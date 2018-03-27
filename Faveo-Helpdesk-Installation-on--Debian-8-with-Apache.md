@@ -110,7 +110,8 @@ php -r "unlink('composer-setup.php');"
 ## Create Virtual Config file for Apache
 ```
 vi /etc/apache2/sites-available/faveo.conf`
-
+```
+```
 <VirtualHost *:80> 
 
 ServerName localhost
