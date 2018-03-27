@@ -4,7 +4,7 @@ This document will list steps to install Faveo Helpdesk on a new Debian server.
 
 We will install following dependencies in order to make Faveo Help Desk work
 - Apache
-- PHP 5.6
+- PHP 7.1 or higher
 - PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements) 
 - MariaDB
 - Composer
