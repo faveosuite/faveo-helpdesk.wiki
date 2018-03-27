@@ -35,4 +35,4 @@ Then restart Apache and go to the webapp's installation URL. For example
 http://yourhost.net/install
 ```
 
-Follow the web installation wizard to get Acelle installed on your own host.
+Follow the web installation wizard to get Faveo installed on your own host.
