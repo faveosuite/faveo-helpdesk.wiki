@@ -4,7 +4,7 @@ Then, unzip the source file
 
 ```
 cd /home/user/
-unzip faveohelpdesk
+unzip faveohelpdesk.zip
 ```
 
 Put Faveo source folder into your domain or subdomain's document root. For example, if your Faveo source is located at /home/user/support, you can configure Apache virtual host as follows, notice how DocumentRoot is setup
