@@ -1,4 +1,4 @@
-Before installing, make sure that Apache mod_rewrite is enabled and mod_security is disabled.
+Before installing, make sure that Apache **mod_rewrite** is enabled and **mod_security** is disabled.
 
 Then, unzip the source file
 
