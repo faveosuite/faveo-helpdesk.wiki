@@ -114,10 +114,10 @@ php composer-setup.php --install-dir=/usr/local/bin --filename=composer
 php -r "unlink('composer-setup.php');"
 ```
 ## Create a Virtual Host Configuration
-
-`vim /etc/apache2/sites-available/faveo.conf`
-
-Copy the contents below to above file
+```
+vim /etc/apache2/sites-available/faveo.conf
+```
+**Copy the contents below to above file**
 ```
 ` <VirtualHost *:80> `
 
