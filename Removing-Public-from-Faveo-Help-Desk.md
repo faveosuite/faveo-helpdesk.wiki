@@ -3,7 +3,8 @@ In this document we will learn on how to remove public from Faveo Help Desk URL.
 
 **The Directory structure of Faveo contains the following files & folders:**
 
-`--app`
+```
+--app`
 
 `--bootstrap`
 
@@ -53,21 +54,24 @@ In this document we will learn on how to remove public from Faveo Help Desk URL.
 
 `server.php`
 
+```
 ### Step by step instructions to remove public 
 
 **Step 1:** Create a new folder by the name “code”.
 
 **Step 2:** Move all the files except “code” and “public” to the “code” folder. The new directory structure will look something like this:
 
+```
 `code`
 
 `public`
+```
  
 **Step 3:** Move all the files from the “public” folder to out of the “public” folder.
 
 Project Directory => Code Directory =>
 The Project directory will look some what like below:-
-
+```
 `--ckeditor`
 
 `--code`
@@ -101,9 +105,9 @@ The Project directory will look some what like below:-
 `index.php`
 
 `robots.txt`
-
+```
 And the code directory will look something like this:
-
+```
 `--app`
 
 `--bootstrap`
@@ -154,7 +158,7 @@ And the code directory will look something like this:
 
 `server.php`
  
-
+```
 **Step 4:** Do create one more “public” folder inside the “code” folder because the project is using the public folder for some internal use.
 
 **Step 5:** Open the file “index.php” under the project directory.
