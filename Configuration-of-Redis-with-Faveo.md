@@ -1,6 +1,6 @@
 # Introduction
 
-Faveo can also be configured with Redis. This will help you a lot to maximize the performance of mails through Faveo. On Faveo, Its configuration is easy. We will go through the steps to configure Redis for Faveo.
+Faveo can also be configured with Redis. This will help improve system performance as emails can be qued.  We will go through the steps to configure Redis for Faveo.
 
 # Faveo Redis configuration
 
@@ -24,5 +24,4 @@ There are 4 parameters in redis configuration section.
 <b>Connection :</b> It can be connection type (default) <br />
 <b>Queue :</b> Name of the queue. You can define the name of the queue <br />
 <b>Expire :</b> Queue expiring time (by default 60) <br />
-
 
