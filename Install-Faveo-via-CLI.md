@@ -1,6 +1,10 @@
 These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements).
 
-Upload unzipped Faveo files to web server( Apache WWW folder) and follow instructions below
+## Getting Started
+
+Download the latest version of Faveo. Uncompress the files and upload files and directories in upload folder to a directory of your choice on your server. For example /faveo/, /helpdesk/ or /support/ depending on your preference. Basic knowledge of using FTP is a plus at this stage. If you don't know how to use FTP, we would recommend you read the documentation supplied with your FTP client and learn the basics of uploading and setting permissions on files. Faveo installer needs to be able to write and modify database.php found in the code/config/ directory.
+
+Once all of the above steps are complete, you can complete the installation with the steps explained below
 
 ## Step 1 
 The initial command to install faveo using CLI is
