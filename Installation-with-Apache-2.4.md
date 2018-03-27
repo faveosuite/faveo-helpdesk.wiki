@@ -13,9 +13,9 @@ Put Faveo source folder into your domain or subdomain's document root. For examp
 ```
 <VirtualHost *:80>
   ServerName yourhost.net
-  DocumentRoot "/home/user/support/public"
+  DocumentRoot "/home/user/faveo/public"
   Options Indexes FollowSymLinks
-  <Directory "/home/user/support/public">
+  <Directory "/home/user/faveo/public">
     AllowOverride All
     Require all granted
   </Directory>
@@ -25,8 +25,8 @@ Put Faveo source folder into your domain or subdomain's document root. For examp
 Change the director/file's owner to Apache's running user, to make sure it has proper permission on your source files. If you are on Ubuntu, the default user that Apache runs under is www-data (and it is apache for CentOS/RedHat).
 
 ```
-sudo chown www-data:www-data -R /home/user/support
-sudo chmod 775 -R /home/user/support
+sudo chown www-data:www-data -R /home/user/faveo
+sudo chmod 775 -R /home/user/faveo
 ```
 
 Then restart Apache and go to the webapp's installation URL. For example
