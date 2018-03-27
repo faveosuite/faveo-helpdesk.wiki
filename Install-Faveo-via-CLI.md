@@ -1,3 +1,7 @@
+These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements).
+
+Upload unzipped Faveo files to web server( Apache WWW folder) and follow instructions below
+
 ## Step 1 
 The initial command to install faveo using CLI is
 `php artisan install:faveo `
