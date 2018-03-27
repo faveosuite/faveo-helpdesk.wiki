@@ -34,15 +34,15 @@ useradd -r www-data && usermod -G www-data www-data
 
 wget -O /tmp/nginx-gpg.key http://nginx.org/keys/nginx_signing.key && apt-key add /tmp/nginx-gpg.key
 
-wget -O /etc/apt/sources.list.d/Nginx-stable.list http://ladybirdweb.com/support/uploads/ubuntu16.04/nginx-stable-repo.txt   
+wget -O /etc/apt/sources.list.d/Nginx-stable.list https://support.ladybirdweb.com/uploads/ubuntu16.04/nginx-stable-repo.txt   
 
-wget -O /tmp/ondrej-ppa-gpg.key http://ladybirdweb.com/support/uploads/ubuntu16.04/ppa_ondrej-php-gpg-key.txt && apt-key add /tmp/ondrej-ppa-gpg.key 
+wget -O /tmp/ondrej-ppa-gpg.key https://support.ladybirdweb.com/uploads/ubuntu16.04/ppa_ondrej-php-gpg-key.txt && apt-key add /tmp/ondrej-ppa-gpg.key 
 
-wget -O /etc/apt/sources.list.d/ondrej-php-trusty.list http://ladybirdweb.com/support/uploads/ubuntu16.04/ppa_ondrej-php-repo.txt
+wget -O /etc/apt/sources.list.d/ondrej-php-trusty.list https://support.ladybirdweb.com/uploads/ubuntu16.04/ppa_ondrej-php-repo.txt
 
-wget -O /tmp/mariadb-gpg.key http://ladybirdweb.com/support/uploads/ubuntu16.04/mariadb-gpg-key.txt && apt-key add /tmp/mariadb-gpg.key
+wget -O /tmp/mariadb-gpg.key https://support.ladybirdweb.com/uploads/ubuntu16.04/mariadb-gpg-key.txt && apt-key add /tmp/mariadb-gpg.key
 
-wget -O /etc/apt/sources.list.d/MariaDB101.list http://ladybirdweb.com/support/uploads/ubuntu16.04/mariadb101-repo.txt
+wget -O /etc/apt/sources.list.d/MariaDB101.list https://support.ladybirdweb.com/uploads/ubuntu16.04/mariadb101-repo.txt
 ```
 ## Update your system
 ```
@@ -77,15 +77,15 @@ service nginx stop
 
 mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back
 
-wget -O /etc/nginx/nginx.conf http://ladybirdweb.com/support/uploads/ubuntu16.04/faveo-nginx-conf.txt
+wget -O /etc/nginx/nginx.conf https://support.ladybirdweb.com/uploads/ubuntu16.04/faveo-nginx-conf.txt
 
-wget -O /etc/nginx/conf.d/faveo-helpdesk.conf http://ladybirdweb.com/support/uploads/ubuntu16.04/faveo-helpdesk-conf.txt
+wget -O /etc/nginx/conf.d/faveo-helpdesk.conf https://support.ladybirdweb.com/uploads/ubuntu16.04/faveo-helpdesk-conf.txt
 ```
 **Edit the faveo-helpdesk.conf with your domain name**
 ```
 rm -rf /etc/nginx/conf.d/default.conf
 
-wget -O /etc/php/7.1/fpm/pool.d/faveo_php.conf http://ladybirdweb.com/support/uploads/ubuntu16.04/faveo_php-conf.txt
+wget -O /etc/php/7.1/fpm/pool.d/faveo_php.conf https://support.ladybirdweb.com/uploads/ubuntu16.04/faveo_php-conf.txt
 ```
 ## Copy Faveo Help Desk from Github
 
