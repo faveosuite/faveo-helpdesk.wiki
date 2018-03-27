@@ -1,3 +1,5 @@
+These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements).
+
 **Faveo Installation through GUI install wizard:**
 
 Faveo comes with web-based installer to help guide you through the installation process. While the installer provides step by step guide during the installation process, it's important and helpful to have general knowledge about Web servers, PHP and MySQL.
