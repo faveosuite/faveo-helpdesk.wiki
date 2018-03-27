@@ -19,3 +19,7 @@ Once all of the above steps are complete, you can complete the installation and 
 Congratulations! Faveo is installed and operational! Go to browser and open Faveo URL to login.
 
 Note that the installer performs basic configuration, required to get Faveo up and running. Further configuration is required post-install, make the system fully functional.
+
+To use Faveo following configuration needs to be done post install
+- Set [Cron](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler) URL
+- Configure [email](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Attaching-an-email-address-with-Faveo)
