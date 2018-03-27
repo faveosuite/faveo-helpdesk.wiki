@@ -5,10 +5,12 @@ This document will list on how to install Faveo Help Desk on a new CentOS server
 We will install following dependencies in order to make Faveo Help Desk work
 - NGINX
 - PHP 7.1
-- PHP Extensions: 
+- PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 - MySQL/MariaDB
 - Composer
 - Cron Job
+
+Read the detailed list of [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 
 We are using vi editor throughout to open and edit file, you can use nano editor also
 
@@ -33,9 +35,11 @@ We will create web user in this step
 
 ## Download EPEL keys
 
+```
  rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 
  rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
+```
 
 ## Update Yum 
 
@@ -52,19 +56,21 @@ We will create web user in this step
 - Openssl
 
 ### Start Installation
-
+```
 yum -y install php71w-cli.x86_64 php71w-common.x86_64 php71w-fpm.x86_64 php71w-gd.x86_64 php71w-mbstring.x86_64 php71w-mcrypt.x86_64 php71w-mysql.x86_64 php71w-odbc.x86_64 php71w-pdo.x86_64 php71w-xml.x86_64 mod_php71w php71w-opcache                                                                             
 
-
-`systemctl stop nginx && systemctl stop php-fpm`
+systemctl stop nginx && systemctl stop php-fpm
+```
 
 ## Configure Nginx
 
 Create copy of Nginx default config file
 
-`mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back`
+```
+mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back
 
-`wget -O /etc/nginx/nginx.conf https://www.faveohelpdesk.com/user-manual/code/centos7/nginx-conf.txt`
+wget -O /etc/nginx/nginx.conf https://www.faveohelpdesk.com/user-manual/code/centos7/nginx-conf.txt
+```
 
 ## Edit domain
 
@@ -82,47 +88,51 @@ Remove default config file
 
 ## Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
 
- `mkdir -p /opt/faveo/log && mkdir -p /opt/faveo/run`
+```
+mkdir -p /opt/faveo/log && mkdir -p /opt/faveo/run
 
- `git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-helpdesk`
+git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-helpdesk`
 
-`chown -R www-data:www-data /opt/faveo `
+chown -R www-data:www-data /opt/faveo 
 
-`chmod -R 755  /opt/faveo`
+chmod -R 755  /opt/faveo
 
-`chmod -R 755  /opt/faveo/faveo-helpdesk`
+chmod -R 755  /opt/faveo/faveo-helpdesk
 
-`chmod -R 755  /opt/faveo/faveo-helpdesk/storage`
+chmod -R 755  /opt/faveo/faveo-helpdesk/storage
 
-`rm -rf /opt/faveo/faveo-helpdesk/example.env`
+rm -rf /opt/faveo/faveo-helpdesk/example.env
+```
 
 ## Start Mysql and Create Database for faveo
+```
+service mysql start
 
-`service mysql start`
+mysql_secure_installation
 
-`mysql_secure_installation`
+mysql -u root -p
 
-`mysql -u root -p`
+CREATE DATABASE faveo;
 
-`CREATE DATABASE faveo;`
+GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';
 
-`GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';`
+FLUSH PRIVILEGES;`
 
-`FLUSH PRIVILEGES;`
-
-`quit`
+quit
+```
 
 ## Start all services
+```
+setenforce 0
 
-`setenforce 0`
+iptables -F
 
-`iptables -F`
+service php-fpm start
 
-`service php-fpm start`
+service nginx start
 
-`service nginx start`
-
-`service mysql start`
+service mysql start
+```
 
 ## Install Composer by changing the directory to faveo folder
 
@@ -131,14 +141,14 @@ Remove default config file
 ## Setup Cron
 Path can vary according to your server.
 This cron is set for every 1 minute fetching.
+```
+crontab -e
 
-`crontab -e`
-
-`* * * * * php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1`
-
+* * * * * php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1`
+```
 ## Install Faveo
 
-Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard/_edit) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
+Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
 
 You can access Faveo url in the browser
 
