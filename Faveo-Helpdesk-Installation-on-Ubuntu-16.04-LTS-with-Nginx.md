@@ -112,11 +112,11 @@ In case you want to upload the Faveo files from your local system to your server
 `scp username@source:/location/to/file username@destination:/where/to/put`
  
 ## Start Mysql and create database for Faveo
+```
+service mysql start
 
-`service mysql start`
-
-`mysql_secure_installation`
-
+mysql_secure_installation
+```
 ## In this method provide mysql a strong password
 ```
 mysql -u root -p
