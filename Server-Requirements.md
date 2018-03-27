@@ -1,5 +1,3 @@
-# 1. Requirement 
-
 The Faveo has a few system requirements.
 
 * **Operating System:** Linux (RedHat, Fedora, CentOS, Debian, Ubuntu, etc.). We have not yet tested on Windows or Mac OS for production.  
