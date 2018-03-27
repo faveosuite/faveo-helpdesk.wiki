@@ -12,9 +12,6 @@ Below are the PHP extensions that are required for installing Faveo:
 * Mbstring PHP Extension
 * Tokenizer PHP Extension
 * IMAP PHP Extension
-* IMAP PHP Extension
-* PDO Driver
-* OpenSSL
 * PHP Zip Archive
 * Socket
 * GD PHP extension
