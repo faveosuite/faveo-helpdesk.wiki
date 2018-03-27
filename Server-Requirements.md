@@ -28,3 +28,5 @@ Use Faveo probe to test if your server is suitable to install/run Faveo
 **Link:** https://github.com/ladybirdweb/faveo-probe
 
 **PS:** Faveo probe cannot test if pretty url or search engine friendly url's are enabled on your server
+
+After the server configuration has been done and above listed items are installed and configured you can get started with Faveo installation as listed [here](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) 
