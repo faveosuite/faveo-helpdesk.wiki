@@ -17,6 +17,3 @@ SCREENSHOT
 
 **Note:** if you are on other web hosting manager like Plesk, DirectAdmin, Kloxo... the same rules apply. The key is to set Faveo `public` folder as the document root of your domain or subdomain.
 
-```diff
-+ support.mydomain.com
-```
