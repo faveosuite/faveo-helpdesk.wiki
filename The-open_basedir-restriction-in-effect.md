@@ -1,7 +1,12 @@
+```
 ERROR: The directory [/storage/app] must be writable by the web server.
+
 ERROR: The directory [/storage/framework] must be writable by the web server.
+
 ERROR: The directory [/storage/logs] must be writable by the web server.
+
 ERROR: The directory [/bootstrap/cache] must be writable by the web server.
+```
 
 although you are sure the directories are already writable.
 
