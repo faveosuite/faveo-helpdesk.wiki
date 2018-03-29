@@ -7,11 +7,11 @@ The steps are as follows
 - By default, cPanel will then create a webroot folder (document root) for your subdomain at `/support.mydomain.com/`
 - Upload Faveo source files to the subdomain webroot folder. The file structure should look like this: 
 
-SCREENSHOT
+`SCREENSHOT`
 
 - After you have uploaded the source files, it is important to change the subdomain's document root to the `public ` folder of Faveo
 
-SCREENSHOT
+`SCREENSHOT`
 
 - Now you can access Acelle Mail at: `https://support.mydomain.com`. Follow the web installation wizard and you will get Faveo installed on your own host.
 
