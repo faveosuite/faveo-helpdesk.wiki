@@ -14,3 +14,6 @@ Use either one
 **CLI Cron** - This is a single cron URL for all services. This is preferred URL and use this link in cron job.
 
 **Curl Cron** - This has multiple cron URL's for different services. This is not preferred, for some reason if CLI doesn't work on your server then use this
+
+**Screenshot of cron page from cPanel**
+![Cron](https://www.faveohelpdesk.com/user-manual/images/cron.jpg)
