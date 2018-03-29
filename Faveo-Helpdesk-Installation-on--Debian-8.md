@@ -30,6 +30,7 @@ iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW,ESTABLISHED -j A
 
 iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT
 ```
+**PS:** You have to reset the firewall and iptables to your specifications
 ## Create a user for faveo and Install common packages
 ```
 useradd -r www-data && usermod -G www-data www-data
