@@ -1,0 +1,6 @@
+If you are getting an error similar to the following while opening the webapp:
+```
+Error -
+The requested URL /install was not found on this server.
+```
+Then it is very likely that `mod_rewrite` is not yet enabled for your web application server. Please turn it on, restar the Apache/Nginx web server and refresh the page
