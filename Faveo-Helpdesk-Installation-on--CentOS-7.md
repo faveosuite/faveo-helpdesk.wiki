@@ -14,7 +14,7 @@ Read the detailed list of [server requirement](https://github.com/ladybirdweb/fa
 
 We are using vi editor throughout to open and edit file, you can use nano editor also
 
-## Configure IPtables
+## Configure IP Tables
 Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
 
 ```
