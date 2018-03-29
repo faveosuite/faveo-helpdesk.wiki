@@ -12,6 +12,8 @@ We will install following dependencies in order to make Faveo Helpdesk work:
 
 Read the detailed list of [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 
+We are using vi editor throughout to open and edit file, you can use nano editor also
+
 ## Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
 
 ```
