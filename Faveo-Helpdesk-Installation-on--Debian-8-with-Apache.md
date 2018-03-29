@@ -169,4 +169,4 @@ Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdes
 
 You can access Faveo url in the browser
 
-Please make note of that you have to reset the firewall and iptables to your specifications
+**PS:** You have to reset the firewall and iptables to your specifications
