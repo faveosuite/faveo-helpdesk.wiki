@@ -1,18 +1,22 @@
-It is recommended that you install Faveo onto one of your subdomains. Suppose your domain name is mydomain.com, then you may want to install Faveo on a subdomain like support.mydomain.com
+It is recommended that you install Faveo onto one of your subdomains. Suppose your domain name is `mydomain.com` , then you may want to install Faveo on a subdomain like `support.mydomain.com`
 
 The steps are as follows
 
 - Go to cPanel's **Subdomains** menu
 - Add a subdomain named **support**
-- By default, cPanel will then create a webroot folder (document root) for your subdomain at /support.mydomain.com/
+- By default, cPanel will then create a webroot folder (document root) for your subdomain at `/support.mydomain.com/`
 - Upload Faveo source files to the subdomain webroot folder. The file structure should look like this: 
 
 SCREENSHOT
 
-- After you have uploaded the source files, it is important to change the subdomain's document root to the public folder of Faveo
+- After you have uploaded the source files, it is important to change the subdomain's document root to the `public ` folder of Faveo
 
 SCREENSHOT
 
-- Now you can access Acelle Mail at: https://support.mydomain.com. Follow the web installation wizard and you will get Faveo installed on your own host.
+- Now you can access Acelle Mail at: `https://support.mydomain.com`. Follow the web installation wizard and you will get Faveo installed on your own host.
 
-**Note:** if you are on other web hosting manager like Plesk, DirectAdmin, Kloxo... the same rules apply. The key is to set Faveo public folder as the document root of your domain or subdomain.
+**Note:** if you are on other web hosting manager like Plesk, DirectAdmin, Kloxo... the same rules apply. The key is to set Faveo `public` folder as the document root of your domain or subdomain.
+
+```diff
++ support.mydomain.com
+```
