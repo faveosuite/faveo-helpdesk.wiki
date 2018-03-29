@@ -7,7 +7,7 @@
 * [Installation with cPanel](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installation-with-cPanel)
 * [Cron Job or any Job scheduler](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler)
 * [Removing Public from Faveo Help Desk](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Removing-Public-from-Faveo-Help-Desk)
-* [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Nginx](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS)
+* [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Nginx](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Nginx)
 * [Faveo Helpdesk Installation on CentOS 7 with Nginx](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--CentOS-7)
 * [Faveo Helpdesk Installation on Debian 8 with Nginx](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--Debian-8)
 * [Faveo Helpdesk Installation on Windows Server 2012](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Windows-Server-2012-R2)
