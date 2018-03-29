@@ -16,4 +16,4 @@ Use either one
 **Curl Cron** - This has multiple cron URL's for different services. This is not preferred, for some reason if CLI doesn't work on your server then use this
 
 **Screenshot of cron page from cPanel**
-![Cron](https://www.faveohelpdesk.com/user-manual/images/cron.jpg)
+![Cron](https://www.faveohelpdesk.com/user-manual/images/cpanel/cron.jpg)
