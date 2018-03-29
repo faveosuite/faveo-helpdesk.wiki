@@ -40,6 +40,9 @@ Welcome to the Faveo Helpdesk wiki!
 * [Faveo Release notes & upgrade guide for V1.0.7](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Release-notes-&-upgrade-guide-for-V1.0.7)
 
 **Known Issues**
+* [The open_basedir restriction in effect](https://github.com/ladybirdweb/faveo-helpdesk/wiki/The-open_basedir-restriction-in-effect)
+* [404 Not Found](https://github.com/ladybirdweb/faveo-helpdesk/wiki/404-Not-Found)
+* [500 Internal Server Error](https://github.com/ladybirdweb/faveo-helpdesk/wiki/500-Internal-Server-Error)
 * [Bug after update from 1.0.7.4 to 1.0.7.5 or higher version](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Bug-after-update-from-1.0.7.4-to-1.0.7.5-or-higher-version)
 * [Syntax error, unexpected ‘var’(T_VAR), expecting ‘;’](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Syntax-error,-unexpected-‘var’(T_VAR),-expecting-‘;’)
 
