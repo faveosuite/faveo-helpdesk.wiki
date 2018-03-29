@@ -31,6 +31,8 @@ iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW,ESTABLISHED -j A
 
 iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT
 ```
+**PS:** You have to reset the firewall and iptables to your specifications
+
 ## Create a user for Faveo and update all the repos
 
 ```
