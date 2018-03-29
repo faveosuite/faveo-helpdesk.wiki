@@ -2,8 +2,8 @@ It is recommended that you install Faveo onto one of your subdomains. Suppose yo
 
 The steps are as follows
 
-- Go to cPanel's Subdomains menu
-- Add a subdomain named marketing
+- Go to cPanel's **Subdomains** menu
+- Add a subdomain named **support**
 - By default, cPanel will then create a webroot folder (document root) for your subdomain at /support.mydomain.com/
 - Upload Faveo source files to the subdomain webroot folder. The file structure should look like this: 
 
