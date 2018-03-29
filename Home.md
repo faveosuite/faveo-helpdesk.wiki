@@ -6,6 +6,7 @@ Welcome to the Faveo Helpdesk wiki!
 * [CLI Install](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI)
 * [Server Requirements](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 * [Installation with Apache](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installation-with-Apache-2.4)
+* [Installation with cPanel](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installation-with-cPanel)
 * [Cron Job or any Job scheduler](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler)
 * [Removing Public from Faveo Help Desk](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Removing-Public-from-Faveo-Help-Desk)
 * [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Nginx](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Nginx)
