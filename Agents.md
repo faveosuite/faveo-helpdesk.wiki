@@ -11,8 +11,7 @@ Go to Admin panel > Staff > Agent > Create agent
 
 **Role:** You have an option to make the user role as an admin or agent. Kindly do so by clicking on the corresponding radio button.
 
-**Access Permission:** You can add multiple permissions that you wish to grant to the user.
- _NOTE:_ If you want an agent to see all tickets, assign Global access permission to that particular agent.              
+**Assigned Group:** Here you can assign an agent to a particular group to give them certain permissions.
 
 **Primary Department:** You can assign your agent/ admin to a specific group or department by selecting a department from the drop down menus or create one. (refer to department section).
 
