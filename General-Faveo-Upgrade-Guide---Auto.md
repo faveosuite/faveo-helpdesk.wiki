@@ -10,12 +10,12 @@ The basic requirement for an auto update are :-
 _If the above requirements are not meet, faveo does not allow user to update the system._
 
 
-## Updates Notification: 
+## Updates Notification
 When a new version is released faveo will automatically update the user via in app notification. 
 
  
 
-## To update the application follow the steps :
+## To update the application follow the steps 
 
 Click on the “click here” link shown in the above example(image).
 
