@@ -2,7 +2,7 @@
 We have introduced a new feature Auto Updates where the Faveo system will update to the latest version automatically.
 
 ## Requirements
-    The basic requirement for an auto update are :-
+The basic requirement for an auto update are :-
 - A valid subscribed user
 - Active order_number, serial_key/serial_number
 - Registered domain with faveo.
@@ -11,7 +11,7 @@ _If the above requirements are not meet, faveo does not allow user to update the
 
 
 ## Updates Notification: 
-    When a new version is released faveo will automatically update the user via in app notification. 
+When a new version is released faveo will automatically update the user via in app notification. 
 
  
 
