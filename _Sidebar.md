@@ -30,7 +30,7 @@
 * [Attaching an email address with Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Attaching-an-email-address-with-Faveo)
 * [Email Setting](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Email-Setting)
 
-**Release & Upgrades Notes**
+**Release & Upgrade Notes**
 * [General Faveo Upgrade Guide Manual](https://github.com/ladybirdweb/faveo-helpdesk/wiki/General-Faveo-Upgrade-Guide---Manual)
 * [General Faveo Upgrade Guide Auto](https://github.com/ladybirdweb/faveo-helpdesk/wiki/General-Faveo-Upgrade-Guide---Auto)
 * [Upgrade guide to v1.9.2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Upgrade-guide-to-v1.9.2)
