@@ -20,7 +20,8 @@ When a new version is released faveo will automatically update the user via in a
 Click on the “click here” link shown in the above example(image).
 
 
-You will be redirected to an update page:- 
+You will be redirected to an update page:
+
 If the user does not meet the requirement we will get a different message. 
 
 
