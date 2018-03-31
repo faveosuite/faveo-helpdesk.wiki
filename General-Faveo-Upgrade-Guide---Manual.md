@@ -15,43 +15,57 @@ Once you have the zip archive of latest version you can follow the steps mention
 - Compress your existing Faveo’s directory and take a backup of it.
 - Upload and extract the zip archive on your Faveo system server
 - Rename your existing application to old_name-old (appended -old in name)
-Eg: If name is support than change it to support-old
+**E.g:** If name is support than change it to support-old
 - Rename newly extracted zip archive directory to old_name (name of your faveo system)
-Eg: rename to support
+**E.g:** rename to support
 - Move or copy following files from old to new system as described below
-Copy “.env” file from old directory to new directory
+Copy `.env` file from old directory to new directory
+
           If public is present in Faveo system URL
-                           > From :- Old-Root-directory
-                 > to :- New-Root-directory    
-                      If public is not present in Faveo system URL
-            > From :- Old-Root-directory/code
+
+                 > From :- Old-Root-directory
+                 > to :- New-Root-directory   
+ 
+          If public is not present in Faveo system URL
+
+                 > From :- Old-Root-directory/code
                  > to :- New-Root-directory/code
 
 To copy user uploaded profile pictures and logo images copy “uploads” directory from old directory to new directory
+
           If public is present in Faveo system URL
-                           > From :- Old-Root-directory/public
+
+                 > From :- Old-Root-directory/public
                  > to :- New-Root-directory/public    
-                      If public is not present in Faveo system URL
-            > From :- Old-Root-directory
+
+          If public is not present in Faveo system URL
+
+                 > From :- Old-Root-directory
                  > to :- New-Root-directory
 
 To copy ticket attachments and inline images added by users/agents on tickets copy “attachments” and “private” directories(if exist) from old directory to new directory
-    If public is present in Faveo system URL
-                           > From :- Old-Root-directory/storage/app
+    
+          If public is present in Faveo system URL
+                 
+                 > From :- Old-Root-directory/storage/app
                  > to :- New-Root-directory/storage/app
-                       If public is not present in Faveo system URL
-            > From :- Old-Root-directory/code/storage/app
+
+          If public is not present in Faveo system URL
+
+                 > From :- Old-Root-directory/code/storage/app
                  > to :- New-Root-directory/code/storage/app
 
 Copy your custom language (if you’ve added your custom language package in the system)
-    If public is present in Faveo system URL
-                           > From :- Old-Root-directory/resources/lang
+         
+          If public is present in Faveo system URL
+                 
+                 > From :- Old-Root-directory/resources/lang
                  > to :- New-Root-directory/resources/lang
-                      If public is not present in Faveo system URL
-            > From :- Old-Root-directory/code/resources/lang
+
+          If public is not present in Faveo system URL
+
+                 > From :- Old-Root-directory/code/resources/lang
                  > to :- New-Root-directory/code/resources/lang
-
-
 
 ## Database Updates
 ### SQL Dump method
@@ -91,7 +105,6 @@ Check email settings are working fine.
 - Try to send test emails from all configured mail in the system
 - If you are receiving email then everything is setup.
 - If not try to update email settings.
-
 
 
 
