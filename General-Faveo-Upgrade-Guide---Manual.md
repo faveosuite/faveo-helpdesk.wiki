@@ -70,6 +70,7 @@ Copy your custom language (if you’ve added your custom language package in the
 ## Database Updates
 ### SQL Dump method
 Take a backup of your current database and import update sql dumps to update your database. Update database sql dumps can be find in your new system. To update database you just need to import these dumps in increasing order of version.
+
 **Example:** If you are updating Faveo v1.9.5 to v1.9.15 you have to dump updatedatbase.sql from each directory named as “update from x to y” where x denotes current version and y denotes new version in increasing order of version. So for given example we have to dump updatedatabase.sql from
 - Update from 1.9.5 to 1.9.14-beta
 - Update from 1.9.14-beta to 1.9.14
