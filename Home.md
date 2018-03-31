@@ -30,7 +30,9 @@ Welcome to the Faveo Helpdesk wiki!
 * [Attaching an email address with Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Attaching-an-email-address-with-Faveo)
 * [Email Setting](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Email-Setting)
 
-**Release Notes**
+**Release & Upgrades Notes**
+* [General Faveo Upgrade Guide Manual](https://github.com/ladybirdweb/faveo-helpdesk/wiki/General-Faveo-Upgrade-Guide---Manual)
+* [General Faveo Upgrade Guide Auto](https://github.com/ladybirdweb/faveo-helpdesk/wiki/General-Faveo-Upgrade-Guide---Auto)
 * [Upgrade guide to v1.9.2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Upgrade-guide-to-v1.9.2)
 * [Upgrade guide to v1.9.0](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Upgrade-guide-to-v1.9.0)
 * [How to update v1.0.7.9 to v1.0.8.0](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-update-v1.0.7.9-to-v1.0.8.0)
