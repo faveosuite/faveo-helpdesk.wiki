@@ -2,6 +2,7 @@
 This article list down the steps on how to upgrade from one(existing) version of Faveo to another(latest).
 There are two ways to upgrade using system's auto upgrade option or to manually update. We recommend using auto update option
 In any case do take backup of file system and database before starting with this process.
+This document is for manual update.
 
 ## Getting started with the update
 You may download the latest version of Faveo from the billing application https://www.faveohelpdesk.com/billing
