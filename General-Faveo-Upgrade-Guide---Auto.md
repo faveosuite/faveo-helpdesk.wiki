@@ -20,8 +20,7 @@ When a new version is released faveo will automatically update the user via in a
 
 1. Click on the “click here” link shown in the below example(image).
 
-![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/notification.jpg)
-
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/notification-screen.jpg)
 
 2. You will be redirected to an update page:
 
