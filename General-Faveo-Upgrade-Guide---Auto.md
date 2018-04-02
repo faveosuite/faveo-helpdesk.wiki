@@ -25,21 +25,35 @@ When a new version is released faveo will automatically update the user via in a
 
 2. You will be redirected to an update page:
 
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/update-screen.jpg)
+
 3. If the user does not meet the requirement we will get a different message. 
+
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/not-permitted.jpg)
 
 The above message is displayed if the order_number, serial_key or domain is mismatched. A user can always verify their details with faveo billing site https://www.faveohelpdesk.com/billing/public/login
 
 
 4. If faveo is not able to verify the user’s order number or serial_key, the system will automatically redirect the user to a page to enter all the details.
 
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/update-order-details.jpg)
+
 
 5. Before updating the system faveo creates an automated backup. Even though the system automatically creates a backup we recommend users to create a backup of faveo.
+
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/backup.jpg)
 
 
 6. Once the backup is created we can click on the update button (show in step 2 ). We will get a pop up message to confirm click on update.
 
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/update-modal.jpg)
+
+
 
 7. Once the updates is started faveo creates a system backup.
+
+
+
 
 8. Once the backup is completed faveo will start downloading the updates files
 
