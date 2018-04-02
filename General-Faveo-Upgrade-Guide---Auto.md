@@ -41,7 +41,6 @@ The above message is displayed if the order_number, serial_key or domain is mism
 
 5. Before updating the system faveo creates an automated backup. Even though the system automatically creates a backup we recommend users to create a backup of faveo.
 
-![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/backup.jpg)
 
 
 6. Once the backup is created we can click on the update button (show in step 2 ). We will get a pop up message to confirm click on update.
@@ -52,7 +51,7 @@ The above message is displayed if the order_number, serial_key or domain is mism
 
 7. Once the updates is started faveo creates a system backup.
 
-
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/backup.jpg)
 
 
 8. Once the backup is completed faveo will start downloading the updates files
@@ -63,4 +62,3 @@ The above message is displayed if the order_number, serial_key or domain is mism
 
 
 10. Once the update process is complete we will see a message “Your system has been updated successfully”
-
