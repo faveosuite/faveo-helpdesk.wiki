@@ -24,6 +24,10 @@ Welcome to the Faveo Helpdesk wiki!
 * [How to edit or change the footer in faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-edit-or-change-the-footer-in-faveo)
 * [How to change agent and admin panel Faveo logo link and logo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-change-agent-and-admin-panel-Faveo-logo-link-and-logo)
 
+**Agent's Guide**
+* [Internal Notes](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Internal-Notes)
+* [Assign ticket](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Assign-ticket)
+
 **Email Integration**
 
 * [How to check if outgoing email is working](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-check-if-outgoing-email-is-working)
