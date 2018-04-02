@@ -17,12 +17,21 @@
 * [Configuration of Redis with Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configuration-of-Redis-with-Faveo)
 
 
-
 **Administrator's Guide**
 * [Faveo File Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-File-Storage)
 * [Change client side theme color](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Change-client-side-theme-color)
 * [How to edit or change the footer in faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-edit-or-change-the-footer-in-faveo)
 * [How to change agent and admin panel Faveo logo link and logo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/How-to-change-agent-and-admin-panel-Faveo-logo-link-and-logo)
+* [Agents](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Agents)
+* [Departments](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Departments)
+* [Team](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Teams)
+* [Priority](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Priority)
+* [SLA](https://github.com/ladybirdweb/faveo-helpdesk/wiki/SLA-Plans)
+* [Workflow](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Workflow)
+
+**Agent's Guide**
+* [Internal Notes](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Internal-Notes)
+* [Assign ticket](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Assign-ticket)
 
 **Email Integration**
 
