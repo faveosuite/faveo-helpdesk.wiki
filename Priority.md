@@ -7,7 +7,7 @@ Go to Admin panel> Manage > Priority > Create ticket priority
 
 **Priority Description:** Describe the priority in the text box. (For example: “The highest possible priority”).
 
-**Priority Colour: **Select a colour for this priority, (for example ‘emergency’ can be given red)
+**Priority Colour:** Select a colour for this priority, (for example ‘emergency’ can be given red)
 
 **Status & Visibility:** Ensure the Status is set to Active so that all the features are accessible in the agent and the client panel. And the Visibility is set to Public so that the new priority will be active and visible in the client portal.
 
