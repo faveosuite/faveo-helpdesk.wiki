@@ -13,7 +13,7 @@ The basic requirement for an auto update are :-
 ## Updates Notification
 When a new version is released faveo will automatically update the user via in app notification. 
 
-
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/notification.jpg)
 
  
 
