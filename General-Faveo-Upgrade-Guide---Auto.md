@@ -3,11 +3,11 @@ We have introduced a new feature Auto Updates where the Faveo system will update
 
 ## Requirements
 The basic requirement for an auto update are :-
-* - A valid subscribed user
-* - Active order_number, serial_key/serial_number
-* - Registered domain with faveo.
+*  A valid subscribed user
+*  Active order_number, serial_key/serial_number
+*  Registered domain with faveo.
 
-_**If the above requirements are not meet, faveo does not allow user to update the system._**_
+**If the above requirements are not meet, faveo does not allow user to update the system.**
 
 
 ## Updates Notification
