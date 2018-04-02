@@ -7,7 +7,7 @@ The basic requirement for an auto update are :-
 *  Active order_number, serial_key/serial_number
 *  Registered domain with faveo.
 
-**If the above requirements are not meet, faveo does not allow user to update the system.**
+**If the above requirements are not met, faveo does not allow user to update the system.**
 
 
 ## Updates Notification
@@ -62,7 +62,7 @@ The above message is displayed if the order_number, serial_key or domain is mism
 ![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/download.jpg)
 
 
-9. Once the download is completed faveo will start to update the system. During the time to upgrade the application will be in maintenance mode _(during maintenance mode none of the pages are accessible)_
+9. Once the download is completed faveo will start to update the system. While updating, the application will be in maintenance mode _(during maintenance mode none of the pages are accessible)_
 	_**Note: During the update process we should not close or refresh the page**_
 
 ![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/upgrading.jpg)
