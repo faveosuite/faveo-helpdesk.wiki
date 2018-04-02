@@ -34,6 +34,7 @@ When a new version is released faveo will automatically update the user via in a
 The above message is displayed if the order_number, serial_key or domain is mismatched. A user can always verify their details with faveo billing site https://www.faveohelpdesk.com/billing/public/login
 
 
+
 4. If faveo is not able to verify the user’s order number or serial_key, the system will automatically redirect the user to a page to enter all the details.
 
 ![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/update-order-details.jpg)
@@ -49,16 +50,26 @@ The above message is displayed if the order_number, serial_key or domain is mism
 
 
 
-7. Once the updates is started faveo creates a system backup.
+
+7. Once the update process is started faveo creates a system backup.
 
 ![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/backup.jpg)
 
 
+
 8. Once the backup is completed faveo will start downloading the updates files
+
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/download.jpg)
 
 
 9. Once the download is completed faveo will start to update the system. During the time to upgrade the application will be in maintenance mode _(during maintenance mode none of the pages are accessible)_
 	_**Note: During the update process we should not close or refresh the page**_
+
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/upgrading.jpg)
+
+
+
+![](http://www.faveohelpdesk.com/user-manual/images/uploads%20auto-update%20%20images/MaintenanceMode.jpg)
 
 
 10. Once the update process is complete we will see a message “Your system has been updated successfully”
