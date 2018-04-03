@@ -3,7 +3,7 @@ If you wish to prevent someone from sending emails on your Faveo account, you ca
 
 Go to **Admin panel**> **Ban Lists icon**> **Ban Email** 
 
-(Image)
+![Ban Email](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Workflow.jpg)
 
 **Ban Status:** Select the Active button to activate the ban.
 
