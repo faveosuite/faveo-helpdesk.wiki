@@ -4,7 +4,7 @@ A knowledge base is a centralized repository of informations. It contains underl
 
 Go to **Agent Panel** > **Tools** > **Knowledge Base** > **Category** > **Add Category**
 
-(Image)
+![Category](https://www.faveohelpdesk.com/user-manual/images/agent-panel/Category.jpg)
 
 * Name: You can enter the name of the category your article belongs to. For example, Release, Installation, etc.
 * Parent: Here you can link the category with the parent category if there exists any.
@@ -21,7 +21,7 @@ This displays a set of categories created.
 
 Go to **Agent Panel** > **Tools** > **Knowledge Base** > **Article** > **Add Article**
 
-(Image)
+![Articles](https://www.faveohelpdesk.com/user-manual/images/agent-panel/)
 
 * **Name:** Enter the name of the article which you would like to publish.
 * **Description:** Enter the content inside the description that you would like to publish.
@@ -43,8 +43,7 @@ To **Add Pages**,
 
 Go to **Agent Panel** > **Tools** > **Knowledge Base** > **Pages** > **Add Pages**
 
-(Image)
-
+![Pages](https://www.faveohelpdesk.com/user-manual/images/agent-panel/Pages.jpg)
 * **Name:** Enter the name of the page which you would like to publish.
 * **Description:** Enter the content inside the description that you would like to publish
 
