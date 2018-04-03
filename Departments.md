@@ -1,7 +1,7 @@
 You can create Department by performing the following steps:
 Go to Admin panel > Staff > Department > Create department
 
-(Image)
+![Department](http://www.faveohelpdesk.com/user-manual/images/admin-panel/Department.jpg)
 
 **Name:** Enter the name of the department e.g. L1 Support, L2 support, development etc.
 
