@@ -4,7 +4,7 @@ _**Debugging:**_
 
 Go to **Admin Panel**> **Error logs and debugging** > **Debugging options** 
 
-(Images)
+![Debugging](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Debugging-logs.jpg)
 
 **Debugging Mode:** Enable debugging mode to make your faveo helpdesk system bug free. 
 
