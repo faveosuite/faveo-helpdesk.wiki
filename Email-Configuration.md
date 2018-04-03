@@ -2,8 +2,7 @@ To link Faveo Helpdesk to your existing email account, perform the following ste
 
 Go to **Admin panel**> **Email** > **Emails** > **Create Email**
 
-(Image)
-
+![Email Configuration](https://www.faveohelpdesk.com/user-manual/images/admin-panel/email-confi.jpg)
 Email address: Enter your existing email ID example: abc@gmail.com
 
 From name: Provide the name that you wish to share with the clients, this will be visible in the subject line of the email sent to the client.
