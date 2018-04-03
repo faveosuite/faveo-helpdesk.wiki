@@ -1,7 +1,7 @@
 To create ticket priority follow these steps:
 Go to Admin panel> Manage > Priority > Create ticket priority 
 
-(Image)
+![Priority](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Priority.jpg)
 
 **Name:** Provide a name of the priority in the text box (such as “Emergency, High, Low”).
 
