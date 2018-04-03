@@ -1,7 +1,7 @@
 You can create an agent by performing the following steps:
 Go to Admin panel > Staff > Agent > Create agent 
 
-![Agents](http://www.faveohelpdesk.com/user-manual/images/admin-panel/Agents.jpg)
+![Agents](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Agents.jpg)
 **Agent Information:** Fill in the Agent information:
 * Choose a Username for the agent
 * User name, First name and Email address are mandatory fields, to be filled in the Agent information. Every field marked with * is mandatory.
