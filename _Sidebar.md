@@ -28,6 +28,19 @@
 * [Priority](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Priority)
 * [SLA](https://github.com/ladybirdweb/faveo-helpdesk/wiki/SLA-Plans)
 * [Workflow](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Workflow)
+* [Helptopic](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Helptopic)
+* [Default Ticket Settings](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Default-Ticket-Settings)
+* [Status](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Status)
+* [Rating](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Ratings)
+* [Close Ticket Workflow](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Close-Ticket-Workflow)
+* [Company Settings](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Company-Settings)
+* [Email](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Email-Configuration)
+* [Social Login](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Social-Login)
+* [Language](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Language)
+* [Security]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Security)
+* [Debugging/Logs]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Error-Logs-and-Debugging-Logs)
+* [Ban Emails]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Ban-Email)
+
 
 **Agent's Guide**
 * [Internal Notes](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Internal-Notes)
