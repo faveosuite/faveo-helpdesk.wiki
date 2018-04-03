@@ -1,8 +1,7 @@
 To create a workflow, follow these steps:
 Go to **Admin panel> Manage> Workflow> Create Workflow.**
 
-(Image)
-
+![Workflow](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Workflow.jpg)
 **Name:** Give a name for your new workflow.
 
 **Status:** Select the status Active to activate the workflow to enable you to edit.
