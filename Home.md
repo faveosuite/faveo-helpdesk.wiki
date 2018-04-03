@@ -45,6 +45,9 @@ Welcome to the Faveo Helpdesk wiki!
 
 
 **Agent's Guide**
+* [Dashboard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Dashboard)
+* [User Profile](https://github.com/ladybirdweb/faveo-helpdesk/wiki/User-Profile)
+* [Knowledge Base](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Knowledge-Base)
 * [Internal Notes](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Internal-Notes)
 * [Assign ticket](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Assign-ticket)
 
