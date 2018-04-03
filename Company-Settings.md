@@ -2,7 +2,7 @@ Make yourself home on Faveo website. Customize your Faveo site with your company
 
 Go to **Admin Panel**> **Settings** > **Company** 
 
-(Image)
+![Company](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Company.jpg)
 
 **Name:** Enter your company name.
 
