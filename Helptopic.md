@@ -1,7 +1,7 @@
 To create a new help topic, follow these steps:
 Go to **Admin Panel**> **Manage** > **Help Topics** > **Create Topics**
 
-(Image)
+![Helptopic](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Helptopic.jpg)
 
 **Status:** Make sure the Help Topic is activated in the system by setting its Status to Active. 
 
