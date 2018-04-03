@@ -2,8 +2,7 @@ Security is the key! This feature allows you to change your security settings, h
 
 Go to **Admin Panel**> **Settings** > **Security** 
 
-(Image)
-
+![Security](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Security.jpg)
 **Lockout Message:** This is a message that gets displayed when the user has been locked out. You can edit this message as per your requirement.
 
 **Max Login Attempts per host/user:** This is the number of incorrect login attempts granted to a user before the systems gets locked out. Provide a number in the corresponding box.
