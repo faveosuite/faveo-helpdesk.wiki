@@ -1,7 +1,7 @@
 You can create team by performing the following steps:
 Go to Admin panel > Staff > Team > Create team
 
-(Image)
+![Teams](https://www.faveohelpdesk.com/user-manual/images/admin-panel/team.jpg)
 
 **Name:** Enter name of the team example Testing_Team1
 
