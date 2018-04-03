@@ -1,8 +1,7 @@
 To create SLA plans follow these steps:
 Go to Admin Panel> Manage Section> SLA Plans Icon> Create SLA Icon
 
-(Image)
-
+![SLA](https://www.faveohelpdesk.com/user-manual/images/admin-panel/SLA.jpg)
 **Name:** Enter a name of the SLA, this is a mandatory field.
 
 **Grace Period:** This indicates the number of hours needed to resolve the ticket. For example: 6 hours, 12 hours, 18 hours and so on.
