@@ -2,8 +2,7 @@ Set your Faveo system primary language and add new language packages to the syst
 
 Go to **Admin Panel> Settings** > **Language** > Enable the preferred language that your system should reflect, from the list of languages available and accessible. 
 
-(Image)
-
+![Language](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Language.jpg)
 **Language Name:** Provide a language name 
 
 **ISO- CODE:** Provide a code (for example ‘en’ for English language).
