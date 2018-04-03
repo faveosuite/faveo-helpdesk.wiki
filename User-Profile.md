@@ -1,6 +1,6 @@
 This gives us a list of users using the helpdesk.
 
-(Image)
+![User Profile](https://www.faveohelpdesk.com/user-manual/images/agent-panel/User-Profile-1.jpg)
 
 * **Search field:** You can view the details of a particular user by entering his/her name, username, email id or phone number in the search field. 
 * **View Options:** You can view the users on the screen based on the number of Active users, All users, Banned users, Clients users, Deactivated users and Inactive users. 
@@ -12,13 +12,10 @@ Go to **Agent Panel** > **Users** > **User directory** > **Create User**
 
 Enter the following fields to create new users.
 
-(Image)
-
 _**Viewing user's profile:**_ To view a user’s profile
 Go to **Agent Panel** > **Users** > **User directory** > Select the user whose profile you wish to view.
 
-(Image)
-
+![User Profile](https://www.faveohelpdesk.com/user-manual/images/agent-panel/User-Profile-2.jpg)
 * This gives an overall view of the user, which includes the number of tickets opened, closed and deleted. You can also change the status of the tickets and merge them accordingly. 
 * You can get the user report in graphs by entering the start date and end date.
 * You can manually verify a user’s email id and phone number. The green tick symbol pointed out by the arrow mark can be used to activate/inactive the user.
