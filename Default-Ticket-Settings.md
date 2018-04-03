@@ -1,8 +1,7 @@
 To enable the default Ticket options,
 Go to **Admin panel**> **Ticket** > **Ticket** 
 
-(Image)
-
+![Ticket Details](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Ticket-Details.jpg)
 **Default Status:** Select the default Status to open, to enable the agent to work on the ticket.
 
 **Default Priority:** Here you can set the default priority, if the priority is not selected while creating a ticket then the default priority set will be considered.
