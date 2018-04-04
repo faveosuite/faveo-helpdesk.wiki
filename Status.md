@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 In a ticket support landscape, it’s imperative to know the status of your ticket. This module allows you to create new status of the tickets(“Open,” “Closed,” “Resolved), edit existing ones, and decide whether email notifications should be sent to the client when his or her ticket status changes. 
 
 Go to **Admin panel**> **Ticket** > **Status** > **Create Status**
