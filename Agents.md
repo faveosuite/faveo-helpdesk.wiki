@@ -1,3 +1,5 @@
+This module shall enable you to create and view list of all the agents, to whom you have provided access of the Faveo system. When you create a user, you can give them a username and signature and assign them to a role (either agent or administrator), then assign them to department and team.
+
 You can create an agent by performing the following steps:
 Go to Admin panel > Staff > Agent > Create agent 
 
@@ -9,6 +11,8 @@ Go to Admin panel > Staff > Agent > Create agent
 **Status:** Ensure to keep the Agent/Admin’s status set to Active -- this will allow the user(agent/ admin) in this case to use the system
 
 **Role:** You have an option to make the user role as an admin or agent. Kindly do so by clicking on the corresponding radio button.
+1. Admin: An admin can access the entire system and make the necessary changes.
+2. Agent: While an agent can work on the tickets only. 
 
 **Assigned Group:** Here you can assign an agent to a particular group to give them certain permissions.
 
