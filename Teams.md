@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 This module enables you to create a team and assign a leader to it. You can also deactivate the team, if necessary. There can be various teams under a department assigned for different business functions. This module will help you to categorize different teams to a department.
 
 You can create team by performing the following steps:
