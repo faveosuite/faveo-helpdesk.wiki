@@ -1,3 +1,7 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
+Defining SLA’s is extremely important, this not only helps in governance but also increases the efficiency of your workforce. SLA (Service Level Agreement) plan helps to complete the task in a committed time frame.  The ticket can be assigned to a SLA plan, in accordance with business operating hours, once the time limit has lapsed for the ticket to be viewed and resolved, the tickets will be automatically escalated to the concerned teams.
+
 To create SLA plans follow these steps:
 Go to Admin Panel> Manage Section> SLA Plans Icon> Create SLA Icon
 
