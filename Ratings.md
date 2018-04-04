@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 Know about your team performance and hence drive through constructive feedback. This module enable your clients to rate support, these ratings will either appear in the comment area or the HelpDesk area (the sidebar).
 For example, you could create a rating called “Reply Rating” and enabling your clients to rate your agent's reply. 
 
