@@ -8,7 +8,7 @@ Go to **Agent Panel** > **Tools** > **Knowledge Base** > **Category** > **Add Ca
 
 * Name: You can enter the name of the category your article belongs to. For example, Release, Installation, etc.
 * Parent: Here you can link the category with the parent category if there exists any.
-* Status: Always set the status as Active if the  category has to be displayed on the know base.
+* Status: Always set the status as Active if the  category has to be displayed on the knowledge base.
 * Description:  Enter the content for the category inside the box.
 
 **Save** the changes and continue. 
@@ -21,7 +21,7 @@ This displays a set of categories created.
 
 Go to **Agent Panel** > **Tools** > **Knowledge Base** > **Article** > **Add Article**
 
-![Articles](https://www.faveohelpdesk.com/user-manual/images/agent-panel/)
+![Article](https://www.faveohelpdesk.com/user-manual/images/agent-panel/Article.jpg)
 
 * **Name:** Enter the name of the article which you would like to publish.
 * **Description:** Enter the content inside the description that you would like to publish.
