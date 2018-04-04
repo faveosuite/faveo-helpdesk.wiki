@@ -1,4 +1,4 @@
-> **Applicable edition:** Faveo Helpdesk Community and Faveo Servicedesk Community
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
 
 Is it difficult to categorize your tickets? Well this has been made easy by assigning a priority to each ticket. This module can be used to create ticket priority levels. 
 For example: high, low or emergency, that gives insight to the agent as which tickets should be dealt with first. 
