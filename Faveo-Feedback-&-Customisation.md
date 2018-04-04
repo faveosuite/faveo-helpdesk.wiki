@@ -1,4 +1,4 @@
-We are a bootstrapped company based out of Bangalore, India. To sustain ourself and keep building Faveo and making it better each month, We charge $12 per hour for customisation cost.
+We are a bootstrapped company based out of Bangalore, India. To sustain ourself and keep building Faveo and making it better each month, We charge $16 per hour for customisation cost.
 
 Our suggestion:
 
