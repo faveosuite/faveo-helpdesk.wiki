@@ -12,6 +12,8 @@ _**Publish:**_
 
 * **Status:** Here the status can be selected as published if you would like to publish the page immediately or it can be saved in Drafts.
 * **Visibility:** You can set it as public or private based on your priority. 
+1. Public: All the users including the user who are not logged in can see the Pages.
+2. Private: Only the logged in users, agents and admins can see the Pages.
 
 To **view All Pages**, 
 
