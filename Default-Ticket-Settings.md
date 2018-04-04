@@ -1,3 +1,7 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
+Customize your ticket your own way! This module will help you to learn how to control your default status, default priority, and ID type/format of your tickets. You can also select how often tickets should be locked and the duration of agent collision avoidance. 
+
 To enable the default Ticket options,
 Go to **Admin panel**> **Ticket** > **Ticket** 
 
