@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 Automate your ticket closure window, this module can be used to create a workflow that closes tickets after a certain period of time, where the last conversation was from the agent.  To set the workflow for closing ticket.
 
 Go to **Admin panel**> **Ticket**> **Close Ticket Workflow Settings**
