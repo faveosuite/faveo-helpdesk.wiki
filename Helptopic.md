@@ -1,3 +1,8 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
+Well it’s difficult to manage plethora of tickets, isn’t? No more! 
+Use Help Topics to organize the tickets categorically. Learn how to create a help topic through this module. Help topics are keywords that help to manage the tickets, by organizing the tickets categorically.
+
 To create a new help topic, follow these steps:
 Go to **Admin Panel**> **Manage** > **Help Topics** > **Create Topics**
 
