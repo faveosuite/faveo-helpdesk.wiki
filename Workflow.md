@@ -1,3 +1,8 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
+Customize the ticket creation workflow based on various criteria's. This is a kind of a keyword search for you to handle your tickets appropriately and efficiently. Workflows can help you achieve this.
+For example: you can create a workflow that tells the system, all tickets that arrive by ‘email’ and that contains the word “pharmacy” (a common spam topic) should be rejected.
+
 To create a workflow, follow these steps:
 Go to **Admin panel> Manage> Workflow> Create Workflow.**
 
