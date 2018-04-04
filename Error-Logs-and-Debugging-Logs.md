@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 Make your Faveo helpdesk system bug free. You can enable debugging mode and choose whether you want to automatically send crash reports to Ladybird (Faveo Helpdesk team).
 
 _**Debugging:**_
