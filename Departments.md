@@ -1,3 +1,5 @@
+This module allows you to create and customize departments. A manager can be assigned to each department, choose the email account that each department will use to communicate with customers. Any communication/ticket received via email will be assigned to a relevant department. After creating a department, you can return to the Admin panel to assign agents to the department.
+
 You can create Department by performing the following steps:
 Go to Admin panel > Staff > Department > Create department
 
