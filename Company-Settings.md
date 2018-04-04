@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 Make yourself home on Faveo website. Customize your Faveo site with your company name, address, website, phone number and logo. You can also change portal colours.
 
 Go to **Admin Panel**> **Settings** > **Company** 
