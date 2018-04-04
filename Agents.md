@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 This module shall enable you to create and view list of all the agents, to whom you have provided access of the Faveo system. When you create a user, you can give them a username and signature and assign them to a role (either agent or administrator), then assign them to department and team.
 
 You can create an agent by performing the following steps:
