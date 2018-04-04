@@ -5,7 +5,7 @@ Automate your ticket closure window, this module can be used to create a workflo
 Go to **Admin panel**> **Ticket**> **Close Ticket Workflow Settings**
 
 ![CloseTicketWorkflow](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Close-Ticket-Workflow.jpg)
-**No. of days:** Enter the number of days (following the client’s last reply) after which the ticket will automatically close.
+**No. of days:** Enter the number of days (following the agent’s last reply) after which the ticket will automatically close.
 
 **Send email to user:** If you want to send a notification mail to user when his/her ticket has been automatically closed, click Yes.
 
