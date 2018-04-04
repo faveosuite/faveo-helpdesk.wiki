@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 In this module you can set up the email accounts that each department will use. You can also choose a protocol for incoming emails (IMAP or POP3) and the transfer protocol you want to use for outgoing emails. Before you create a department email on your Faveo systems, it is mandatory that you have existing email account of any domain that is functional and accessible. This is important to access Faveo Helpdesk.
 
 To link Faveo Helpdesk to your existing email account, perform the following steps:
