@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 Tired of managing tickets from unwanted recipients or spammers? Well, you have an option to ban certain users from sending emails to your system. You can also view the list of previously banned emails and edit anytime you want.
 If you wish to prevent someone from sending emails on your Faveo account, you can ban their email address. To ban an email, complete the following steps:
 
