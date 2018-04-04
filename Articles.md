@@ -11,7 +11,9 @@ After entering the above fields, make sure to select a category for your article
 
 _**Publish**_
 * **Status:** Here the status can be selected as published if you like to publish the article immediately or it can be saved in Drafts.
-* **Visibility:** You can set it as public or private based on your priority. 
+* **Visibility:** You can set it as public or private based on your priority.
+1. Public: All the users including the user who are not logged in can see the Articles.
+2. Private: Only the logged in users, agents and admins can see the Articles.
 
 To **view All Articles**,  
 
