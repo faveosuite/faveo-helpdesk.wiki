@@ -26,4 +26,4 @@ Go to **Admin Panel**> **Manage** > **Help Topics** > **Create Topics**
 
 **Auto assign:** When a ticket is raised with this Helptopic it can be automatically assigned to a particular agent. 
 
-**Internal Notes:** Agents can share notes here with an Agent/Admin. 
+**Internal Notes:** Here you can share the notes related to the helptopic creation, which is visible to the admins only. 
