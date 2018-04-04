@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 Security is the key! This feature allows you to change your security settings, helps you to set the maximum number of failed logins that a user can have before he/she is locked out of the system, this also helps you to set notification for users and set the timespan of the lockout.
 
 Go to **Admin Panel**> **Settings** > **Security** 
