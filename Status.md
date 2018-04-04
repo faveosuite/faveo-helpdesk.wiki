@@ -7,7 +7,7 @@ Go to **Admin panel**> **Ticket** > **Status** > **Create Status**
 ![Status](https://www.faveohelpdesk.com/user-manual/images/admin-panel/Status.jpg)
 **Name:** Provide a name for the new status.
 
-**Display Order:** Provide a number into the Display Order box, which shall indicate as to where the new status will show up in the order. For example, enter “1” if you want the new status to be at the top of the list or “2” if you want it to be second in the list.
+**Display Order:** Provide a number into the Display Order box, which shall indicate as to where the new status should apper in the order. The order list will be displayed in the Inbox page or the ticket details page under the status button. For example, enter “1” if you want the new status to appear at the top of the list or “2” if you want it to be second in the list.
 
 **Icon Class:**
 
