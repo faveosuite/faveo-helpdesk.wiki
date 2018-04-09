@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 This gives an overview of the current status of the metrics and indicates the performance of an enterprise. It is consolidated and arranged on a single screen so the information can be monitored at a glance. 
 
 ![Dashboard](https://www.faveohelpdesk.com/user-manual/images/agent-panel/Dashboard.jpg)
