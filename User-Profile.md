@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 This gives us a list of users using the helpdesk.
 
 ![User Profile](https://www.faveohelpdesk.com/user-manual/images/agent-panel/User-Profile-1.jpg)
