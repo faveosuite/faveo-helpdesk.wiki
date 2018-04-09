@@ -1,3 +1,5 @@
+> **Applicable editions:** Faveo Helpdesk Community and Faveo Servicedesk Community
+
 To **view** the internals notes,
 
 Go to Inbox > Open a ticket > You will find the internal notes below ticket details.
