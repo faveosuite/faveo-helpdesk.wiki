@@ -5,7 +5,7 @@ The overall satisfaction and reply rating can be seen on the LHS of ticket timel
 
 Go to **Admin panel**> **Ticket** > **Ratings** > **Create rating**
 
-(Image)
+![Ratings](https://www.faveohelpdesk.com/user-manual/images/agent-panel/ratings.jpg)
 
 **Rating label:** Provide a name for the rating (for example, Overall Satisfaction).
 
