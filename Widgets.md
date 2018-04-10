@@ -4,7 +4,9 @@ Go to **Admin Panel**> **Widgets Icon**> **Widgets Icon**> **Edit any existing W
 
 How to edit the footer:
 
-(Image)
+![Widget](https://www.faveohelpdesk.com/user-manual/images/agent-panel/widget.jpg)
+
+![widget](https://www.faveohelpdesk.com/user-manual/images/agent-panel/widgets2.jpg)
 
 The footer in the Helpdesk homepage consists of widgets. To edit or add information to the footer, follow these steps: 
 * Enter the Title & Content that you want to display in this widget on the homepage. 
