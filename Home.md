@@ -41,6 +41,7 @@ Welcome to the Faveo Helpdesk wiki!
 * [Security]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Security)
 * [Debugging/Logs]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Error-Logs-and-Debugging-Logs)
 * [Ban Emails]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Ban-Email)
+* [Widgets]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Widgets)
 
 
 
