@@ -79,3 +79,16 @@
 * [Contribution Guide](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Contribution-Guide)
 * [Faveo Feedback & Customisation](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Feedback-&-Customisation)
 * [Help in language translate](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Help-in-language-translate)
+
+**Knowledge Base**
+* [Category](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Category)
+* [Articles](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Articles)
+* [Pages](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Pages)
+* [Comments/Settings](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Comments-and-Settings-of-KB)
+
+**Third Party Integration**
+* [Google](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Login-with-Google)
+* [Facebook](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Social-login-with-Facebook)
+* [Twitter ](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Social-login-with-Twitter)
+* [Linkedin](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Social-login-with-Linkedin)
+* [Github](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Social-Login-with-Github)
