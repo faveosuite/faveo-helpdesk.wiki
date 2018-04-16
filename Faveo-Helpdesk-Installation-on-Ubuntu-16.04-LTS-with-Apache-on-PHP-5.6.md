@@ -103,7 +103,9 @@ a2enmod proxy_fcgi setenvif
 ```
 Check your apache server is setup on the below URL
 
-http://your IP/domain
+http://ServeryourIP or http://yourdomain.com
+
+You should see Apache default page
 
 ## Create empty Database for Faveo in MySQL
 ```
