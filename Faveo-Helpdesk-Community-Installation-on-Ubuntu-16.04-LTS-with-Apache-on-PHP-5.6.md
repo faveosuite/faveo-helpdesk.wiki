@@ -1,6 +1,6 @@
 # Introduction
 
-This document will list on how to install Faveo Help Desk on a new Ubuntu 16.04 LTS.
+This document will list steps on how to install **Faveo Helpdesk Community version v1.9.6** on a new **Ubuntu 16.04 LTS**.
 
 We will install following dependencies in order to make Faveo Helpdesk work:
 - Apache
@@ -212,4 +212,8 @@ Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdes
 
 You can access Faveo url in the browser
 
-**PS:** You have to reset the firewall and iptables to your specifications
+**PS:** 
+* You have to reset the firewall and iptables to your specifications
+* You need to follow steps yourself to harden the security of your server, server security is not covered in this article
+* Redis is recommended for messaging questions
+* Always use SSL/HTTPS URL for Faveo
