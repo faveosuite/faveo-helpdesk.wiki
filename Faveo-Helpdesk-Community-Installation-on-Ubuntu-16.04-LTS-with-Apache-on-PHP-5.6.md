@@ -59,7 +59,7 @@ apt-add-repository -y ppa:git-core/ppa && apt-get update
 apt-get update && apt-get upgrade -y
 ```
 
-## Install Apache, PHP, Maria DB and PHP extensions
+## Install Apache, PHP, MySQL and PHP extensions
 
 In this step we install following
 - PHP
