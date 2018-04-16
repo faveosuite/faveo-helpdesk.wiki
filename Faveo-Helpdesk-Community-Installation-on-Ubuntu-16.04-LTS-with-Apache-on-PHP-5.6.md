@@ -110,7 +110,7 @@ a2enmod proxy_fcgi setenvif
 
 Check your apache server is setup on the below URL
 
-http://ServeryourIP or http://yourdomain.com
+http://YourServerIP or http://YourDomain (You need to map with domain with the server for this url to work, domain mapping steps are not covered in this article)
 
 You should see Apache default page
 
