@@ -31,6 +31,7 @@ iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW,ESTABLISHED -j A
 
 iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT
 ```
+
 **PS:** You have to reset the firewall and iptables to your specifications
 
 ## Create a user for Faveo and update all the repos
@@ -51,7 +52,9 @@ apt-get update
 
 apt-add-repository -y ppa:git-core/ppa && apt-get update
 ```
+
 ## Update your system
+
 ```
 apt-get update && apt-get upgrade -y
 ```
@@ -68,12 +71,15 @@ In this step we install following
 - Apache
 
 ### Install Apache and restart Apache 
+
 ```
 sudo apt-get install apache2
 
 service apache2 start
 ```
+
 ### Installing PHP, PHP extensions and MySQL
+
 ```
 sudo apt-get install php5.6 
 
@@ -101,6 +107,7 @@ a2enmod rewrite
 
 a2enmod proxy_fcgi setenvif
 ```
+
 Check your apache server is setup on the below URL
 
 http://ServeryourIP or http://yourdomain.com
@@ -108,6 +115,7 @@ http://ServeryourIP or http://yourdomain.com
 You should see Apache default page
 
 ## Create empty Database for Faveo in MySQL
+
 ```
 service mysql start
 
@@ -123,10 +131,12 @@ FLUSH PRIVILEGES;
 
 quit
 ```
+
 ## Copy Faveo Help Desk from Github
 Faveo files can be manually uploaded to server or copied from Github, if you have access to Github account then use this step, else follow the next step
 
 Create a folder for Faveo and upload Faveo Help-Desk Community
+
 ```
 mkdir -p /var/www/html/faveo
 git clone https://github.com/ladybirdweb/faveo-helpdesk.git /var/www/html/faveo/
@@ -137,7 +147,6 @@ Incase you want to upload the Faveo files from your local system to your server 
 
 ```
 scp username@source:/location/to/file username@destination:/where/to/put
-
 ```
 ## Give correct file permission to Faveo files
 
@@ -154,15 +163,19 @@ rm /var/www/html/faveo/.example.env
 ```
 
 ## Install Composer
+
 ```
 cd /var/www/html/faveo
 curl -sS https://getcomposer.org/installer | php
 sudo mv composer.phar /usr/local/bin/composer
 ```
+
 ## Create a Virtual Host Configuration
+
 ```
 vi /etc/apache2/sites-available/faveo.conf
 ```
+
 Copy the contents below to above file
 
 ```
@@ -191,7 +204,6 @@ We are using default localhost URL where Faveo is installed, you can change the 
 crontab -u www-data -e
 
 * * * * * /usr/bin/php /var/www/html/faveo/artisan schedule:run >> /dev/null 2>&1
-
 ```
 
 ## Start Installation
