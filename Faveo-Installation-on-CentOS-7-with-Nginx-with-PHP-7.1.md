@@ -4,7 +4,7 @@ This document will list on how to install Faveo Helpdesk on a new CentOS server.
 We will install following dependencies in order to make Faveo Help-Desk work
 * NGINX
 * PHP 7.1
-- PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
+* PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 * MySQL/MariaDB
 * Composer
 * Cron Job
