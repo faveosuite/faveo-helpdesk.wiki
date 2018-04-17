@@ -213,7 +213,7 @@ Crontab -e
 * * * * * www-data /usr/bin/php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
 ```
 
-```
+
 ## Restart services
 iptables -F
 service mariadb restart
