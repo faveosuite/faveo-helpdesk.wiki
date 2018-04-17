@@ -64,8 +64,7 @@ yum update -y
 
 ### Start Installation
 ```
-yum install -y nginx git curl openssl php71w-cli.x86_64 php71w-common.x86_64 php71w-fpm.x86_64 php71w-gd.x86_64 php71w-mbstring.x86_64 php71w-mcrypt.x86_64 php71w-mysql.x86_64 php71w-odbc.x86_64 php71w-pdo.x86_64 php71w-xml.x86_64 mod_php71w php71w-opcache php71w-imap.x86_64 php71w-bcmath.x86_64
-                                                                            
+yum install -y nginx git curl openssl php71w-cli.x86_64 php71w-common.x86_64 php71w-fpm.x86_64 php71w-gd.x86_64 php71w-mbstring.x86_64 php71w-mcrypt.x86_64 php71w-mysql.x86_64 php71w-odbc.x86_64 php71w-pdo.x86_64 php71w-xml.x86_64 mod_php71w php71w-opcache php71w-imap.x86_64 php71w-bcmath.x86_64                                                                            
 
 systemctl stop nginx && systemctl stop php-fpm
 ```
@@ -86,7 +85,6 @@ quit
 
 ```
 cd /home
-
 wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
 tar xfz ioncube_loaders_lin_x86-64.tar.gz
 ls ioncube
@@ -111,8 +109,11 @@ php -v
 Download the Faveo zip file from our billing site https://www.faveohelpdesk.com
 Use a File transferring client like Filezilla,WinSCP to upload the files to our server directory.
 Open Filezilla and enter the root Credentials of the server and login.
+
 Create a folder for faveo inside that in the path /opt/faveo/faveo-helpdesk
+
 Make sure that you have extracted all the files under that folder /opt/faveo/faveo-helpdesk/
+
 Now continue the process by logging in back to ssh terminal
 
 ```
