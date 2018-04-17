@@ -1,5 +1,6 @@
 Introduction
 This document will list on how to install Faveo Help Desk on a new CentOS server.
+
 We will install following dependencies in order to make Faveo Help-Desk work
 NGINX
 PHP 7.1
@@ -11,6 +12,8 @@ Read the detailed list of server requirement
 We are using vi editor throughout to open and edit file, you can use nano editor also
 Configure IP Tables
 Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
+
+
 iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
 
 iptables -A OUTPUT -p tcp --sport 22 -m conntrack --ctstate ESTABLISHED -j ACCEPT
