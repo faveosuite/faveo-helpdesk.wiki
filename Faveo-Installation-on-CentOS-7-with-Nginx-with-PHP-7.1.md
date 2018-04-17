@@ -224,15 +224,16 @@ service mariadb restart
 systemctl restart nginx.service php-fpm.service
 ```
 
-## Install Faveo
+## Start Installation
 
 Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
 
 You can access Faveo url in the browser
 
-**PS:** You have to reset the firewall and iptables to your specifications
- 
- 
- 
+**PS:** 
+* You have to reset the firewall and iptables to your specifications
+* You need to follow steps yourself to harden the security of your server, server security is not covered in this article
+* Redis is recommended for messaging que and improving system performance
+* Always use SSL/HTTPS URL for Faveo
  
  
