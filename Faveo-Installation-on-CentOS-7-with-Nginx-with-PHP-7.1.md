@@ -215,6 +215,7 @@ Crontab -e
 
 
 ## Restart services
+```
 iptables -F
 service mariadb restart
 systemctl restart nginx.service php-fpm.service
