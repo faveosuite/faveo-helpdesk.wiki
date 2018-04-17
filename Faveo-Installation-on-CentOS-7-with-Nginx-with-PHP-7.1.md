@@ -113,8 +113,8 @@ Faveo files can be manually uploaded to server or copied from Github, if you hav
 Create a folder for Faveo and upload Faveo Help-Desk Community
 
 ```
-mkdir -p /var/www/html/faveo
-git clone https://github.com/ladybirdweb/faveo-helpdesk.git /var/www/html/faveo/
+mkdir -p /opt/faveo/faveo-helpdesk
+git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-helpdesk
 ```
 
 ## OR Copy Faveo Help Desk via SSH
@@ -132,7 +132,8 @@ Now continue the process by logging in back to ssh terminal
 ### To upload files via SSH
 
 ```
-scp username@source:/location/to/file username@destination:/where/to/put
+Login to the File directory 
+scp filename username@destination:/where/to/put
 ```
 
 ## Give correct file permission to Faveo files
