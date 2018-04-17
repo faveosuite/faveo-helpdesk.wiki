@@ -107,17 +107,6 @@ By checking php version we can verify the loader installed version
 php -v
 ```
  
-## Upload Faveo Helpdesk
-Download the Faveo zip file from our billing site https://www.faveohelpdesk.com
-Use a File transferring client like Filezilla,WinSCP to upload the files to our server directory.
-Open Filezilla and enter the root Credentials of the server and login.
-
-Create a folder for faveo inside that in the path /opt/faveo/faveo-helpdesk
-
-Make sure that you have extracted all the files under that folder /opt/faveo/faveo-helpdesk/
-
-Now continue the process by logging in back to ssh terminal
-
 ## Copy Faveo Help Desk from Github
 Faveo files can be manually uploaded to server or copied from Github, if you have access to Github account then use this step, else follow the next step
 
