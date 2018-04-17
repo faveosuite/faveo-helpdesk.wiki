@@ -211,12 +211,22 @@ Path can vary according to your server. This cron is set for every 1 minute fetc
 ```
 Crontab -e
 * * * * * www-data /usr/bin/php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
- 
+```
+
+```
+## Restart services
 iptables -F
 service mariadb restart
 systemctl restart nginx.service php-fpm.service
- 
- ```
+```
+
+## Install Faveo
+
+Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
+
+You can access Faveo url in the browser
+
+**PS:** You have to reset the firewall and iptables to your specifications
  
  
  
