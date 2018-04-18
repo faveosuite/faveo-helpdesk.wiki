@@ -137,8 +137,8 @@ Login to the File directory
 ```
 scp faveo.zip username@destination:/opt/faveo
 ```
-Once the transfer is completed unzip the faveo.zip file and rename it to faveo-helpdesk
-for unzipping you can install unzip tool by running the below command 
+Once the transfer is completed unzip the faveo.zip file and rename it to faveo-helpdesk.
+For unzip tool installation and unzipping you can use the below command 
 ```
 yum install -y unzip
 then
