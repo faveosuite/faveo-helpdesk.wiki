@@ -134,8 +134,8 @@ Now continue the process by logging in back to ssh terminal
 ### To upload files via SSH
 
 ```
-Login to the File directory 
-scp filename username@destination:/where/to/put
+Login to the File directory (Make changes in names & path to match your configuration)
+scp faveo.zip username@destination:/opt/faveo
 ```
 
 ## Give correct file permission to Faveo files
