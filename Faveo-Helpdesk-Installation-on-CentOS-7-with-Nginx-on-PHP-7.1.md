@@ -83,7 +83,9 @@ FLUSH PRIVILEGES;
 quit
 ```
 
-## Install Ioncube Loader
+## Install ionCube Loader
+
+ionCube is not required for Community edition
 
 ```
 cd /home
@@ -238,9 +240,12 @@ Crontab -e
 
 ## Restart services
 ```
-iptables -F
 service mariadb restart
 systemctl restart nginx.service php-fpm.service
+```
+Use below command if you made changes to iptables to flush them
+```
+iptables -F
 ```
 
 ## Start Installation
