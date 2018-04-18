@@ -95,51 +95,51 @@ Remove the example.env file from the Faveo folder and Create a new file named '.
 
 Copy the Contents Below and change the 'DB_PASSWORD' to your specified password and save the file.
 
+```
+APP_ENV=production
 
-`APP_ENV=production`
+APP_DEBUG=false
 
-`APP_DEBUG=false`
+APP_KEY=SomeRandomString
 
-`APP_KEY=SomeRandomString`
+DB_TYPE=mysql
 
-`DB_TYPE=mysql`
+DB_HOST=localhost
 
-`DB_HOST=localhost`
+DB_PORT=3306
 
-`DB_PORT=3306`
+DB_DATABASE=faveo
 
-`DB_DATABASE=faveo`
+DB_USERNAME=root
 
-`DB_USERNAME=root`
+DB_PASSWORD=PASSWORD
 
-`DB_PASSWORD=PASSWORD`
+DB_INSTALL=%0%
 
-`DB_INSTALL=%0%`
+MAIL_DRIVER=smtp
 
-`MAIL_DRIVER=smtp`
+MAIL_HOST=mailtrap.io
 
-`MAIL_HOST=mailtrap.io`
+MAIL_PORT=2525
 
-`MAIL_PORT=2525`
+MAIL_USERNAME=null
 
-`MAIL_USERNAME=null`
+MAIL_PASSWORD=null
 
-`MAIL_PASSWORD=null`
+CACHE_DRIVER=file
 
-`CACHE_DRIVER=file`
+SESSION_DRIVER=file
 
-`SESSION_DRIVER=file`
-
-`QUEUE_DRIVER=sync`
-
+QUEUE_DRIVER=sync
+```
  
 **STEP 8. Configure web.config file for IIS**
 
 Copy the Contents Below and save the file under /faveo/public/ as web.config.
+```
+<?xml version="1.0" encoding="UTF-8"?>
 
-`<?xml version="1.0" encoding="UTF-8"?>`
-
-`<configuration>`
+<configuration>
 
     <system.webServer>
 
@@ -147,7 +147,7 @@ Copy the Contents Below and save the file under /faveo/public/ as web.config.
 
             <rules>
 
-                <rule name="Imported Rule 1" stopProcessing="true">`
+                <rule name="Imported Rule 1" stopProcessing="true">
 
                     <match url="^" ignoreCase="false" />
 
@@ -169,25 +169,25 @@ Copy the Contents Below and save the file under /faveo/public/ as web.config.
 
     </system.webServer>
 
-`</configuration>`
-
+</configuration>
+```
 
 **STEP 9. Give Permissions to the Faveo folder**
 
 We need to give full write permission to following folders 
+```
+/storage
 
-`/storage`
-
-`/bootstrap/cache`
+/bootstrap/cache
 
 To give the full write permission right click the folder and go to **properties -> security** . Click on edit button and check full control and write option for following users 
+```
+- Creator
 
-`- Creator`
+- System
 
-`- System`
-
-`- IIS_USERS`
-
+- IIS_USERS
+```
 Note:
 
 
@@ -198,8 +198,9 @@ Note:
 Open IIS and go to default website.
 
 Click on Basic Setting on the right pane. And set the path of root folder to following 
-
-`C:\inetpub\wwwroot\public`
+```
+C:\inetpub\wwwroot\public
+```
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/6.jpg)
 
@@ -225,12 +226,14 @@ Right click Task scheduler and select “create basic task” and enter a name
 Select the Task Running options Daily
 
 In program/script field enter the following value: 
-
-`C:\Windows\System32\cmd.exe`
+```
+C:\Windows\System32\cmd.exe
+```
 
 Add following value in Argument :
-
-`/c php "c:\inetpub\wwwroot\artisan" schedule:run`
+```
+/c php "c:\inetpub\wwwroot\artisan" schedule:run
+```
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/9.jpg)
 
@@ -242,7 +245,6 @@ Select the schedule and click Edit and set the cron to run every 10 minutes. You
 
 
 <i><u>Thanks for choosing us. We would love to here from you.</u></i> 
-
 
 
 
