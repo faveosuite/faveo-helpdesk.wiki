@@ -134,9 +134,14 @@ Now continue the process by logging in back to ssh terminal
 ### To upload files via SSH
 
 ```
-Login to the File directory (Make changes in names & path to match your configuration)
+Login to the File directory
 scp faveo.zip username@destination:/opt/faveo
 ```
+Once the transfer is completed unzip the faveo.zip file and rename it to faveo-helpdesk
+for unzipping you can install unzip tool by running the below command 
+yum install -y unzip
+then
+unzip faveo.zip
 
 ## Give correct file permission to Faveo files
 ```
