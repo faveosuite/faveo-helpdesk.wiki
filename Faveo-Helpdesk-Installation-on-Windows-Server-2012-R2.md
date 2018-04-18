@@ -179,7 +179,7 @@ We need to give full write permission to following folders
 /storage
 
 /bootstrap/cache
-
+```
 To give the full write permission right click the folder and go to **properties -> security** . Click on edit button and check full control and write option for following users 
 ```
 - Creator
@@ -245,7 +245,6 @@ Select the schedule and click Edit and set the cron to run every 10 minutes. You
 
 
 <i><u>Thanks for choosing us. We would love to here from you.</u></i> 
-
 
 
 
