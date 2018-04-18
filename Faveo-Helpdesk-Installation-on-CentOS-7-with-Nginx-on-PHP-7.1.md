@@ -243,7 +243,7 @@ Crontab -e
 service mariadb restart
 systemctl restart nginx.service php-fpm.service
 ```
-Use below command if you made changes to iptables to flush them
+Below command is to flush iptables. Use this command only if you made changes to iptables
 ```
 iptables -F
 ```
