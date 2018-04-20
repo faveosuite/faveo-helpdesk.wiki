@@ -131,13 +131,14 @@ systemctl restart httpd.service
 
 Setup Cron
 Path can vary according to your server. This cron is set for every 1 minute fetching.
-crontab -u www-data -e
+crontab -u apache -e
 * * * * * /usr/bin/php /var/www/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
 
 
 Restart services
 
 service mariadb restart
+
 systemctl restart httpd
 
 
