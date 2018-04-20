@@ -155,7 +155,7 @@ chmod -R 755 /opt/faveo/faveo-helpdesk
 
 chmod -R 755 /opt/faveo/faveo-helpdesk/storage
 
-rm -rf /opt/faveo/faveo-helpdesk/example.env
+chmod -R 755 /opt/faveo/faveo-helpdesk/bootstrap
 ```
 ## Configure Nginx
 Create copy of Nginx default config file
