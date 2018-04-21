@@ -117,7 +117,7 @@ then
 unzip faveo.zip
 ```
 
-Give correct file permission to Faveo files
+## Give correct file permission to Faveo files
 ```
 chown -R apache:apache /var/www/
 chown -R apache:apache /var/www/faveo/
@@ -132,7 +132,7 @@ chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
 systemctl start httpd
 systemctl enable httpd
 ```
-Create a Virtual Host Configuration
+### Create a Virtual Host Configuration
 ```
 vi /etc/httpd/conf.d/faveo-helpdesk.conf
 ```
