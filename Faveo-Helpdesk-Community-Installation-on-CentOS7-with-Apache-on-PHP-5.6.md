@@ -1,5 +1,5 @@
 # Introduction
-This document will list steps on how to install **Faveo Helpdesk Community version v1.9.6** on a new **CentOS7 LTS**.
+This document will list steps on how to install **Faveo Helpdesk Community version v1.9.6** on a new **CentOS7**.
 
 We will install following dependencies in order to make Faveo Helpdesk work
 * Apache
@@ -15,7 +15,9 @@ We are using vi editor throughout to open and edit file, you can use nano editor
 
 ## Configure IP Tables
 Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
-This is an optional step, If you are able to access your server remotely on Public IP. This step will not be required. Mainly on local network server this step is required. If you are purchasing/renting server in a data centre this step might not be required.
+
+This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required.Mainly on local network server this step is required. If you are purchasing/renting server in a data centre this step might not be required.
+
 ```
 iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
 
