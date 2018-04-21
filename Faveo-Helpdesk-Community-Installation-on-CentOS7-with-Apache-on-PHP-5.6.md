@@ -38,6 +38,9 @@ yum -y install epel-release
 yum  update -y
 rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 yum install -y yum-utils
+```
+### Update Yum
+```
 Update Yum
 ```
 
@@ -56,7 +59,7 @@ yum install -y git curl openssl httpd
 yum install -y php56w php56w-mbstring php56w-memcache php56w-redis  php56w-mysql php56w-pdo php56w-imap php56w-zip php56w-bcmath php56w-mcrypt php56w-fpm php56w-curl php56w-cli php56w-json php56w-common  php56w-opcache
 
 ```
-Install Mysql and Create Database for faveo
+### Install Mysql and Create Database for faveo
 ```
 yum install -y mariadb-server mariadb
 systemctl enable mariadb
@@ -71,7 +74,7 @@ quit
 ```
 
 
-Install Composer by changing the directory to faveo folder
+### Install Composer by changing the directory to faveo folder
 ```
 curl -sS https://getcomposer.org/installer | php
 mv composer.phar /usr/bin/composer
@@ -80,7 +83,7 @@ chmod +x /usr/bin/composer
 
 ## Copy Faveo Help Desk from Github
 Faveo files can be manually uploaded to server or copied from Github, if you have access to Github account then use this step, else follow the next step
-Create a folder for Faveo and upload Faveo Help-Desk Community
+Create a folder for Faveo and upload Faveo Helpdesk Community
 ```
 mkdir -p  /var/www/faveo/faveo-helpdesk
 
