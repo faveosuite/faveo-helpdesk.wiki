@@ -144,22 +144,21 @@ unzip faveo.zip
 
 ### Give correct file permission to Faveo files
 ```
-  chown -R apache:apache /var/www/
-    chown -R apache:apache /var/www/faveo/
- chown -R apache:apache /var/www/faveo/faveo-helpdesk/
-  chmod -R 755 /var/www/
-   chmod -R 755 /var/www/faveo/
-   chmod -R 755 /var/www/faveo/faveo-helpdesk/
- chmod -R 755 /var/www/faveo/faveo-helpdesk/storage/
- chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
+chown -R apache:apache /var/www/
+chown -R apache:apache /var/www/faveo/
+chown -R apache:apache /var/www/faveo/faveo-helpdesk/
+chmod -R 755 /var/www/
+chmod -R 755 /var/www/faveo/
+chmod -R 755 /var/www/faveo/faveo-helpdesk/
+chmod -R 755 /var/www/faveo/faveo-helpdesk/storage/
+chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
 
 systemctl start httpd
-   systemctl enable httpd
+systemctl enable httpd
 ```
 ## Configure Apache
 ```
 vi /etc/httpd/conf.d/faveo-helpdesk.conf
-
 ```
 Copy the contents below to above file
 ```
