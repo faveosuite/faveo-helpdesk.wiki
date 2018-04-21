@@ -107,11 +107,13 @@ php -v
 ### Install Composer by changing the directory to Faveo folder
 ```
 curl -sS https://getcomposer.org/installer | php
-mv composer.phar /usr/bin/composer
-    chmod +x /usr/bin/composer
 
+mv composer.phar /usr/bin/composer
+
+chmod +x /usr/bin/composer
 ```
-## Copy Faveo Help Desk from Github
+
+## Copy Faveo Helpdesk from Github
 Faveo files can be manually uploaded to server or copied from Github, if you have access to Github account then use this step, else follow the next step
 Create a folder for Faveo and upload Faveo Help-Desk Community
 ```
@@ -120,7 +122,7 @@ mkdir -p /var/www/faveo/faveo-helpdesk
 git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/faveo-helpdesk
 
 ```
-## OR Copy Faveo Help Desk via SSH
+## OR Copy Faveo Helpdesk via SSH
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step Download the Faveo zip file from our billing site https://www.faveohelpdesk.com Use a File transferring client like Filezilla,WinSCP to upload the files to our server directory. Open Filezilla and enter the root Credentials of the server and login.
 Create a folder for faveo inside that in the path /var/www/faveo/faveo-helpdesk
 Make sure that you have extracted all the files under that folder /var/www/faveo/faveo/faveo-helpdesk/
