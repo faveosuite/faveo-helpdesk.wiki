@@ -15,7 +15,9 @@ We are using vi editor throughout to open and edit file, you can use nano editor
 
 ## Configure IP Tables
 Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
-This is an optional step, If you are able to access your server remotely on Public IP. This step will not be required. Mainly on local network server this step is required. If you are purchasing/renting server in a data centre this step might not be required.
+
+This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required.Mainly on local network server this step is required. If you are purchasing/renting server in a data center this step might not be required.
+
 ```
 iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
 
@@ -80,7 +82,9 @@ quit
 ```
 
 ### Install ionCube Loader
+
 ionCube is not required for Community edition
+
 ```
 cd /home
 wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
@@ -123,17 +127,20 @@ git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/f
 
 ```
 ## OR Copy Faveo Helpdesk via SSH
-Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step Download the Faveo zip file from our billing site https://www.faveohelpdesk.com Use a File transferring client like Filezilla,WinSCP to upload the files to our server directory. Open Filezilla and enter the root Credentials of the server and login.
+Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step Download the Faveo zip file from our billing site https://www.faveohelpdesk.com Use a File transferring client like Filezilla, WinSCP to upload the files to our server directory. Open Filezilla and enter the root Credentials of the server and login.
+
 Create a folder for faveo inside that in the path /var/www/faveo/faveo-helpdesk
+
 Make sure that you have extracted all the files under that folder /var/www/faveo/faveo/faveo-helpdesk/
+
 Now continue the process by logging in back to ssh terminal
 
-To upload files via SSH
+### To upload files via SSH
+
 Login to the File directory
 ```
 scp faveo.zip username@destination:/var/www/faveo
 ```
-
 
 Once the transfer is completed unzip the faveo.zip file and rename it to faveo-helpdesk.
 For unzip tool installation and unzipping you can use the below command
@@ -179,7 +186,7 @@ ErrorLog /var/log/httpd/faveo-error.log
 
 Save and exit
  
-Restart Apache service
+### Restart Apache service
 ```
 systemctl restart httpd.service
 ```
