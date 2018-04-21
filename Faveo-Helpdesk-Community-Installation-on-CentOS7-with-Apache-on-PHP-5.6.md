@@ -1,5 +1,5 @@
 # Introduction
-This document will list on how to install Faveo Helpdesk on a new CentOS server.
+This document will list steps on how to install **Faveo Helpdesk Community version v1.9.6** on a new **CentOS7 LTS**.
 
 We will install following dependencies in order to make Faveo Helpdesk work
 * Apache
