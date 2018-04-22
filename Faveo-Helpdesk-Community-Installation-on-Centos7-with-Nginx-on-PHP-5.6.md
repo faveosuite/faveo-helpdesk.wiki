@@ -44,7 +44,7 @@ usermod -G www-data www-data
 mkdir /home/www-data
 ```
 
-Download EPEL keys
+## Download EPEL keys
 ```
 yum -y install epel-release
 
@@ -87,6 +87,7 @@ CREATE DATABASE faveo;
 GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';
 
 FLUSH PRIVILEGES;
+
 quit
 ```
 
@@ -101,8 +102,11 @@ git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-hel
 
 ## OR Copy Faveo Help Desk via SSH
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step Download the Faveo zip file from our billing site https://www.faveohelpdesk.com Use a File transferring client like Filezilla,WinSCP to upload the files to our server directory. Open Filezilla and enter the root Credentials of the server and login.
+
 Create a folder for faveo inside that in the path /opt/faveo/faveo-helpdesk
+
 Make sure that you have extracted all the files under that folder /opt/faveo/faveo-helpdesk/
+
 Now continue the process by logging in back to ssh terminal
 
 ### To upload files via SSH
