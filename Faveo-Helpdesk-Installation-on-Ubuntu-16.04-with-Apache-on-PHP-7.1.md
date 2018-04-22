@@ -48,8 +48,6 @@ sudo add-apt-repository ppa:ondrej/php
 apt-get update
 ```
 
-
-
 ## Install Apache and PHP with Extensions
 
 In this step we install following
@@ -65,17 +63,15 @@ apt-get install -y curl git apache2
 
 apt-get install git sl mlocate dos2unix bash-completion openssl  php7.1-xml php7.1-xsl php7.1-mbstring php7.1-readline php7.1-zip php7.1-mysql php7.1-phpdbg php7.1-interbase php7.1-sybase php7.1 php7.1-sqlite3 php7.1-tidy php7.1-opcache php7.1-pspell php7.1-json php7.1-xmlrpc php7.1-curl php7.1-ldap php7.1-bz2 php7.1-cgi php7.1-imap php7.1-cli php7.1-dba php7.1-dev php7.1-intl php7.1-fpm php7.1-recode php7.1-odbc php7.1-gmp php7.1-common php7.1-pgsql php7.1-bcmath php7.1-snmp php7.1-soap php7.1-mcrypt php7.1-gd php7.1-enchant libapache2-mod-php7.1 libphp7.1-embed && updatedb
 
-
-
-
-
 a2enmod rewrite
+
 service apache2 restart
 ```
 
 ## Configure a Database for Faveo in MySQL
 ```
 apt-get install -y mysql-server
+
 service mysql start
 
 mysql_secure_installation
@@ -91,13 +87,11 @@ FLUSH PRIVILEGES;
 quit
 ```
 
-
 ## Setting Up ionCube
 ```
 wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
 
 tar xvfz ioncube_loaders_lin_x86-64.tar.gz
-
 
 php -i | grep extension_dir (To find PHP extension Directory)
 ```
@@ -127,12 +121,19 @@ git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/f
 
 ```
 chown -R www-data:www-data /var/www/
+
 chown -R www-data:www-data /var/www/faveo/
+
 chown -R www-data:www-data /var/www/faveo/faveo-helpdesk/
+
 chmod -R 755 /var/www/
+
 chmod -R 755 /var/www/faveo/
+
 chmod -R 755 /var/www/faveo/faveo-helpdesk/
+
 chmod -R 755 /var/www/faveo/faveo-helpdesk/storage/
+
 chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
 ```
 ## Copy Faveo Help-Desk via SSH
@@ -176,7 +177,6 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 
 ```
 ```
-
 a2ensite faveo.conf
 
 a2dissite 000-default.conf
