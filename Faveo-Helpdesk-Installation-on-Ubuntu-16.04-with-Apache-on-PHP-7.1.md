@@ -145,15 +145,19 @@ Scp filename.zip username@ip:/location/to/
 ## Install Composer
 ```
 curl -sS https://getcomposer.org/installer | php
+
 mv composer.phar /usr/bin/composer
-    chmod +x /usr/bin/composer
+
+chmod +x /usr/bin/composer
 ```
 Create a Virtual Host Configuration
-```
-vim /etc/apache2/sites-available/faveo.conf
 
 ```
+vim /etc/apache2/sites-available/faveo.conf
+```
+
 Copy the contents below to above file
+
 ```
 <VirtualHost *:80> 
 
