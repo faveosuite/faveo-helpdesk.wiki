@@ -126,7 +126,7 @@ then
 unzip faveo.zip
 ```
 
-Give correct file permission to Faveo files
+## Give correct file permission to Faveo files
 ```
 chown -R www-data:www-data /opt/faveo
 
