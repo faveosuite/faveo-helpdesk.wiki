@@ -54,23 +54,23 @@ apt-get update
 apt-add-repository -y ppa:git-core/ppa && apt-get update
 ```
 
-Update your system
+## Update your system
 ```
 apt-get update && apt-get upgrade
 ```
 
-Install Nginx,PHP, MySQL and PHP extensions
+## Install Nginx,PHP, MySQL and PHP extensions
 In this step we install following
-PHP
-Required PHP Extension
-Git
-MySQL
-Curl
-OpenSSL
-Nginx
+* PHP
+* Required PHP Extension
+* Git
+* MySQL
+* Curl
+* OpenSSL
+* Nginx
 
 
-Installing Nginx,PHP, PHP extensions and MySQL
+## Installing Nginx,PHP, PHP extensions and MySQL
 ```
 sudo apt-get install nginx curl git
 
@@ -85,10 +85,9 @@ sudo apt-get install mlocate dos2unix bash-completion openssl
 service nginx stop
 
 service php5.6-fpm stop
-```
+``` 
  
- 
-Create empty Database for Faveo in MySQL
+## Create empty Database for Faveo in MySQL
 ```
 service mysql start
 
@@ -105,7 +104,7 @@ FLUSH PRIVILEGES;
 quit
 ```
 
-Copy Faveo Help Desk from Github
+## Copy Faveo Help Desk from Github
 Faveo files can be manually uploaded to server or copied from Github, if you have access to Github account then use this step, else follow the next step
 
 Create a folder for Faveo and upload Faveo Help-Desk Community
@@ -115,7 +114,7 @@ mkdir -p /opt/faveo/faveo-helpdesk/
 git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-helpdesk/
 ```
 
-OR Copy Faveo Help Desk via SSH
+## OR Copy Faveo Help Desk via SSH
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step Download the Faveo zip file from our billing site https://www.faveohelpdesk.com Use a File transferring client like Filezilla,WinSCP to upload the files to our server directory. Open Filezilla and enter the root Credentials of the server and login.
 
 Create a folder for faveo inside that in the path /opt/faveo/faveo-helpdesk/
@@ -124,13 +123,13 @@ Make sure that you have extracted all the files under that folder /opt/faveo/fav
 
 Now continue the process by logging in back to ssh terminal
 
-To upload files via SSH
+## To upload files via SSH
 Login to the file location
 ```
 scp filename.zip username@destination:/where/to/put
 ```
 
-Give correct file permission to Faveo files
+## Give correct file permission to Faveo files
 ```
 chown -R www-data:www-data /opt/faveo/
 
@@ -145,7 +144,7 @@ chmod -R 755 /opt/faveo/faveo-helpdesk/storage
 chmod -R 755  /opt/faveo/faveo-helpdesk/bootstrap
 ```
 
-Install Composer
+## Install Composer
 ```
 curl -sS https://getcomposer.org/installer | php
 
@@ -242,9 +241,8 @@ service nginx restart
 service php5.6-fpm restart
 
 ```
-
  
-Setup Cron Job
+## Setup Cron Job
 We are using default localhost URL where Faveo is installed, you can change the URL based on your system setting and IP address
 ```
 crontab -u www-data -e
