@@ -108,7 +108,10 @@ By checking php version we can verify the loader installed version
 ```
 php -v
 ```
-If ioncube loader is not working add "zend_extension = /usr/lib64/php/modules/ioncube_loader_lin_7.1.so" in php-fpm ini file.
+
+If ioncube loader is not working add 
+
+"zend_extension = /usr/lib64/php/modules/ioncube_loader_lin_7.1.so" in php-fpm ini file.
  
 ## Copy Faveo Help Desk from Github
 Faveo files can be manually uploaded to server or copied from Github, if you have access to Github account then use this step, else follow the next step
