@@ -14,7 +14,6 @@
 * [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Apache-on-PHP-7.1)
 * [Faveo Helpdesk Community Installation on Ubuntu 16.04 LTS with Apache on PHP 5.6](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Community-Installation-on-Ubuntu-16.04-LTS-with-Apache-on-PHP-5.6)
 * [Faveo Helpdesk Community Installation on Ubuntu 16.04 LTS with Nginx on PHP 5.6](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Community-Installation-on-Ubuntu-16.04-LTS-with-Nginx-on-PHP-5.6)
-* [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Nginx](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Nginx)
 * [Faveo Helpdesk Installation on Debian 8 with Nginx](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--Debian-8)
 * [Faveo Helpdesk Installation on Debian 8 with Apache](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--Debian-8-with-Apache)
 * [Faveo Helpdesk Installation on Windows Server 2012](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Windows-Server-2012-R2)
