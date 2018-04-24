@@ -230,7 +230,7 @@ server {
 
 Edit the faveo-helpdesk.conf with your domain name
  
-Remove the default conf
+Remove the default config
 
 ```
 rm -rf /etc/nginx/conf.d/default.conf
