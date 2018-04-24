@@ -12,6 +12,7 @@
 * [Faveo Helpdesk Community Installation on CentOS 7 with Apache on PHP 5.6](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Community-Installation-on-CentOS-7-with-Apache-on-PHP-5.6)
 * [Faveo Helpdesk Community Installation on CentOS 7 with Nginx on PHP 5.6](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Community-Installation-on-CentOS-7-with-Nginx-on-PHP-5.6)
 * [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Apache-on-PHP-7.1)
+* [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Nginx on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Nginx-on-PHP-7.1)
 * [Faveo Helpdesk Community Installation on Ubuntu 16.04 LTS with Apache on PHP 5.6](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Community-Installation-on-Ubuntu-16.04-LTS-with-Apache-on-PHP-5.6)
 * [Faveo Helpdesk Community Installation on Ubuntu 16.04 LTS with Nginx on PHP 5.6](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Community-Installation-on-Ubuntu-16.04-LTS-with-Nginx-on-PHP-5.6)
 * [Faveo Helpdesk Installation on Debian 8 with Nginx](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on--Debian-8)
@@ -44,6 +45,8 @@
 * [Debugging/Logs]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Error-Logs-and-Debugging-Logs)
 * [Ban Emails]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Ban-Email)
 * [Widgets]( https://github.com/ladybirdweb/faveo-helpdesk/wiki/Widgets)
+
+
 
 **Agent's Guide**
 * [Dashboard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Dashboard)
