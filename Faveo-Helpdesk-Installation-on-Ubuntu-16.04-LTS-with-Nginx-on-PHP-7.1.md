@@ -181,7 +181,7 @@ wget -O /etc/nginx/nginx.conf https://support.ladybirdweb.com/uploads/ubuntu16.0
 Create a config file for nginx 
 ```
 vi /etc/nginx/conf.d/faveo-helpdesk.conf
-
+```
 Copy and paste the below conf in nginx conf
 
 ```
