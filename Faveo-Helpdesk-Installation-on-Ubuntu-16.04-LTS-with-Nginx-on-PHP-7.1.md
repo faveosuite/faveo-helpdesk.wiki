@@ -240,7 +240,7 @@ Create a config file for PHP-fpm
 ```
 vi /etc/php/7.1/fpm/pool.d/faveo_php.conf
 ```
-Copy and paste the below conf in php-fpm conf
+Copy and paste the below config in php-fpm conf
 ```
 [faveo_php]
 user = www-data
