@@ -167,13 +167,10 @@ chmod -R 755  /opt/faveo/faveo-helpdesk/bootstrap
 curl -sS https://getcomposer.org/installer | php
 
 sudo mv composer.phar /usr/local/bin/composer
-
 ```
 
- 
 update the Nginx config files
 ```
-
 service nginx stop
 
 mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back
@@ -186,8 +183,8 @@ Create a config file for nginx
 vi /etc/nginx/conf.d/faveo-helpdesk.conf
 
 Copy and paste the below conf in nginx conf
-```
 
+```
 upstream faveo_php {
     server unix://opt/faveo/faveo-helpdesk/faveo_php.socket;
 }
@@ -234,12 +231,12 @@ server {
 Edit the faveo-helpdesk.conf with your domain name
  
 Remove the default conf
+
 ```
 rm -rf /etc/nginx/conf.d/default.conf
 ```
 
-
-Create a conf file for PHP-fpm
+Create a config file for PHP-fpm
 ```
 vi /etc/php/7.1/fpm/pool.d/faveo_php.conf
 ```
@@ -263,7 +260,6 @@ service mysql restart
 service nginx restart
 service php7.1-fpm restart
 ```
-
  
 ## Setup Cron Job
 
