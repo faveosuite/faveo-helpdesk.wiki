@@ -51,7 +51,7 @@ sudo supervisorctl reread
 sudo supervisorctl update
 ```
 
-start you worker (Replace the worker name according to your configuration)
+Start your worker (Replace the worker name according to your configuration)
 
 ```
 sudo supervisorctl start faveo-worker:*
