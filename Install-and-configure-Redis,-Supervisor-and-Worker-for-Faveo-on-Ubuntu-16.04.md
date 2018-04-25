@@ -77,15 +77,6 @@ systemctl status supervisor.service
 
 These steps will configure Faveo with Redis
 
-# Advance Configuration 
 
-Redis advanced configuration can be done in app/Config/queue.php.
-
-There are 4 parameters in redis configuration section.
-
-<b>Driver :</b> It has to be redis <br />
-<b>Connection :</b> It can be connection type (default) <br />
-<b>Queue :</b> Name of the queue. You can define the name of the queue <br />
-<b>Expire :</b> Queue expiring time (by default 60) <br />
 
 
