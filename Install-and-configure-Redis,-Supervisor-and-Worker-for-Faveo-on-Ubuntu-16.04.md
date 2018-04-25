@@ -65,12 +65,7 @@ systemctl status supervisor.service
 
 
 
-
-# Introduction
-
-Faveo can also be configured with Redis. This will help improve system performance as emails can be qued.  We will go through the steps to configure Redis for Faveo.
-
-# Faveo Redis configuration
+# Enable Redis configuration in Faveo
 
 <b>Step 1:</b> Open Admin panel and go to Queues icon.
 
