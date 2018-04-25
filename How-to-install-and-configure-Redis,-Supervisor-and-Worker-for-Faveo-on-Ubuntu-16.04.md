@@ -21,13 +21,18 @@ sudo systemctl enable redis-server.service
 
 
 
-**Supervisor ****Configuration**
+**Supervisor ** **Configuration**
 
+Install Supervisor
+```
 sudo apt-get install supervisor
-vi /etc/supervisor/conf.d/faveo-worker.conf
+```
+
 Copy paste the below configuration.( Change the directories according to your configuration)
 
+vi /etc/supervisor/conf.d/faveo-worker.conf
 
+```
 [program:faveo-worker]
 process_name=%(program_name)s_%(process_num)02d
 command=php  /var/www/faveo/faveo-helpdesk/artisan queue:work redis --sleep=3 --tries=3
@@ -36,16 +41,21 @@ autorestart=true
 numprocs=8
 redirect_stderr=true
 stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/worker.log
+```
 
+Restart the Supervisor
 
+```
 service supervisor restart
 sudo supervisorctl reread
-
 sudo supervisorctl update
-
+```
 
 start you worker (Replace the worker name according to your configuration)
+
+```
 sudo supervisorctl start faveo-worker:*
+```
 
 
 
