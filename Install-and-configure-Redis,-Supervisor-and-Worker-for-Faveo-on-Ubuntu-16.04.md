@@ -21,7 +21,7 @@ sudo systemctl enable redis-server.service
 
 
 
-**Supervisor ** **Configuration**
+**Supervisor **  **Configuration**
 
 Install Supervisor
 ```
