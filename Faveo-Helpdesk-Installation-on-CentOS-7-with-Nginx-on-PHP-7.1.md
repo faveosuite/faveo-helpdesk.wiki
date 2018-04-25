@@ -248,7 +248,7 @@ curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin
 ## Setup Cron
 Path can vary according to your server. This cron is set for every 1 minute fetching.
 ```
-Crontab -u www-data -e
+crontab -u www-data -e
 * * * * * /usr/bin/php /opt/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
 ```
 
