@@ -60,7 +60,7 @@ sudo supervisorctl start faveo-worker:*
 To Check Supervisor status use the below command
 
 ```
-systemctl status supervisord
+systemctl status supervisor.service
 ```
 
 
