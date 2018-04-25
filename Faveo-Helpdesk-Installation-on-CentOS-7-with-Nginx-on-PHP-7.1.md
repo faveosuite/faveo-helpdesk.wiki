@@ -174,7 +174,7 @@ wget -O /etc/nginx/nginx.conf https://www.faveohelpdesk.com/user-manual/code/cen
 
 Edit domain & create Nginx conf using vim editor
 ```
-Vi /etc/nginx/conf.d/faveo-helpdesk.conf
+vi /etc/nginx/conf.d/faveo-helpdesk.conf
 ``` 
 Paste the below code in your configuration.
 ```
