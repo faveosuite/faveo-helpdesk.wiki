@@ -212,6 +212,7 @@ You can access Faveo url in the browser
 
 ## Redis Installation
 Redis is an open source (BSD licensed), in-memory data structure store, used as a database, cache and message broker.
+
 This is an optional step and will improve the system performance and is highly recommended
 
 [Install and configure Redis, Supervisor and Worker for Faveo on Ubuntu 16.04](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-Redis,-Supervisor-and-Worker-for-Faveo-on-Ubuntu-16.04)
