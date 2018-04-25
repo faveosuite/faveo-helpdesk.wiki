@@ -65,7 +65,7 @@ systemctl status supervisor.service
 
 
 
-# Enable Redis configuration in Faveo
+# Enable Redis in Faveo
 
 <b>Step 1:</b> Open Admin panel and go to Queues icon.
 
