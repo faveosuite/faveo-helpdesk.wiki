@@ -40,6 +40,8 @@ iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCE
 useradd -r www-data
 
 usermod -G www-data www-data
+
+mkdir -p /home/www-data
 ```
 
 ## Download EPEL keys
