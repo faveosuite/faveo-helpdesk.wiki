@@ -57,5 +57,10 @@ start you worker (Replace the worker name according to your configuration)
 sudo supervisorctl start faveo-worker:*
 ```
 
+To Check Supervisor status use the below command
+
+```
+systemctl status supervisord
+```
 
 
