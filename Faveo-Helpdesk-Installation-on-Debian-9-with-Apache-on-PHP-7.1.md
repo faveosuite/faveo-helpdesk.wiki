@@ -1,23 +1,22 @@
-**Introduction**
+# Introduction
 
-This document will list steps on how to install Faveo Helpdesk on a new Debian 9 Server.
+This document will list steps on how to install **Faveo Helpdesk** on a new **Debian 9 Server**.
 
 We will install following dependencies in order to make Faveo Helpdesk work:
+- Apache
+- PHP 7.1
+- PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
+- MySQL
+- Composer
+- Cron Job
 
-Apache
-PHP 7.1
-PHP Extensions: listed in server requirement
-MySQL
-Composer
-Cron Job
-
-Read the detailed list of server requirement
+Read the detailed list of [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 
 We are using vi editor throughout to open and edit file, you can use nano editor also
 
-Configure IP Tables
-
+## Configure IP Tables
 Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
+
 This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required.Mainly on local network server this step is required. If you are purchasing/renting server in a data centre this step might not be required.
 
 ```
@@ -34,8 +33,7 @@ iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW,ESTABLISHED -j A
 iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT
 ```
 
-
-PS: You have to reset the firewall and iptables to your specifications
+**PS:** You have to reset the firewall and iptables to your specifications
 
 Create a user for Faveo and Add Repos
 
