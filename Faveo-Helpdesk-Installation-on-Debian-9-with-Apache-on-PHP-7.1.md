@@ -175,6 +175,7 @@ Login to directory
 Scp filename.zip username@ip:/location/to/
 ```
 
+
  
 ## Install Composer
 
@@ -187,11 +188,13 @@ chmod +x /usr/bin/composer
 ```
 
 
+
 ## Create a Virtual Host Configuration
 
 ```
 vi /etc/apache2/sites-available/faveo.conf
 ```
+
 
 
 ## Copy the contents below to above file
@@ -219,12 +222,16 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 ```
 
 
+
 ## Enable your configuration
 
 ```
 a2ensite faveo.conf
+
 a2dissite 000-default.conf
+
 service apache2 restart
+
 service mysql restart
 ```
 
@@ -235,5 +242,6 @@ We are using default localhost URL where Faveo is installed, you can change the 
 
 ```
 crontab -u www-data -e
+
 * * * * * /usr/bin/php7.1 /var/www/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
 ```
