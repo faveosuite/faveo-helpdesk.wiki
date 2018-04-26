@@ -35,7 +35,7 @@ iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCE
 
 **PS:** You have to reset the firewall and iptables to your specifications
 
-Create a user for Faveo and Add Repos
+## Create a user for Faveo and Add Repos
 
 ```
 useradd -r www-data
@@ -54,17 +54,17 @@ apt-get update
 ```
 
 
-Install Apache and PHP with Extensions
+## Install Apache and PHP with Extensions
 
 In this step we install following
 
-PHP
-Required PHP Extension
-Git
-MariaDb
-Curl
-OpenSSL
-Apache
+* PHP
+* Required PHP Extension
+* Git
+* MariaDb
+* Curl
+* OpenSSL
+* Apache
 
 ```
 apt-get install -y curl git apache2
@@ -77,7 +77,7 @@ service apache2 restart
 ```
 
 
-Configure a Database for Faveo in MySQL
+## Configure a Database for Faveo in MySQL
 
 ```
 apt-get install -y mysql-server
@@ -98,23 +98,30 @@ quit
 ```
 
  
-  
-Setting Up ionCube
+## Setting Up ionCube
 
 ```
 wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
 
 tar xvfz ioncube_loaders_lin_x86-64.tar.gz
+```
 
+
+```
 php -i | grep extension_dir (To find PHP extension Directory)
+```
 
-Copy ioncube loader to Directory.
+## Copy ioncube loader to Directory.
 
+```
 cp ioncube/ioncube_loader_lin_7.1.so /usr/lib/php/20160303 
+```
 
 Add below line to before Windows Extensions in /etc/php/7.1/cli/php.ini and 
 
 vi /etc/php/7.1/apache2/php.ini file.
+
+```
 
 zend_extension = "/usr/lib/php/20160303/ioncube_loader_lin_7.1.so"
 
@@ -123,7 +130,7 @@ Save and exit. (If you are using vim editor press ESC then :wq)
 systemctl restart apache2.service
 ```
 
-#Copy Faveo Help Desk from Github
+## Copy Faveo Help Desk from Github
 
 Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
 
@@ -134,7 +141,7 @@ mkdir -p /var/www/faveo/faveo-helpdesk
 git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/faveo-helpdesk
 ```
 
-Give correct file permission to Faveo files
+## Give correct file permission to Faveo files
 
 ````
 chown -R www-data:www-data /var/www/
@@ -154,16 +161,17 @@ chmod -R 755 /var/www/faveo/faveo-helpdesk/storage/
 chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
 ```
 
-Copy Faveo Help-Desk via SSH
+## Copy Faveo Help-Desk via SSH
 
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step 
 
 Login to directory
+
 ```
 Scp filename.zip username@ip:/location/to/
 ```
  
-Install Composer
+## Install Composer
 
 ```
 curl -sS https://getcomposer.org/installer | php
@@ -173,12 +181,13 @@ mv composer.phar /usr/bin/composer
 chmod +x /usr/bin/composer
 ```
 
-Create a Virtual Host Configuration
+## Create a Virtual Host Configuration
 
 ```
 vi /etc/apache2/sites-available/faveo.conf
 ```
-Copy the contents below to above file
+
+## Copy the contents below to above file
 
 ```
 <VirtualHost *:80> 
@@ -202,7 +211,7 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
 
-Enable your configuration
+## Enable your configuration
 
 ```
 a2ensite faveo.conf
@@ -215,7 +224,7 @@ service mysql restart
 ```
 
 
-Setup Cron Job
+## Setup Cron Job
 
 We are using default localhost URL where Faveo is installed, you can change the URL based on your system setting and IP address
 
