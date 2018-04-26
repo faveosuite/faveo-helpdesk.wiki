@@ -223,11 +223,8 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 
 ```
 a2ensite faveo.conf
-
 a2dissite 000-default.conf
-
 service apache2 restart
-
 service mysql restart
 ```
 
@@ -238,6 +235,5 @@ We are using default localhost URL where Faveo is installed, you can change the 
 
 ```
 crontab -u www-data -e
-
 * * * * * /usr/bin/php7.1 /var/www/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
 ```
