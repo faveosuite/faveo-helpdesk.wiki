@@ -144,8 +144,7 @@ git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/f
 ```
 
 ## Give correct file permission to Faveo files
-
-````
+```
 chown -R www-data:www-data /var/www/
 
 chown -R www-data:www-data /var/www/faveo/
@@ -163,21 +162,16 @@ chmod -R 755 /var/www/faveo/faveo-helpdesk/storage/
 chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
 ```
 
-
 ## Copy Faveo Help-Desk via SSH
 
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step 
 
 Login to directory
-
 ```
 Scp filename.zip username@ip:/location/to/
 ```
-
-
  
 ## Install Composer
-
 ```
 curl -sS https://getcomposer.org/installer | php
 
@@ -186,18 +180,13 @@ mv composer.phar /usr/bin/composer
 chmod +x /usr/bin/composer
 ```
 
-
-
 ## Create a Virtual Host Configuration
 
-```
-vi /etc/apache2/sites-available/faveo.conf
-```
 
+vi /etc/apache2/sites-available/faveo.conf
 
 
 ## Copy the contents below to above file
-
 ```
 <VirtualHost *:80> 
 
@@ -220,10 +209,7 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
 
-
-
 ## Enable your configuration
-
 ```
 a2ensite faveo.conf
 
@@ -234,17 +220,14 @@ service apache2 restart
 service mysql restart
 ```
 
-
 ## Setup Cron Job
 
 We are using default localhost URL where Faveo is installed, you can change the URL based on your system setting and IP address
-
 ```
 crontab -u www-data -e
 
 * * * * * /usr/bin/php7.1 /var/www/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
 ```
-
 ## Start Installation
 
 Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
