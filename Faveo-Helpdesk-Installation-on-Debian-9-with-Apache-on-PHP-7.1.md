@@ -120,7 +120,7 @@ vi /etc/php/7.1/apache2/php.ini file.
 
 zend_extension = "/usr/lib/php/20160303/ioncube_loader_lin_7.1.so"
 
-Save and exit. (If you are using vim editor press ESC then wq)
+Save and exit. (If you are using vim editor press ESC then :wq)
 
 systemctl restart apache2.service
 ```
