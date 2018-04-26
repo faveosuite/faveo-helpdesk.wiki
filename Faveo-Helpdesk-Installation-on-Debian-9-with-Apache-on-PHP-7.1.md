@@ -70,7 +70,11 @@ In this step we install following
 apt-get install -y curl git apache2
 
 apt-get install  openssl  php7.1-xml php7.1-mbstring php7.1-zip php7.1-mysql  php7.1-opcache php7.1-json php7.1-curl php7.1-ldap php7.1-cgi php7.1-imap php7.1-cli php7.1-fpm php7.1-common php7.1-bcmath php7.1-mcrypt libapache2-mod-php7.1 
+```
 
+## Enable Modrewrite in Apache
+
+```
 a2enmod rewrite
 
 service apache2 restart
@@ -111,7 +115,7 @@ tar xvfz ioncube_loaders_lin_x86-64.tar.gz
 php -i | grep extension_dir (To find PHP extension Directory)
 ```
 
-## Copy ioncube loader to Directory.
+### Copy ioncube loader to Directory.
 
 ```
 cp ioncube/ioncube_loader_lin_7.1.so /usr/lib/php/20160303 
