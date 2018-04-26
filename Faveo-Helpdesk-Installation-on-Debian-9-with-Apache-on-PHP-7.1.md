@@ -183,11 +183,11 @@ chmod +x /usr/bin/composer
 
 ## Create a Virtual Host Configuration
 
-
+```
 vi /etc/apache2/sites-available/faveo.conf
+```
 
-
-## Copy the contents below to above file
+**Copy the contents below to above file**
 ```
 <VirtualHost *:80> 
 
