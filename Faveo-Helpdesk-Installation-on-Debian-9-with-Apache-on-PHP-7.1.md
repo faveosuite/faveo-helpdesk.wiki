@@ -121,10 +121,10 @@ php -i | grep extension_dir (To find PHP extension Directory)
 cp ioncube/ioncube_loader_lin_7.1.so /usr/lib/php/20160303 
 ```
 
-### Add below line to before Windows Extensions in /etc/php/7.1/cli/php.ini and
+**Add below line to before Windows Extensions in /etc/php/7.1/cli/php.ini and**
  
 
-### vi /etc/php/7.1/apache2/php.ini file.
+**vi /etc/php/7.1/apache2/php.ini file.**
 
 ```
 zend_extension = "/usr/lib/php/20160303/ioncube_loader_lin_7.1.so"
@@ -164,6 +164,7 @@ chmod -R 755 /var/www/faveo/faveo-helpdesk/storage/
 chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
 ```
 
+
 ## Copy Faveo Help-Desk via SSH
 
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step 
@@ -173,6 +174,7 @@ Login to directory
 ```
 Scp filename.zip username@ip:/location/to/
 ```
+
  
 ## Install Composer
 
@@ -184,11 +186,13 @@ mv composer.phar /usr/bin/composer
 chmod +x /usr/bin/composer
 ```
 
+
 ## Create a Virtual Host Configuration
 
 ```
 vi /etc/apache2/sites-available/faveo.conf
 ```
+
 
 ## Copy the contents below to above file
 
@@ -213,6 +217,7 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 
 </VirtualHost>
 ```
+
 
 ## Enable your configuration
 
