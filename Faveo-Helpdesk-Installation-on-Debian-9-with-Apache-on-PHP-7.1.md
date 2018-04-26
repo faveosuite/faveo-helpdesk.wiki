@@ -121,18 +121,16 @@ php -i | grep extension_dir (To find PHP extension Directory)
 cp ioncube/ioncube_loader_lin_7.1.so /usr/lib/php/20160303 
 ```
 
-Add below line to before Windows Extensions in /etc/php/7.1/cli/php.ini and 
+### Add below line to before Windows Extensions in /etc/php/7.1/cli/php.ini and 
 
-vi /etc/php/7.1/apache2/php.ini file.
+### vi /etc/php/7.1/apache2/php.ini file.
 
 ```
-
 zend_extension = "/usr/lib/php/20160303/ioncube_loader_lin_7.1.so"
-
-Save and exit. (If you are using vim editor press ESC then :wq)
-
-systemctl restart apache2.service
 ```
+
+Save and exit. (### If you are using vim editor press ESC then :wq)
+
 
 ## Copy Faveo Help Desk from Github
 
