@@ -1,4 +1,4 @@
-#Introduction
+**Introduction**
 
 This document will list steps on how to install Faveo Helpdesk on a new Debian 9 Server.
 
@@ -15,7 +15,7 @@ Read the detailed list of server requirement
 
 We are using vi editor throughout to open and edit file, you can use nano editor also
 
-##Configure IP Tables
+Configure IP Tables
 
 Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
 This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required.Mainly on local network server this step is required. If you are purchasing/renting server in a data centre this step might not be required.
@@ -37,7 +37,8 @@ iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCE
 
 PS: You have to reset the firewall and iptables to your specifications
 
-#Create a user for Faveo and Add Repos
+Create a user for Faveo and Add Repos
+
 ```
 useradd -r www-data
 
@@ -55,7 +56,7 @@ apt-get update
 ```
 
 
-##Install Apache and PHP with Extensions
+Install Apache and PHP with Extensions
 
 In this step we install following
 
@@ -78,7 +79,7 @@ service apache2 restart
 ```
 
 
-#Configure a Database for Faveo in MySQL
+Configure a Database for Faveo in MySQL
 
 ```
 apt-get install -y mysql-server
@@ -99,11 +100,9 @@ quit
 ```
 
  
- 
- 
- 
- 
-#Setting Up ionCube
+  
+Setting Up ionCube
+
 ```
 wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
 
@@ -131,12 +130,14 @@ systemctl restart apache2.service
 Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
 
 ```
+
 mkdir -p /var/www/faveo/faveo-helpdesk
 
 git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/faveo-helpdesk
 ```
 
-#Give correct file permission to Faveo files
+Give correct file permission to Faveo files
+
 ````
 chown -R www-data:www-data /var/www/
 
@@ -164,7 +165,8 @@ Login to directory
 Scp filename.zip username@ip:/location/to/
 ```
  
-#Install Composer
+Install Composer
+
 ```
 curl -sS https://getcomposer.org/installer | php
 
@@ -173,7 +175,8 @@ mv composer.phar /usr/bin/composer
 chmod +x /usr/bin/composer
 ```
 
-#Create a Virtual Host Configuration
+Create a Virtual Host Configuration
+
 ```
 vi /etc/apache2/sites-available/faveo.conf
 ```
@@ -200,7 +203,9 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 
 </VirtualHost>
 ```
+
 Enable your configuration
+
 ```
 a2ensite faveo.conf
 
@@ -212,9 +217,10 @@ service mysql restart
 ```
 
 
-#Setup Cron Job
+Setup Cron Job
 
 We are using default localhost URL where Faveo is installed, you can change the URL based on your system setting and IP address
+
 ```
 crontab -u www-data -e
 
