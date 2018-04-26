@@ -138,7 +138,6 @@ Save and exit. (If you are using vim editor press ESC then :wq)
 Create a folder for Faveo and clone Faveo Help Desk Community latest release from Github to it
 
 ```
-
 mkdir -p /var/www/faveo/faveo-helpdesk
 
 git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/faveo-helpdesk
@@ -245,3 +244,20 @@ crontab -u www-data -e
 
 * * * * * /usr/bin/php7.1 /var/www/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
 ```
+
+## Start Installation
+
+Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
+
+You can access Faveo url in the browser
+
+**PS:** 
+* You have to reset the firewall and iptables to your specifications
+* You need to follow steps yourself to harden the security of your server, server security is not covered in this article
+* Redis is recommended for messaging que and improving system performance
+* Always use SSL/HTTPS URL for Faveo
+
+## Redis Installation
+Redis is an open source (BSD licensed), in-memory data structure store, used as a database, cache and message broker.
+
+This is an optional step and will improve the system performance and is highly recommended.
