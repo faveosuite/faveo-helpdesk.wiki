@@ -99,9 +99,7 @@ Copy ioncube loader to Directory.
 ```
 sudo cp ioncube/ioncube_loader_lin_7.1.so /usr/lib/php/20160303 
 
-php --ini |grep "Loaded Configuration File" (To find config file)
-
-Add below line to before Windows Extensions
+Add below line to before Windows Extensions in vi /etc/php/7.1/apache2/php.ini configuration.
 
 zend_extension = "/usr/lib/php/20160303/ioncube_loader_lin_7.1.so"
 ```
