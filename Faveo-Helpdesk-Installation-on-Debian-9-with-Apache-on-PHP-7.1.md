@@ -110,9 +110,10 @@ wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.t
 tar xvfz ioncube_loaders_lin_x86-64.tar.gz
 ```
 
+Use the below command to find PHP extension Directory
 
 ```
-php -i | grep extension_dir (To find PHP extension Directory)
+php -i | grep extension_dir 
 ```
 
 ### Copy ioncube loader to Directory.
