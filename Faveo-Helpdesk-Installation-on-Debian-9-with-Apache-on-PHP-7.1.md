@@ -122,7 +122,7 @@ php -i | grep extension_dir
 cp ioncube/ioncube_loader_lin_7.1.so /usr/lib/php/20160303 
 ```
 
-**Add below line to before Windows Extensions in /etc/php/7.1/cli/php.ini and**
+**Add below line to /etc/php/7.1/cli/php.ini and**
  
 
 **vi /etc/php/7.1/apache2/php.ini file.**
