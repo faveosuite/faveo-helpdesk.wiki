@@ -34,7 +34,7 @@ iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCE
 
 PS: You have to reset the firewall and iptables to your specifications
 
-Create a user for Faveo and update all the repos
+## Create a user for Faveo and update all the repos
 ```
 useradd -r www-data
 
