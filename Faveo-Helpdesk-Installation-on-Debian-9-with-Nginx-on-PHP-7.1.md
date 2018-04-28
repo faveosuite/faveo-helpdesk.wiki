@@ -1,6 +1,6 @@
 # Introduction
 
-This document will list steps on how to install **Faveo Helpdesk** on a new **Debian 9**.
+This document will list steps on how to install **Faveo Helpdesk** on a new **Debian 9 Server**.
 
 We will install following dependencies in order to make Faveo Helpdesk work:
 - Nginx
