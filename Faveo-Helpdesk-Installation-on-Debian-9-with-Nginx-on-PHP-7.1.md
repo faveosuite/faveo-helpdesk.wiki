@@ -139,10 +139,12 @@ Make sure that you have extracted all the files under that folder /opt/faveo/fav
 
 Now continue the process by logging in back to ssh terminal
 
-To upload files via SSH
-Login to the file location
-scp filename.zip username@destination:/where/to/put
+## To upload files via SSH
 
+Login to the file location
+```
+scp filename.zip username@destination:/where/to/put
+```
 
 ## Give correct file permission to Faveo files
 ```
