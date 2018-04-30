@@ -84,7 +84,14 @@ yum install -y mariadb-server mariadb
 systemctl start mariadb
 
 mysql_secure_installation
+```
+The prompt will ask you for your current root password. Since you just installed MySQL, you most likely won’t have one, so leave it blank by pressing enter. Then the prompt will ask you if you want to set a root password. Go ahead and enter Y, and follow the instructions:
 
+
+![Mysql conf](https://faveohelpdesk.com/user-manual/images/faveoinstallation-centos7-apache/mariadb%20setup.png)
+
+
+```
 mysql -u root -p
 
 CREATE DATABASE faveo;
@@ -95,10 +102,6 @@ FLUSH PRIVILEGES;
 
 quit
 ```
-Sample configuration for mysql
-
-![Mysql conf](https://faveohelpdesk.com/user-manual/images/faveoinstallation-centos7-apache/mariadb%20setup.png)
-
 
 ### Install ionCube Loader
 
