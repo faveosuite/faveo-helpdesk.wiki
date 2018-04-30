@@ -135,8 +135,6 @@ Incase you want to upload the Faveo files from your local system to your server 
 
 Create a folder for faveo inside that in the path /var/www/faveo/faveo-helpdesk
 
-Make sure that you have extracted all the files under that folder /var/www/faveo/faveo/faveo-helpdesk/
-
 Now continue the process by logging in back to ssh terminal
 
 ### To upload files via SSH
@@ -155,7 +153,7 @@ then
 ```
 unzip faveo.zip
 ```
-
+### Make sure that you have extracted all the files under that folder /var/www/faveo/faveo-helpdesk/
 
 ### Give correct file permission to Faveo files
 ```
