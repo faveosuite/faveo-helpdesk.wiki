@@ -16,7 +16,7 @@ We are using vi editor throughout to open and edit file, you can use nano editor
 ## Configure IP Tables
 Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
 
-This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required.Mainly on local network server this step is required. If you are purchasing/renting server in a data center this step might not be required.
+This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required. Mainly on local network server this step is required. If you are purchasing/renting server in a data center this step might not be required.
 
 ```
 iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
@@ -32,7 +32,9 @@ iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW,ESTABLISHED -j A
 iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT
 ```
 
-PS: You have to reset the firewall and iptables to your specifications
+PS: 
+* You have to reset the firewall and iptables to your specifications
+* This step might vary in different data centres or cloud service providers, Please check with your hosting company on opening port number and correct settings
 
 ## Download EPEL keys
 ```
@@ -217,4 +219,3 @@ You can access Faveo url in the browser
 * You need to follow steps yourself to harden the security of your server, server security is not covered in this article
 * Redis is recommended for messaging que and improving system performance
 * Always use SSL/HTTPS URL for Faveo
-
