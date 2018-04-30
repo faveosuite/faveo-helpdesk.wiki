@@ -205,6 +205,7 @@ crontab -u apache -e
 ### Restart services
 ```
 service mariadb restart
+
 systemctl restart httpd
 ```
 
