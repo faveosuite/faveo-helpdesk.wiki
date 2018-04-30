@@ -62,6 +62,19 @@ yum install -y git curl openssl httpd
 
 yum install -y  php71w-cli.x86_64 php71w-common.x86_64 php71w-fpm.x86_64 php71w-gd.x86_64 php71w-mbstring.x86_64 php71w-mcrypt.x86_64 php71w-mysql.x86_64 php71w-odbc.x86_64 php71w-pdo.x86_64 php71w-xml.x86_64 mod_php71w php71w-opcache php71w-imap.x86_64 php71w-bcmath.x86_64                                                                            
 ```
+### Start Apache service
+```
+systemctl start httpd
+```
+You can do a spot check right away to verify that everything went as planned by visiting your server's public IP address in your web browser (see the note under the next heading to find out what your public IP address is if you do not have this information already):
+```
+http://your_server_IP_address/
+```
+You will see the default CentOS 7 Apache web page, which is there for informational and testing purposes. It should look something like this:
+
+![Httpd default page](https://faveohelpdesk.com/user-manual/images/faveoinstallation-centos7-apache/Httpd%20default%20page.jpg)
+
+If you are able to see this default page then continue to next step. If not review your basic server settings again
 
 
 ### Install,Start Mysql and Create Database for Faveo
@@ -82,6 +95,10 @@ FLUSH PRIVILEGES;
 
 quit
 ```
+Sample configuration for mysql
+
+![Mysql conf](https://faveohelpdesk.com/user-manual/images/faveoinstallation-centos7-apache/mariadb%20setup.png)
+
 
 ### Install ionCube Loader
 
