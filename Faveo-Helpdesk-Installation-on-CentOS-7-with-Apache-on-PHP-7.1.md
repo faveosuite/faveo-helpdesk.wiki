@@ -34,7 +34,7 @@ iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCE
 
 **PS:**
 * You have to reset the firewall and iptables to your specifications
-* This step might vary in different data centres or cloud service providers, Please check with your hosting company on opening port number and correct settings
+* This step might vary for different data centres or cloud service providers, Please check with your hosting company on opening port number and correct settings
 
 ## Download EPEL keys
 ```
