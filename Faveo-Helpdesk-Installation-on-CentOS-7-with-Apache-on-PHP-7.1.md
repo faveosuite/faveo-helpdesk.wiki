@@ -86,16 +86,20 @@ quit
 ionCube is not required for Community edition
 
 ```
-cd /home
 wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
+
 tar xfz ioncube_loaders_lin_x86-64.tar.gz
+
 ls ioncube
+
 php -i | grep extension_dir
 ```
 Copy the Path for PHP modules according to your php v
 ```
 cp ioncube/ioncube_loader_lin_7.1.so /usr/lib64/php/modules
+
 where /usr/lib64/php/modules/ will be the php module path directory
+
 vi /etc/php.ini
 ```
 
