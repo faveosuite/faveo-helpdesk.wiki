@@ -17,7 +17,7 @@ To Contribute to Faveo Helpdesk open source version, do read and follow below gu
 
 **Plugin creation:** https://docs.google.com/document/d/1PGcpB19Vr42rM_DrCzC3snujzEL8N9Ocy0yewfPNWqU/
 
-**API:** https://docs.google.com/document/d/1TEUVyFSzlNRIQGHVK88rzBtYbhyk2FNb3TeekjfsXQA/
+**API:** https://docs.google.com/document/d/1WjpxazjUjbI8Hs5GYbbEE0ESDvpp_mVicfRbsoysH1A/edit?usp=sharing
 
 **Event list:** https://docs.google.com/document/d/1pXpsQKcTyX5x6H4xA8unYxd5Duw2k94xt7wevTdoF_E/
 
