@@ -44,6 +44,6 @@ If you believe you have found a bug in Faveo, but are unsure how to fix it, plea
 If are unsure how to write a failing unit test for a bug, review the other unit tests included with the application. If you're still lost, you may ask for help in the Skype group.
 
 # Which Branch?
-Development Branch: https://github.com/ladybirdweb/faveo-helpdesk/tree/faveo-dev
+Development Branch: https://github.com/ladybirdweb/faveo-helpdesk/tree/development
 
 All bug fixes & new features should be sent to the Development branch. 
