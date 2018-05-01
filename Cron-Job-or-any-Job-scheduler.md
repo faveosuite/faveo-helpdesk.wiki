@@ -1,6 +1,6 @@
-After Faveo has been installed & configured, a Job scheuler needs to be configured to run the script for Faveo to read emails and also to send daily report to all admin's and agents.
+After Faveo has been installed & configured, a Job scheuler needs to be configured to run Faveo Cron URL.
 
-**PS:** If Job scheduler is not configured Faveo will not be able to read emails nor send emails
+**PS:** If Job scheduler is not configured Faveo will not be able to read emails nor send emails and many other functionality of Faveo will not work as expected.
 
 Any job scheduler can be used, we are using Cron job in this article as it's one of the popular ones.
 
