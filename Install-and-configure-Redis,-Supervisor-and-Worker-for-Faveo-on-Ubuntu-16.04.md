@@ -66,17 +66,5 @@ systemctl status supervisor.service
 
 
 # Enable Redis in Faveo
-
-<b>Step 1:</b> Open Admin panel and go to Queues icon.
-
-![](https://www.faveohelpdesk.com/user-manual/images/faveoredis/img1.png)
-
-<b>Step 2:</b> Open Queues, You will see Redis option in last. Click on Activate.
-
-![](https://www.faveohelpdesk.com/user-manual/images/faveoredis/img2.png)
-
-These steps will configure Faveo with Redis
-
-
-
-
+After Redis installation is complete, follow these instruction to configure Redis with Faveo.
+[Configuration of Redis with Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configuration-of-Redis-with-Faveo)
