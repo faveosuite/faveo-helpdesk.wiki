@@ -1,4 +1,4 @@
-After Faveo has been installed & configured, a Job scheuler needs to be configured to run Faveo Cron URL.
+After Faveo has been installed & configured, a Job scheduler needs to be configured to run Faveo Cron URL.
 
 **PS:** If Job scheduler is not configured Faveo will not be able to read emails nor send emails and many other functionality of Faveo will not work as expected.
 
