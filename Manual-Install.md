@@ -19,3 +19,7 @@ Update the database connection details here. Default admin user name & Password 
 * Password: demopass
 
 Congratulations! Faveo is installed and operational! Go to browser and open Faveo URL to login.
+
+**To use Faveo following configuration needs to be done post install**
+- Set [Cron](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler) URL
+- Configure [email](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Attaching-an-email-address-with-Faveo)
