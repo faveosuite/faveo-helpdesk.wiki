@@ -43,7 +43,7 @@ yum install -y yum-utils
 ```
 ### Update Yum
 ```
-Update Yum
+yum update
 ```
 
 
