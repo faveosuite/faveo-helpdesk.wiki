@@ -22,9 +22,7 @@ To Contribute to Faveo Helpdesk open source version, do read and follow below gu
 **Event list:** https://docs.google.com/document/d/1pXpsQKcTyX5x6H4xA8unYxd5Duw2k94xt7wevTdoF_E/
 
 # Core Development Discussion
-Discussion regarding bugs, new features, and implementation of existing features takes place in the #faveo-dev IRC channel (Freenode).
-
-The #faveo-dev IRC channel is open to all. All are welcome to join the channel either to participate or simply observe the discussions!
+Discussion regarding bugs, new features, and implementation of existing features takes place in the Skype group.
 
 **Skype Group:** https://join.skype.com/SrIvZgWiFDEN
 
@@ -39,11 +37,11 @@ When adding new features, don't forget to add unit tests! Unit tests help ensure
 
 Via Unit Test
 
-Pull requests for bugs may be sent without prior discussion with the Laravel development team. When submitting a bug fix, try to include a unit test that ensures the bug never appears again!
+Pull requests for bugs may be sent without prior discussion with the Faveo development team. When submitting a bug fix, try to include a unit test that ensures the bug never appears again!
 
-If you believe you have found a bug in the framework, but are unsure how to fix it, please send a pull request containing a failing unit test. A failing unit test provides the development team "proof" that the bug exists, and, after the development team addresses the bug, serves as a reliable indicator that the bug remains fixed.
+If you believe you have found a bug in Faveo, but are unsure how to fix it, please send a pull request containing a failing unit test. A failing unit test provides the development team "proof" that the bug exists, and, after the development team addresses the bug, serves as a reliable indicator that the bug remains fixed.
 
-If are unsure how to write a failing unit test for a bug, review the other unit tests included with the application. If you're still lost, you may ask for help in the #faveo-dev IRC channel (Freenode).
+If are unsure how to write a failing unit test for a bug, review the other unit tests included with the application. If you're still lost, you may ask for help in the Skype group.
 
 # Which Branch?
 Development Branch: https://github.com/ladybirdweb/faveo-helpdesk/tree/faveo-dev
