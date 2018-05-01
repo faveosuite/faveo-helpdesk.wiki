@@ -152,9 +152,8 @@ AllowOverride All
 ErrorLog /var/log/httpd/faveo-error.log
 </VirtualHost>
 ```
-```
 Restart Apache service
-
+```
 systemctl restart httpd.service
 ```
 
