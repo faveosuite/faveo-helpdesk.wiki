@@ -1,9 +1,12 @@
-Before installing, make sure that Apache **mod_rewrite** is enabled and **mod_security** is disabled.
+> These are generic instructions for Apache configuration for Faveo.
+
+Before installing Faveo, make sure that Apache **mod_rewrite** is enabled and **mod_security** is disabled.
 
 Then, unzip the source file
 
 ```
 cd /home/user/
+
 unzip faveohelpdesk.zip
 ```
 
@@ -22,7 +25,7 @@ Put Faveo source folder into your domain or subdomain's document root. For examp
 </VirtualHost>
 ```
 
-Change the director/file's owner to Apache's running user, to make sure it has proper permission on your source files. If you are on Ubuntu, the default user that Apache runs under is www-data (and it is apache for CentOS/RedHat).
+Change the directory/file's owner to Apache's running user, to make sure it has proper permission on your source files. If you are on Ubuntu, the default user that Apache runs under is www-data (and it is apache for CentOS/RedHat).
 
 ```
 sudo chown www-data:www-data -R /home/user/faveo
@@ -35,4 +38,4 @@ Then restart Apache and go to the webapp's installation URL. For example
 http://yourhost.net/install
 ```
 
-Follow the web installation wizard to get Faveo installed on your own host.
+Follow the web [GUI Install Wizard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard)  to get Faveo installed on your own host.
