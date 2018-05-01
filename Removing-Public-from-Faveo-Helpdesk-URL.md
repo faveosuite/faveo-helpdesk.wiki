@@ -4,55 +4,55 @@ In this document we will learn on how to remove public from Faveo Help Desk URL.
 **The Directory structure of Faveo contains the following files & folders:**
 
 ```
---app`
+--app
 
-`--bootstrap`
+--bootstrap
 
-`--config`
+--config
 
-`--database`
+--database
 
-`--DB`
+--DB
 
-`--public`
+--public
 
-`--resources`
+--resources
 
-`--storage`
+--storage
 
-`--tests`
+--tests
 
-`--vendors`
+--vendors
 
-`.env`
+.env
 
-`.gitattributes`
+.gitattributes
 
-`.gitignore`
+.gitignore
 
-`.travis.yml`
+.travis.yml
 
-`artisan`
+artisan
 
-`composer.json`
+composer.json
 
-`composer.lock`
+composer.lock
 
-`gulpfile.js`
+gulpfile.js
 
-`index.html`
+index.html
 
-`LICENSE`
+LICENSE
 
-`package.json`
+package.json
 
-`phpspec.yml`
+phpspec.yml
 
-`phpunit.xml`
+phpunit.xml
 
-`README.md`
+README.md
 
-`server.php`
+server.php
 
 ```
 ### Step by step instructions to remove public 
@@ -62,9 +62,9 @@ In this document we will learn on how to remove public from Faveo Help Desk URL.
 **Step 2:** Move all the files except “code” and “public” to the “code” folder. The new directory structure will look something like this:
 
 ```
-`code`
+code
 
-`public`
+public
 ```
  
 **Step 3:** Move all the files from the “public” folder to out of the “public” folder.
@@ -72,91 +72,91 @@ In this document we will learn on how to remove public from Faveo Help Desk URL.
 Project Directory => Code Directory =>
 The Project directory will look some what like below:-
 ```
-`--ckeditor`
+--ckeditor
 
-`--code`
+--code
 
-`--css`
+--css
 
-`--downloads`
+--downloads
 
-`--filemanager`
+--filemanager
 
-`--lb-faveo`
+--lb-faveo
 
-`--photos`
+--photos
 
-`--public`
+--public
 
-`--uploads`
+--uploads
 
-`--vendor`
+--vendor
 
-`.htaccess`
+.htaccess
 
-`composer.json`
+composer.json
 
-`error_log`
+error_log
 
-`faveowhite.png`
+faveowhite.png
 
-`favicon.ico`
+favicon.ico
 
-`index.php`
+index.php
 
-`robots.txt`
+robots.txt
 ```
 And the code directory will look something like this:
 ```
-`--app`
+--app
 
-`--bootstrap`
+--bootstrap
 
-`--config`
+--config
 
-`--database`
+--database
 
-`--DB`
+--DB
 
-`--public`
+--public
 
-`--resources`
+--resources
 
-`--storage`
+--storage
 
-`--tests`
+--tests
 
-`--vendors`
+--vendors
 
-`.env`
+.env
 
-`.gitattributes`
+.gitattributes
 
-`.gitignore`
+.gitignore
 
-`.travis.yml`
+.travis.yml
 
-`artisan`
+artisan
 
-`composer.json`
+composer.json
 
-`composer.lock`
+composer.lock
 
-`gulpfile.js`
+gulpfile.js
 
-`index.html`
+index.html
 
-`LICENSE`
+LICENSE
 
-`package.json`
+package.json
 
-`phpspec.yml`
+phpspec.yml
 
-`phpunit.xml`
+phpunit.xml
 
-`README.md`
+README.md
 
-`server.php`
+server.php
  
 ```
 **Step 4:** Do create one more “public” folder inside the “code” folder because the project is using the public folder for some internal use.
@@ -209,7 +209,7 @@ Similarly
 
 **That's all, Faveo will be running now with this URL: **
 
-http://www.yourwebsite.com/helpdesk
+https://www.yourwebsite.com/helpdesk
 
 Also URL in some case where you are hosting Faveo directly on the domain root or sub domain directory, will be:
-http://www.yourhelpdesk.com or http://helpdesk.yourwebsite.com
+https://www.yourhelpdesk.com or https://helpdesk.yourwebsite.com
