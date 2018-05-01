@@ -7,6 +7,7 @@ Any job scheduler can be used, we are using Cron job in this article as it's one
 To know your Cron Job URL go to follwing path in Faveo
 
 **Path:** Admin Panel >> Setting >> Cron
+
 You need to put your server PHP path in front of the cron url. The path show in the link above is for reference purpose and will vary according to your server PHP install location
 
 **There are two cron url's**
