@@ -1,3 +1,5 @@
+> This installation will work only on Community edition
+
 For some reason if installation GUI wizard or CLI install doesn’t work for you, worry not there is a manual way to install Faveo.
 
 These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
