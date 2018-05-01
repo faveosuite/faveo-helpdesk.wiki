@@ -28,7 +28,7 @@ Discussion regarding bugs, new features, and implementation of existing features
 
 # New Features
 
-Before sending pull requests for new features, please contact us via the #faveo-dev IRC channel (Freenode). If the feature is found to be a good fit for the application, you are free to make a pull request. If the feature is rejected, don't give up! You are still free to turn your feature into a package which can be released to the world via Packagist.
+Before sending pull requests for new features, please contact us via the Skype Group. If the feature is found to be a good fit for the application, you are free to make a pull request. If the feature is rejected, don't give up! You are still free to turn your feature into a package which can be released to the world via Packagist.
 
 When adding new features, don't forget to add unit tests! Unit tests help ensure the stability and reliability of the framework as new features are added.
 
