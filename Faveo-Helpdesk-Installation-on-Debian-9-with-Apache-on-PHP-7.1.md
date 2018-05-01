@@ -33,7 +33,9 @@ iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW,ESTABLISHED -j A
 iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT
 ```
 
-**PS:** You have to reset the firewall and iptables to your specifications
+**PS:**
+* You have to reset the firewall and iptables to your specifications
+* This step might vary for different data centres or cloud service providers, Please check with your hosting company on opening port number and correct settings
 
 ## Create a user for Faveo and Add Repos
 
