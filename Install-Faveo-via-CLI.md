@@ -10,7 +10,7 @@ Download the latest version of Faveo. Uncompress the files and upload files and 
 
 Once all of the above steps are complete, you can complete the installation with the steps explained below
 
-**PS:** Below steps are shown on a WAMP server, Windows OS. PHP Artisian command are the same on different server but your Faveo folder location where you have copied Faveo might be different
+**PS:** Below steps are shown on a WAMP server, Windows OS. PHP Artisian command are the same on different server but your Faveo folder location where you have copied Faveo might be different, Composer should be installed and configured to use CLI installer
 
 ## Step 1 
 The initial command to install faveo using CLI is
