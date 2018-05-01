@@ -38,4 +38,4 @@ Then restart Apache and go to the webapp's installation URL. For example
 http://yourhost.net/install
 ```
 
-Follow the web [GUI Install Wizard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard)  to get Faveo installed on your own host.
+After Apache is installed and configured. Follow the web [GUI Install Wizard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard)  to install Faveo on your server
