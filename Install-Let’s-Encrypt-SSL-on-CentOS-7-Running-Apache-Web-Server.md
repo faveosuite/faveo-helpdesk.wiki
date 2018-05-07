@@ -2,7 +2,7 @@
 
 This document will list on how to install **Let’s Encrypt SSL on CentOS 7** Running Apache Web Server
 
-Note : Please replace **example.com** with your valid domain name which is mapped with your server
+PS : Please replace **example.com** with your valid domain name which is mapped with your server
 
 We will install following dependencies in order to make Let’s Encrypt SSL work:
 
