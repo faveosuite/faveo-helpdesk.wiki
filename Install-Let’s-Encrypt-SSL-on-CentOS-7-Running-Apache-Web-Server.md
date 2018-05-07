@@ -20,7 +20,7 @@ yum install epel-release mod_ssl
 yum install python-certbot-apache
 ```
  
-## Step 3 — Setting up the SSL certificate
+## Setting up the SSL certificate
 
 Certbot will handle the SSL certificate management quite easily, it will generate a new certificate for provided domain as a parameter.
 
