@@ -2,7 +2,7 @@
 
 This document will list steps on how to install a simple mail server for Faveo.
 
-We will install following dependencies in order to make Faveo Helpdesk work:
+We need following dependencies in order to make Faveo Helpdesk work:
 
 * PHP 7.1
 * PHP Extensions: listed in server requirement
