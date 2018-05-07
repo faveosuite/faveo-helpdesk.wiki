@@ -35,7 +35,7 @@ If you want to generate SSL for **multiple domains** or subdomains, please run t
 ``` 
 certbot --apache -d example.com -d www.example.com
 ```
-## IMPORTANT! The first domain should be your base domain, in this sample it’s example.com
+**PS : IMPORTANT! The first domain should be your base domain, in this sample it’s example.com**
 
 
 ## Setting up auto renewal of the certificate
