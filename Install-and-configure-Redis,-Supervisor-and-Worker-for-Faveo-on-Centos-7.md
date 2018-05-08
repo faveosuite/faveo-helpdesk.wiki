@@ -33,7 +33,7 @@ Once you’ve confirmed that Redis is indeed running, test the setup with this c
 ```
 redis-cli ping
 ```
-This should print PONG as the response. If this is the case, it means you now have Redis running on your server and we can begin configuring it to enhance its security.
+This should print **PONG** as the response. If this is the case, it means you now have Redis running on your server and we can begin configuring it to enhance its security.
 
 ## Install and Configure Supervisor
 ```
