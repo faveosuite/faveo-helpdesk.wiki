@@ -2,32 +2,34 @@
 
 This document will list steps on how to install Redis, Supervisor and Worker for faveo.
 
-**Install** **Redis** 
+## Install Redis
 
 ```
 sudo apt-get install redis-server
 ```
 
-Install PHP extension for Redis
+## Install PHP extension for Redis
 
 ```
 sudo apt-get install php-redis
 ```
 
-Start, Enable and restart the Redis-service
+## Start, Enable and restart the Redis-service
 
 ```
 sudo systemctl start redis-server.service
+
 sudo systemctl restart redis-server.service
+
 sudo systemctl enable redis-server.service
 ```
 
 
 
 
-**Supervisor Configuration**
+# Install and Configure Supervisor
 
-Install Supervisor
+
 ```
 sudo apt-get install supervisor
 ```
@@ -47,21 +49,23 @@ redirect_stderr=true
 stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/worker.log
 ```
 
-Restart the Supervisor
+## Restart the Supervisor
 
 ```
 service supervisor restart
+
 sudo supervisorctl reread
+
 sudo supervisorctl update
 ```
 
-Start your worker (Replace the worker name according to your configuration)
+**Start your worker** (Replace the worker name according to your configuration)
 
 ```
 sudo supervisorctl start faveo-worker:*
 ```
 
-To Check Supervisor status use the below command
+**To Check Supervisor status** use the below command
 
 ```
 systemctl status supervisor.service
@@ -69,6 +73,6 @@ systemctl status supervisor.service
 
 
 
-# Enable Redis in Faveo
+## Enable Redis in Faveo
 After Redis installation is complete, follow these instruction to configure Redis with Faveo.
 [Configuration of Redis with Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configuration-of-Redis-with-Faveo)
