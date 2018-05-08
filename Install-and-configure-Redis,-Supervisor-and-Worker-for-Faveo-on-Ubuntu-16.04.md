@@ -1,3 +1,7 @@
+## Introduction
+
+This document will list steps on how to install Redis, Supervisor and Worker for faveo.
+
 **Install** **Redis** 
 
 ```
