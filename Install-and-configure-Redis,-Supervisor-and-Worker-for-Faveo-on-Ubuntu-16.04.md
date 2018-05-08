@@ -2,6 +2,13 @@
 
 This document will list steps on how to install Redis, Supervisor and Worker for faveo.
 
+We will install following dependencies in order to make Redis work:
+
+* Redis
+* PHP extension for Redis
+* supervisor
+
+
 ## Install Redis
 
 ```
