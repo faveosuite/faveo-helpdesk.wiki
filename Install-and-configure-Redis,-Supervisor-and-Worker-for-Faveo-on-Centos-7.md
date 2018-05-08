@@ -12,7 +12,7 @@ We will install following dependencies in order to make Redis work:
 ```
 sudo yum install redis -y
 ```
-Install PHP extension
+## Install PHP extension
 ```
 yum install -y php71w-pecl-redis.x86_64
 ```
