@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 This document will list steps on how to install Redis, Supervisor and Worker for faveo.
 
@@ -27,7 +27,7 @@ sudo systemctl enable redis-server.service
 
 
 
-# Install and Configure Supervisor
+## Install and Configure Supervisor
 
 
 ```
