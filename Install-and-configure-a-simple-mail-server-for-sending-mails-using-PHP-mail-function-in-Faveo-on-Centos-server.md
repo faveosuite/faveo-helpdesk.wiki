@@ -78,6 +78,7 @@ yum install -y telnet
 ```
 telnet localhost 25
 ```
+```
 You will see a screen with following,
 Trying ::1…
 Connected to localhost.
@@ -85,45 +86,25 @@ Escape character is ‘^]’.
 220 example.com ESMTP Postfix
 
 To send a mail, type your user name with the following command
-```
-mail from:<mail>
-250 2.1.0 Ok
-```
+
+mail from:<mailid>
  
 Then enter recipient mail address
-````
-rcpt to:<mail>
-250 2.1.5 Ok
-```
+
+rcpt to:<mailid>
+
 Enter the mail you want to type
-```
-data 	# will put text in mail body
+
+data	                                                                 # will put text in mail body
+
 354 End data with <CR><LF>.<CR><LF>
 This is a test mail .
-```
+
 After you mail body is complete, type . (dot)
-```
+
 .
-```
-250 2.0.0 Ok: queued as E2B522032F93
 
 To exit from the session, type
-```
+
 quit
 ```
-221 2.0.0 Bye
-Connection closed by foreign host.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
