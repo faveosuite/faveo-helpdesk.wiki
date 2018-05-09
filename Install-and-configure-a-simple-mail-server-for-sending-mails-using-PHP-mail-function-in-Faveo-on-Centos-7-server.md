@@ -43,7 +43,9 @@ yum install -y postfix
 
 ## Configuring Postfix
 
-Main configuration file for Postfix is ‘/etc/postfix/main.cf’. open the file to make changes to it,
+Main configuration file for Postfix is ‘/etc/postfix/main.cf’. 
+
+Open the file to make changes to it
 
 ```
 vi /etc/postfix/main.cf
