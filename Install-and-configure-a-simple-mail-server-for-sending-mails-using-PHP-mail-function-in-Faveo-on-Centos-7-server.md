@@ -87,7 +87,7 @@ Connected to localhost.
 Escape character is ‘^]’.
 220 example.com ESMTP Postfix
 
-To send a mail, type your user name with the following command
+To send a mail
 
 mail from:<mailid>
  
