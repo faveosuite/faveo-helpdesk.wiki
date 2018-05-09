@@ -50,7 +50,7 @@ systemctl start supervisord
 
 Copy paste the below content in supervisor configuration.
 ```
-vi etc/supervisord.conf
+vi /etc/supervisord.conf
 ```
 Change the Url according to your faveo configuration.
 ```
