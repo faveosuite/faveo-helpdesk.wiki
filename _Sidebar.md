@@ -23,6 +23,9 @@
 * [Install and configure Redis, Supervisor and Worker for Faveo on Ubuntu 16.04](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-Redis,-Supervisor-and-Worker-for-Faveo-on-Ubuntu-16.04)
 * [Install Let’s Encrypt SSL on CentOS 7 Running Apache Web Server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Let%E2%80%99s-Encrypt-SSL-on-CentOS-7-Running-Apache-Web-Server)
 * [Install and configure a simple mail server for sending mails using PHP mail function in Faveo on Ubuntu 16.04 server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-a-simple-mail-server-for-sending-mails-using-PHP-mail-function-in-Faveo-on-Ubuntu-16.04-server)
+* [Install and configure Redis, Supervisor and Worker for Faveo on Centos 7](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-Redis,-Supervisor-and-Worker-for-Faveo-on-Centos-7)
+* [Install and configure a simple mail server for sending mails using PHP mail function in Faveo on Centos 7 server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-a-simple-mail-server-for-sending-mails-using-PHP-mail-function-in-Faveo-on-Centos-7-server)
+
 
 **Administrator's Guide**
 * [Faveo File Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-File-Storage)
