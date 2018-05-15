@@ -246,11 +246,3 @@ Select the schedule and click Edit and set the cron to run every 10 minutes. You
 
 <i><u>Thanks for choosing us. We would love to here from you.</u></i> 
 
-
-
-
-
-
-
-
-
