@@ -56,7 +56,8 @@ The installation should take few minutes to complete
 
 **Enable Cacert.pem file in php.ini file**
 
-Download the file from the below link and save it inside your php directory 
+Download the pem file from the below link and save it inside your php directory 
+
 (C:\Program Files\iis express\PHP\v7.1)
 
 [https://www.faveohelpdesk.com/user-manual/windows_installation_cacert_file/](pemfile)
