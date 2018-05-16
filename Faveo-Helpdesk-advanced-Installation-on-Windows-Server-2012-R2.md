@@ -54,6 +54,10 @@ Click on install. It will ask you to set password for mysql ‘root’ user. Ent
 
 The installation should take few minutes to complete
 
+**Enable Cacert.pem file in php.ini file**
+
+
+
 <u><b>Note:</b> The location of PHP 7.1 in IIS Server is following. You will need this location to add extensions in your websites.</u>
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/12.png)
