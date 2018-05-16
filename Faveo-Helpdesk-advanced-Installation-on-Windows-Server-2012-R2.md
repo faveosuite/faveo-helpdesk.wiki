@@ -10,12 +10,13 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Task Scheduler
 
 # Prepare your Server for Faveo Installation
-**STEP 1. Download & install Web platform installer**
+
+## Download & install Web platform installer
 
 To make the installation easy and smooth, we will be using Web platform Installer. It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link [https://www.microsoft.com/web/downloads/platform.aspx](https://www.microsoft.com/web/downloads/platform.aspx)
 
 
-**STEP 2. Install IIS server**
+## Install IIS server
 
 To install IIS, open windows manager and go to Manage button on top. Click add/remover role and select IIS in server Roles and click next..
 
@@ -39,7 +40,7 @@ Click Next and confirm the settings. It will get the IIS installed on the server
 `http://localhost`
 
 
-**STEP 3. Installation of Packages**
+## Installation of Packages
 
 Open the Web Platform Installer and search the following Extensions to add
 
@@ -54,7 +55,7 @@ Click on install. It will ask you to set password for mysql ‘root’ user. Ent
 
 The installation should take few minutes to complete
 
-**Enable Cacert.pem file in php.ini file**
+## Enable Cacert.pem file in php.ini file
 
 Download the pem file from the below link and save it inside your php directory 
 
@@ -71,7 +72,7 @@ curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/12.png)
 
 
-**STEP 4. Create Database**
+## Create Database
 
 Open MySQL 5.5 Command Line Client and run the below commands.
 ```
@@ -84,13 +85,14 @@ FLUSH PRIVILEGES;
 quit 
 ```
 
-**STEP 5. Downloading Faveo**
+## Downloading Faveo
 
 You need to download Faveo Helpdesk from Faveo billing account. Extract the Faveo content to some folder. 
 
 Copy the Faveo folder to `c:/inetpub/wwwroot/ `
 
-**STEP 8. Configure web.config file for IIS**
+
+## Configure web.config file for IIS
 
 Copy the Contents Below and save the file under /faveo/public/ as web.config.
 ```
@@ -129,7 +131,8 @@ Copy the Contents Below and save the file under /faveo/public/ as web.config.
 </configuration>
 ```
 
-**STEP 9. Give Permissions to the Faveo folder**
+
+## Give Permissions to the Faveo folder
 
 We need to give full write permission to following folders 
 ```
@@ -142,7 +145,7 @@ Faveo folder
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.jpg)
 
-**STEP 10. Configure IIS Hosting**
+## Configure IIS Hosting
  
 Open IIS and go to default website.
 
@@ -162,7 +165,7 @@ Go to Bindings option on right pane and select “HTTP” and edit the hostname 
 Now you can open the browser and enter the IP or Domain Name to open Faveo
 
 
-**STEP 11. Cron Job(Task Scheduler)**
+## Configure Task Scheduler
 
 In Windows there is a task scheduler. You open it by pressing  ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/windows.png)  +  R and Type "taskschd.msc".
 
