@@ -9,7 +9,6 @@ We will install following dependencies in order to make Faveo Help Desk work
 - UrlRewrite
 - Task Scheduler
 
-# Prepare your Server for Faveo Installation
 
 ## Download & install Web platform installer
 
