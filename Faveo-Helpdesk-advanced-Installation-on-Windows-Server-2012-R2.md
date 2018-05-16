@@ -56,7 +56,14 @@ The installation should take few minutes to complete
 
 **Enable Cacert.pem file in php.ini file**
 
+Download the file from the below link and save it inside your php directory 
+(C:\Program Files\iis express\PHP\v7.1)
 
+[https://www.faveohelpdesk.com/user-manual/windows_installation_cacert_file/](pemfile)
+
+Uncomment the below line and add the directory of the file in your php.ini file
+
+curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 
 <u><b>Note:</b> The location of PHP 7.1 in IIS Server is following. You will need this location to add extensions in your websites.</u>
 
