@@ -56,7 +56,7 @@ The installation should take few minutes to complete
 
 ## Enable Cacert.pem file in php.ini file
 
-Download the pem file from the below link and save it inside your php directory 
+Download and extract the pem file save it inside your php directory 
 
 (C:\Program Files\iis express\PHP\v7.1)
 
