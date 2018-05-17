@@ -74,9 +74,15 @@ curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 
 Download the Ioncube loader from the below link and extract
 
-Copy the ioncube folder your document root
+Copy the ioncube folder and paste it in your document root and ext folder inside your php folder
 
+add the below line in your php.ini file
+```
+zend_extension = "C:\Program Files\iis express\PHP\v7.1\ext\ioncube/ioncube_loader_win_7.1.dll"
+```
+Run the below URL
 
+your_domain_name/loader-wizard.php
 
 
 ## Create Database
