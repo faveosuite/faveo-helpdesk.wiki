@@ -50,6 +50,8 @@ Open the Web Platform Installer and search the following Extensions to add
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/3.png)
 
+[Alternative Link For Downloading PHP Manager](https://www.faveohelpdesk.com/user-manual/windows_installation/phpmanager.zip)
+
 Click on install. It will ask you to set password for mysql ‘root’ user. Enter some strong password and remember it for later use. 
 
 The installation should take few minutes to complete
