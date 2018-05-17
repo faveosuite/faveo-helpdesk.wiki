@@ -70,6 +70,14 @@ curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/12.png)
 
+## Install Ioncube Loader
+
+Download the Ioncube loader from the below link and extract
+
+Copy the ioncube folder your document root
+
+
+
 
 ## Create Database
 
