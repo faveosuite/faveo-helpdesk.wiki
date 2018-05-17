@@ -27,6 +27,7 @@ Welcome to the Faveo Helpdesk wiki!
 * [Install and configure a simple mail server for sending mails using PHP mail function in Faveo on Ubuntu 16.04 server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-a-simple-mail-server-for-sending-mails-using-PHP-mail-function-in-Faveo-on-Ubuntu-16.04-server)
 * [Install and configure Redis, Supervisor and Worker for Faveo on Centos 7](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-Redis,-Supervisor-and-Worker-for-Faveo-on-Centos-7)
 * [Install and configure a simple mail server for sending mails using PHP mail function in Faveo on Centos 7 server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-a-simple-mail-server-for-sending-mails-using-PHP-mail-function-in-Faveo-on-Centos-7-server)
+* [Faveo Helpdesk Pro Installation on Windows Server 2012 R2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Pro-Installation-on-Windows-Server-2012-R2)
 
 
 **Administrator's Guide**
