@@ -87,6 +87,7 @@ Copy the ioncube folder and paste it in your **document root** and **ext folder*
 
 ![abc](https://faveohelpdesk.com/user-manual/images/faveo_pro_installation_windows/phpioncubephpextfolder2.jpg)
 
+
 add the below line in your php.ini file
 ```
 zend_extension = "C:\Program Files\iis express\PHP\v7.1\ext\ioncube/ioncube_loader_win_7.1.dll"
