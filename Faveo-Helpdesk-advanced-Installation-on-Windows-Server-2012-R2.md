@@ -74,7 +74,7 @@ curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 
 Download the Ioncube loader from the below link and extract
 
-[Download IonCube Loader](downloads3.ioncube.com/loader_downloads/ioncube_loaders_win_nonts_vc14_x86-64.zip)
+**downloads3.ioncube.com/loader_downloads/ioncube_loaders_win_nonts_vc14_x86-64.zip**
 
 Copy the ioncube folder and paste it in your **document root** and **ext folder** inside your php folder
 
