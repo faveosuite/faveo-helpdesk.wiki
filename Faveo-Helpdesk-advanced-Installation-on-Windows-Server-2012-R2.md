@@ -60,7 +60,7 @@ Download the pem file from the below link and save it inside your php directory
 
 (C:\Program Files\iis express\PHP\v7.1)
 
-[https://www.faveohelpdesk.com/user-manual/windows_installation_cacert_file/](pemfile)
+[Download pem file](https://www.faveohelpdesk.com/user-manual/windows_installation_cacert_file)
 
 Uncomment the below line and add the directory of the file in your php.ini file
 
