@@ -80,3 +80,10 @@ This document will list on how to install **Active Directory Domain Services in 
 
 ![step18](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/Installation-of-SP2013-part-2-picture-18.jpg)
 
+**Step19:** After, your system restarted. you should be able to able to login with in domain using the Domain credentials ex. Domain\UserName 
+
+**Step20:** Now, you can use the Active directory Users and Computers administrator tool to create the users and groups
+
+![step20](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/Installation-of-SP2013-part-2-picture-20-1024x515.jpg)
+
+**Step21:** Verify all the domain details by browsing the Node of Users Folder in Left panel of the screen
