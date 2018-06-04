@@ -71,3 +71,12 @@ This document will list on how to install **Active Directory Domain Services in 
 **Step16:** Now, you will get Review Options screen that shows the wizard settings you have selected. Press Next button to Continue
 
 ![step16](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/Installation-of-SP2013-part-2-picture-16.jpg)
+
+**Step17:** You will be landed on Prerequisites Check screen. This takes several minutes to complete the check. once, test is completed. Press the Install button
+
+![step17](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/Installation-of-SP2013-part-2-picture-17.jpg)
+
+**Step18:** Now, you are on last screen of the Active Directory Domain Services Configuration Wizard. This Installation screens shows the installation progress. Once, Installation is completed, your server will be restarted automatically
+
+![step18](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/Installation-of-SP2013-part-2-picture-18.jpg)
+
