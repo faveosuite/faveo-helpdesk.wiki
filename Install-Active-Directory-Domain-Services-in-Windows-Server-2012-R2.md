@@ -105,7 +105,7 @@ Step3: Provide the name of Organizational Unit
 
 ![step3.3.3](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adds5.jpg)
 
-Step4: Click on create “User icon”
+Step4: Click on the created organizational unit and then click on create “User icon”
 
 ![step4.4](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adusercreation.jpg)
 
