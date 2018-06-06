@@ -122,6 +122,7 @@ Step6: Right click on User name and select “Properties” and fill all the inf
 ![step6.6.6](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/userpropertiesad2.jpg)
 
 
+Once you are completed with this you can start configuring LDAP with Faveo
 
-
+[How to Configure LDAP with faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configuring-LDAP-Authentication-for-Faveo)
 
