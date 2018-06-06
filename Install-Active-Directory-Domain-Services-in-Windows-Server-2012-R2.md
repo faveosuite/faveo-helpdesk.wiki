@@ -7,7 +7,7 @@ This document will list on how to install **Active Directory Domain Services in 
 
 ![step1](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/Installation-of-SP2013-part-2-picture-1-1024x515.jpg)
 
-**Step2:** You should be able to see Add Roles and Features Wizard screen. Check the Skip this page by Default check box and press Next button
+**Step2:** You should be able to see Add Roles and Features Wizard screen.Skip this page by Default check box and press Next button
 
 ![step2](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/Installation-of-SP2013-part-2-picture-2.jpg)
 
