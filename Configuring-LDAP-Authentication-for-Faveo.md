@@ -22,7 +22,7 @@ Then you will get a success message
 
 ![step44](https://www.faveohelpdesk.com/user-manual/images/Configure_ldap_with_faveo/Screenshot%20at%20Jun%2006%2013-42-02.jpg)
 
-**Note:** If you didn’t got success message please review the details you have provided
+**Note:** If you didn’t get success message please review the details you have provided
 
 
 **Step5:** Once you are configured Ldap successfully click on “Import Users” to import the users from your ad to faveo
