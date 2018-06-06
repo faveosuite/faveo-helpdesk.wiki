@@ -106,3 +106,6 @@ Welcome to the Faveo Helpdesk wiki!
 * [Twitter ](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Social-login-with-Twitter)
 * [Linkedin](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Social-login-with-Linkedin)
 * [Github](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Social-Login-with-Github)
+
+**Plugins**
+* [Configuring LDAP Authentication for Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configuring-LDAP-Authentication-for-Faveo)
