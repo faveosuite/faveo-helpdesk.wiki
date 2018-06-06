@@ -87,3 +87,41 @@ This document will list on how to install **Active Directory Domain Services in 
 ![step20](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/Installation-of-SP2013-part-2-picture-20-1024x515.jpg)
 
 **Step21:** Verify all the domain details by browsing the Node of Users Folder in Left panel of the screen
+
+
+# Creating Organizational Unit and users
+
+**Step1:** Open applications of your server and select Active Directory Users and Computers
+
+![step1.1](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adds1.jpg)
+
+Step2: Click on the create “Organizational Unit icon”
+
+![step2.2](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adds2organisation.jpg)
+
+Step3: Provide the name of Organizational Unit
+
+![step3.3](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adds3.jpg)
+
+![step3.3.3](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adds5.jpg)
+
+Step4: Click on create “User icon”
+
+![step4.4](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adusercreation.jpg)
+
+Step5: Fill all details and click "Next"
+
+![step5.5](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adds7.jpg)
+
+![step 5.5.5](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/adds8.jpg)
+
+Step6: Right click on User name and select “Properties” and fill all the information of the user.
+
+![step6.6](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/userpropertiesad.jpg)
+
+![step6.6.6](https://www.faveohelpdesk.com/user-manual/images/Windows-ADDS-installation/userpropertiesad2.jpg)
+
+
+
+
+
