@@ -1,7 +1,7 @@
 The Faveo has a few system requirements.
 
 * **Operating System:** Linux (RedHat, Fedora, CentOS, Debian, Ubuntu, etc.). We have not yet tested on Windows or Mac OS for production.  
-* **PHP Version:** 7.1 or higher. For Faveo Helpdesk Community version 1.9.6 or lower, PHP 5.6 is required
+* **PHP Version:** 7.2 or higher. 
 * **MySQL Version:** >= 5.x.  
 * **Application server:** Apache, Nginx. Make sure pretty url or search engine friendly url are enabled in the web server
 
