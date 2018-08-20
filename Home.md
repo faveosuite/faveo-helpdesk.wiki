@@ -107,3 +107,4 @@ Welcome to the Faveo Helpdesk wiki!
 * [Configuring LDAP Authentication for Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configuring-LDAP-Authentication-for-Faveo)
 
 **API**
+* [All API's listed here](https://github.com/ladybirdweb/faveo-helpdesk/wiki/API-Documentation)
