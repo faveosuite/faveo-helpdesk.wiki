@@ -1,3 +1,5 @@
+> This article is depreciated & not in use anymore
+
 # Introduction
 
 This document will list steps on how to install **Faveo Helpdesk Community version v1.9.6** on a new **Ubuntu 16.04 LTS**.
