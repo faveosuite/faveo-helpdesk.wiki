@@ -1,3 +1,5 @@
+> This article is depreciated & not in use anymore
+
 # Introduction
 This document will list on how to install Faveo Helpdesk on a new CentOS server.
 
