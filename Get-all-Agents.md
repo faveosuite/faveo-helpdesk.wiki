@@ -2,7 +2,7 @@
 **Description** :
 To fetch all agents in FAVEO
 
-10. **URL** : api/v1/helpdesk/agents
+12. **URL** : api/v1/helpdesk/agents
 
 **Parameters** :
 
