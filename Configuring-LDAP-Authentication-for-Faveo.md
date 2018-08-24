@@ -4,7 +4,7 @@ This walkthrough will list steps with screenshots on how to configure LDAP Authe
 
 **Step1:** Login as admin Panel and click on “Plugin”
 
-![Step1](https://www.faveohelpdesk.com/user-manual/images/Configure_ldap_with_faveo/Screenshot%20at%20Jun%2006%2013-33-33.jpg)
+![Step1](https://www.faveohelpdesk.com/user-manual/images/Configure_ldap_with_faveo/3.jpg)
 
 **Step2 :** Find Ldap and click on “Activate”
 
@@ -12,11 +12,11 @@ This walkthrough will list steps with screenshots on how to configure LDAP Authe
 
 **Step3:** Then click on “Setting” from Ldap options
 
-![step3](https://www.faveohelpdesk.com/user-manual/images/Configure_ldap_with_faveo/Screenshot%20at%20Jun%2006%2013-34-37.jpg)
+![step3](https://www.faveohelpdesk.com/user-manual/images/Configure_ldap_with_faveo/4.jpg)
 
 **Step4:** Enter the Exact information according to your configuration and click on “Save”
 
-![step4](https://www.faveohelpdesk.com/user-manual/images/Configure_ldap_with_faveo/Screenshot%20at%20Jun%2006%2013-35-11.jpg)
+![step4](https://www.faveohelpdesk.com/user-manual/images/Configure_ldap_with_faveo/5.jpg)
 
 Then you will get a success message
 
