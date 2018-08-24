@@ -98,6 +98,7 @@ This events gets fired when a ticket is assigned to an agent. This event can be 
 assign()
 reply()
 Current data which is being passed as parameter is only id of a ticket. 
-References
-Faveo API documentation
-Faveo Plugin Creation - How to create plugins in Faveo
+
+## References
+* [Faveo API documentation](https://github.com/ladybirdweb/faveo-helpdesk/wiki/API-Documentation)
+* [Faveo Plugin Creation - How to create plugins in Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Plugin-creation-guide)
