@@ -1,5 +1,5 @@
 
-**Description** :
+**## Description** :
 Authenticates a Faveo user by returning an authentication token on successful authentication.
 Locating your API Key
 Login to your Faveo Admin Panel. 
@@ -31,17 +31,89 @@ In case of any errors, an error message will be returned.
 http://productdemourl.com/community/public/api/v1/authenticate?username=demoadmin&password=demopass
 
 **JSON Response Example** :
-[Success Response](https://docs.google.com/document/d/1pYxctoSvhI34P2cWk_4f0Ug6SO6FfRKreM3p2z8iu9A/edit)
+
+**Success Response** :
+`{`
+    `"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOlwvXC9wcm9kdWN0ZGVtb3VybC5jb21cL2NvbW11bml0eVwvcHVibGljXC9hcGlcL3YxXC9hdXRoZW50aWNhdGUiLCJpYXQiOjE1MzUwMDcwMjIsImV4cCI6MTUzNTAwNzI2MiwibmJmIjoxNTM1MDA3MDIyLCJqdGkiOiJsU3E5N1JvVUtiRDBjelpsIiwic3ViIjoxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIn0.DUGRce3eS4EcKAaP-toTyzrkjq3zVxwdlDjfv5U2T9c",`
+    `"user_id": {`
+        `"id": 1,`
+        `"user_name": "demoadmin",`
+        `"first_name": "Demo",`
+        `"last_name": "Admin",`
+        `"gender": 0,`
+        `"email": "mr.dmartin1984@gmail.com",`
+        `"ban": 0,`
+        `"active": 1,`
+        `"is_delete": 0,`
+        `"ext": "",`
+        `"country_code": 0,`
+        `"phone_number": "",`
+        `"mobile": null,`
+        `"agent_sign": "",`
+        `"account_type": "",`
+        `"account_status": "",`
+        `"assign_group": 1,`
+        `"primary_dpt": 1,`
+        `"agent_tzone": "",`
+        `"daylight_save": "",`
+        `"limit_access": "",`
+        `"directory_listing": "",`
+        `"vacation_mode": "",`
+        `"company": "",`
+        `"role": "admin",`
+        `"internal_note": "",`
+        `"profile_pic": "https://secure.gravatar.com/avatar/b4bfa60e2b38b40cf980d30da5f6373b?s=80&r=g&d=identicon",`
+        `"created_at": "2018-08-13 14:22:49",`
+        `"updated_at": "2018-08-13 14:23:14",`
+        `"user_language": null`
+    `}`
+`}`
+ 
 
 
 **Some Common Error** :
 
 **Error Response** :
 
-{
-"Error":"invalid_credentials"
-"status_code": 401
-}
+`{`
+`"Error":"invalid_credentials"`
+`"status_code": 401`
+`}`
+
+
+Parameter| Description
+--- | ---
+*id* | *id of the user*
+*user_name* | *user name of the user*
+*first_name* | *id of the user*
+*last_name* | *id of the user*
+*gender* | *id of the user*
+*email* | *id of the user*
+*ban* | *id of the user*
+*active* | *id of the user*
+*is_delete* | *id of the user*
+*ext* | *id of the user*
+*country_code* | *id of the user*
+*phone_number* | *id of the user*
+*mobile* | *id of the user*
+*agent_sign* | *id of the user*
+*account_type* | *id of the user*
+*account_status* | *id of the user*
+*assign_group* | *id of the user*
+*primary_dpt* | *id of the user*
+*agent_tzone* | *id of the user*
+*daylight_save* | *id of the user*
+*limit_access* | *id of the user*
+*directory_listing* | *id of the user*
+*vacation_mode* | *id of the user*
+*vacation_mode* | *id of the user*
+*vacation_mode* | *id of the user*
+
+
+
+
+
+
 
 
 
