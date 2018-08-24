@@ -60,6 +60,6 @@ After completing plugin creation move all files in a folder and compress this fo
 **Note:** Name of your plugin folder and zip file should be same.
 
 ## References
-* Faveo Events
+* [Faveo Events](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Event-List)
 * [Faveo API documentation](https://github.com/ladybirdweb/faveo-helpdesk/wiki/API-Documentation)
 
