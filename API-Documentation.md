@@ -43,3 +43,4 @@ API key is not mandatory by default but it can be made mandatory by going into t
 
 **Common API**
 * [Access and authentication](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Access-and-Authentication)
+* [Register a User](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Register-a-User)
