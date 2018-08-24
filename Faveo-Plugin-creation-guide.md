@@ -35,15 +35,19 @@ In config.php you should provide name, description, author, website, version, se
 
 ### ServiceProvider.php
 Plugin ServiceProvider class should extend to App\Plugins\ServiceProvider and their you can register your plugin and give the boot instruction (eg: publish, migration, view load, translation load etc). Highly recommend to register service provider as plugin folder name.
-**Eg:** In app/Plugins/Social/ServiceProvider.php
-Register method is
 
+**Eg:** In app/Plugins/Social/ServiceProvider.php
+
+Register method is
+```
 public function register() {
        parent::register(‘Social’);
    }
- 
+ ```
 In boot method add
+```
 parent::boot(‘Social’);
+```
 
 ### Routes.php
 This is a normal route file, when you register (put path to config/app.php), by default routes also registering. Highly recommend to use your plugin name as prefix to avoid conflicts. Here you can listen to Faveo Events.
@@ -57,5 +61,5 @@ After completing plugin creation move all files in a folder and compress this fo
 
 ## References
 * Faveo Events
-* Faveo API documentation
+* [Faveo API documentation](https://github.com/ladybirdweb/faveo-helpdesk/wiki/API-Documentation)
 
