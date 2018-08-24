@@ -28,7 +28,7 @@ Returns json response with the token.This token will be used in all other API’
 In case of any errors, an error message will be returned.
 
 **URL Request Example** :
-http://productdemourl.com/community/public/api/v1/authenticate?username=demoadmin&password=demopass
+https://www.stablehelpdeskc.faveodemo.com/api/v1/authenticate?username=demoadmin&password=demopass
 
 **JSON Response Example** :
 
