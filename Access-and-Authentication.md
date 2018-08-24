@@ -33,42 +33,44 @@ http://productdemourl.com/community/public/api/v1/authenticate?username=demoadmi
 **JSON Response Example** :
 
 **Success Response** :
-`{`
-    `"token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOlwvXC9wcm9kdWN0ZGVtb3VybC5jb21cL2NvbW11bml0eVwvcHVibGljXC9hcGlcL3YxXC9hdXRoZW50aWNhdGUiLCJpYXQiOjE1MzUwMDcwMjIsImV4cCI6MTUzNTAwNzI2MiwibmJmIjoxNTM1MDA3MDIyLCJqdGkiOiJsU3E5N1JvVUtiRDBjelpsIiwic3ViIjoxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIn0.DUGRce3eS4EcKAaP-toTyzrkjq3zVxwdlDjfv5U2T9c",`
-    `"user_id": {`
-        `"id": 1,`
-        `"user_name": "demoadmin",`
-        `"first_name": "Demo",`
-        `"last_name": "Admin",`
-        `"gender": 0,`
-        `"email": "mr.dmartin1984@gmail.com",`
-        `"ban": 0,`
-        `"active": 1,`
-        `"is_delete": 0,`
-        `"ext": "",`
-        `"country_code": 0,`
-        `"phone_number": "",`
-        `"mobile": null,`
-        `"agent_sign": "",`
-        `"account_type": "",`
-        `"account_status": "",`
-        `"assign_group": 1,`
-        `"primary_dpt": 1,`
-        `"agent_tzone": "",`
-        `"daylight_save": "",`
-        `"limit_access": "",`
-        `"directory_listing": "",`
-        `"vacation_mode": "",`
-        `"company": "",`
-        `"role": "admin",`
-        `"internal_note": "",`
-        `"profile_pic": "https://secure.gravatar.com/avatar/b4bfa60e2b38b40cf980d30da5f6373b?s=80&r=g&d=identicon",`
-        `"created_at": "2018-08-13 14:22:49",`
-        `"updated_at": "2018-08-13 14:23:14",`
-        `"user_language": null`
-    `}`
-`}`
- 
+
+
+{
+    "token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOlwvXC9wcm9kdWN0ZGVtb3VybC5jb21cL2NvbW11bml0eVwvcHVibGljXC9hcGlcL3YxXC9hdXRoZW50aWNhdGUiLCJpYXQiOjE1MzUwMDcwMjIsImV4cCI6MTUzNTAwNzI2MiwibmJmIjoxNTM1MDA3MDIyLCJqdGkiOiJsU3E5N1JvVUtiRDBjelpsIiwic3ViIjoxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIn0.DUGRce3eS4EcKAaP-toTyzrkjq3zVxwdlDjfv5U2T9c"<br />,
+    "user_id"<br />: {
+        "id": 1,<br />
+        "user_name": "demoadmin",<br />
+        "first_name": "Demo",<br />
+        "last_name": "Admin",<br />
+        "gender": 0,<br />
+        "email": "mr.dmartin1984@gmail.com",<br />
+        "ban": 0,<br />
+        "active": 1,<br />
+        "is_delete": 0,<br />
+        "ext": "",<br />
+        "country_code": 0,<br />
+        "phone_number": "",<br />
+        "mobile": null,<br />
+        "agent_sign": "",<br />
+        "account_type": "",<br />
+        "account_status": "",<br />
+        "assign_group": 1,<br />
+        "primary_dpt": 1,<br />
+        "agent_tzone": "",<br />
+        "daylight_save": "",<br />
+        "limit_access": "",<br />
+        "directory_listing": "",<br />
+        "vacation_mode": "",<br />
+        "company": "",<br />
+        "role": "admin",<br />
+        "internal_note": "",<br />
+        "profile_pic": "https://secure.gravatar.com/avatar/b4bfa60e2b38b40cf980d30da5f6373b?s=80&r=g&d=identicon",<br />
+        "created_at": "2018-08-13 14:22:49",<br />
+        "updated_at": "2018-08-13 14:23:14",<br />
+        "user_language": null<br />
+    }
+}
+
 
 
 **Some Common Error** :
@@ -80,6 +82,7 @@ http://productdemourl.com/community/public/api/v1/authenticate?username=demoadmi
 `"status_code": 401`
 `}`
 
+**Description** :
 
 Parameter| Description
 --- | ---
