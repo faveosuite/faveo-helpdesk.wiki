@@ -3,7 +3,7 @@
 **Description** :
 To fetch all teams in FAVEO
 
-12. **URL** : api/v1/helpdesk/teams
+13. **URL** : api/v1/helpdesk/teams
 
 **Parameters** :
 
