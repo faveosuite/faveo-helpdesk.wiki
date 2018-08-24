@@ -15,8 +15,8 @@ You may generate a fresh API Key by clicking the Generate link.
 
 Name| Data Type| Required/Optional|Description
 --- | --- | --- | ---
-*username* | *String* | *Required* | *Username*
-*password* | *String* | *Required* | *password*
+*username* | *String* | *Required* | *Usename of the user*
+*password* | *String* | *Required* | *Password of the user*
 *api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
 
 **HTTP Method** : POST
