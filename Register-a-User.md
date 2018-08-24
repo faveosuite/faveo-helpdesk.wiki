@@ -4,6 +4,7 @@ This API is used to register a new user in Faveo. To register a user call this a
 2. **URL**: api/v1/helpdesk/register
 
 **Parameters** :
+
 Name| Data Type| Required/Optional|Description
 --- | --- | --- | ---
 *username* | *String* | *Required* | *Username of the user*
@@ -90,10 +91,18 @@ If the username or any other required parameter is missing in the API call
 
 Parameter| Description
 --- | ---
-*message* | *success message after the API call *
-*message* | *success message after the API call *
-*message* | *success message after the API call *
-*message* | *success message after the API call *
+*message* | *success message after the API call*
+*first_name* | *first name of the user*
+*email* | *email of the user*
+*mobile* | *mobile number of the user*
+*country_code* | *country code of the user*
+*user_name* | *user name of the user*
+*role* | *role of the user*
+*updated_at* | *indicates the time when the user profile is updated*
+*created_at* | *indicates the time when the user profile is created*
+*id* | *unique id of the user*
+
+
 
 
 
