@@ -33,7 +33,7 @@ Name| Data Type| Required/Optional|Description
 Returns the success response after the ticket has been creaetd
 
 **URL Request Example** :
-http://www.stablehelpdeskc.faveodemo.com/api/v1/helpdesk/create?subject=test ticket&body=test demo ticket&helptopic=1&sla=1&priority=1&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOlwvXC9wcm9kdWN0ZGVtb3VybC5jb21cL2NvbW11bml0eVwvcHVibGljXC9hcGlcL3YxXC9hdXRoZW50aWNhdGUiLCJpYXQiOjE1MzUwMDk0MjIsImV4cCI6MTUzNTAwOTY2MiwibmJmIjoxNTM1MDA5NDIyLCJqdGkiOiJScU5IdExHRTM3Wmk4NnF4Iiwic3ViIjoxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIn0.0ZrpyuzhtSZh3yS7j4F4fRRTt7CksCDAqize_dxPwvQ&first_name=demo&last_name=user&email=user@gmail.com&phone=123456789&code=91
+http://www.stablehelpdeskc.faveodemo.com/api/v1/helpdesk/create?subject=test ticket&body=testdemo ticket&helptopic=1&sla=1&priority=1&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOlwvXC9wcm9kdWN0ZGVtb3VybC5jb21cL2NvbW11bml0eVwvcHVibGljXC9hcGlcL3YxXC9hdXRoZW50aWNhdGUiLCJpYXQiOjE1MzUwMDk0MjIsImV4cCI6MTUzNTAwOTY2MiwibmJmIjoxNTM1MDA5NDIyLCJqdGkiOiJScU5IdExHRTM3Wmk4NnF4Iiwic3ViIjoxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIn0.0ZrpyuzhtSZh3yS7j4F4fRRTt7CksCDAqize_dxPwvQ&first_name=demo&last_name=user&email=user@gmail.com&phone=123456789&code=91
 
 **JSON Response Example** :
 
