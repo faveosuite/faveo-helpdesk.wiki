@@ -7,10 +7,10 @@ In app/Plugins has one ServiceProvider.php that is extend to \Illuminate\Support
 ## How to install plugins in Faveo
 Two ways clients can install plugin from admin panel and pasting plugin folder in app/Plugins
 
-## Installation from admin panel
+### Installation from admin panel
 Upload plugin zip file; When submit the file a post method has been triggered to Common/SettingsController.php. There, zip file has been extracted  to app/Plugins and uploaded plugin’s service provider path (eg: app/Plugins{pluginName}/ServiceProvider) put in into Config/app.php file in providers array.
 
-## Installation manually
+### Installation manually
 Paste the plugin folder in app/Plugins and give the service provider path (eg: app/Plugins/{pluginName}ServiceProvider) in config/app.php at providers array.
 Fetching plugins’ list to admin panel plugin module/page
 In Common/SettingsController.php has a function getPlugin() will fetch the plugin configurations and return as chumper datatable. It lists all the plugins folders. And giving option to delete and activate/deactivate the plugin
@@ -18,10 +18,10 @@ In Common/SettingsController.php has a function getPlugin() will fetch the plugi
 ## Activate/Deactivate Plugin
 Activate puts the path (eg: app/Plugins/{pluginName}ServiceProvider) in config/app.php in providers array. Deactivate comments the path (eg: app/Plugins/{pluginName}/ServiceProvider) in provider array
 
-## Deleting
+### Deleting
 Deleting plugin, deletes the plugin folder from app/Plugins, commenting the path (eg: app/Plugins/{pluginName}/ServiceProvider) in config/app.php at providers array and finally deletes the plugin from database.
 
-## Database
+### Database
 Faveo database has table called plugin when a new plugin installed or activate, plugin name is inserting with status 1 (active).
 Creating Plugin
 
@@ -52,7 +52,7 @@ parent::boot(‘Social’);
 ### Routes.php
 This is a normal route file, when you register (put path to config/app.php), by default routes also registering. Highly recommend to use your plugin name as prefix to avoid conflicts. Here you can listen to Faveo Events.
 
-## Controllers, Request and Model
+### Controllers, Request and Model
 Controllers, Request and Model you can create normally and extend to faveos’ corresponding class such as App\Http\Controllers\Controller; App\Http\Requests\Request; and Illuminate\Database\Eloquent\Model; respectively
 
 After completing plugin creation move all files in a folder and compress this folder into “.zip” file.
