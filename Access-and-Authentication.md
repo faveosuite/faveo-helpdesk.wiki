@@ -85,31 +85,35 @@ Parameter| Description
 --- | ---
 *id* | *id of the user*
 *user_name* | *user name of the user*
-*first_name* | *id of the user*
-*last_name* | *id of the user*
-*gender* | *id of the user*
-*email* | *id of the user*
-*ban* | *id of the user*
-*active* | *id of the user*
-*is_delete* | *id of the user*
-*ext* | *id of the user*
-*country_code* | *id of the user*
-*phone_number* | *id of the user*
-*mobile* | *id of the user*
+*first_name* | *first name of the user*
+*last_name* | *last name of the user*
+*gender* | *gender of the user*
+*email* | *email of the user*
+*ban* | *indicates if the user is banned or not*
+*active* | *indicates if the user is active or not*
+*is_delete* | *indicates if the user is deleted or not*
+*ext* | *indicates extension of the phone number*
+*country_code* | *indicates the country code of the user*
+*phone_number* | *phone number of the user*
+*mobile* | *mobile number of the user*
 *agent_sign* | *id of the user*
-*account_type* | *id of the user*
-*account_status* | *id of the user*
-*assign_group* | *id of the user*
-*primary_dpt* | *id of the user*
-*agent_tzone* | *id of the user*
+*account_type* | *indicates the type of the user account*
+*account_status* | *indicates the status of the user account*
+*assign_group* | *indicates the group in which the user is assigned to*
+*primary_dpt* | *indicates the primary department of the user*
+*agent_tzone* | *indicates the time zone of the user*
 *daylight_save* | *id of the user*
 *limit_access* | *id of the user*
 *directory_listing* | *id of the user*
 *vacation_mode* | *id of the user*
-*company* | *id of the user*
-*role* | *id of the user*
-*role* | *id of the user*
-*role* | *id of the user*
+*company* | *indicates the company of the user*
+*role* | *indicates the role of the user*
+*internal_note* | *id of the user*
+*created_at* | *indicates when the user profile is created*
+*profile_pic* | *id of the user*
+*updated_at* | *indicates when the user profile is last updated*
+*user_language* | *indicates the user language*
+
 
 
 
