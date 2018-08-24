@@ -74,3 +74,32 @@ If the token is not provided
   "error": "token_not_provided"
 }
 ```
+
+
+**Response Description** :
+
+Parameter| Description
+--- | ---
+*first_name* | *first name of the user*
+*last_name* | *last name of the user*
+*email* | *email of the user*
+*profile_pic* | *profile picture of the user*
+*ticket_number* | *ticket number*
+*id* | *id of the ticket*
+*title* | *title of the ticket*
+*created_at* | *ticket creation date*
+*department_name* | *department name of th ticket*
+*priotity_name* | *priority name of the ticket*
+*sla_plan_name* | *sla name of the ticket*
+*help_topic_name* | *helptopic name of the ticket*
+*ticket_status_name* | *ticket status name*
+*first_page_url* | *url of the first page*
+*from* | *indicates the first page*
+*last_page* | *indicates the last page*
+*last_page_url* | *url of the last page*
+*next_page_url* | *url of the next page*
+*path* | *path of the url*
+*per_page* | *number of tickets per page*
+*prev_page_url* | *url of the previous page*
+*to* | *number of total pages*
+*total* | *number of tickets*
