@@ -3,7 +3,7 @@ The HTTP API provides a simple way to integrate the functionality of our Faveo p
 
 This document is explaining how to call a Faveo API and what will be response format. 
 
-**Base Url :**  [www.productdemourl.com/community](http://productdemourl.com/community)
+**Base Url :**  [www.productdemourl.com/community](https://productdemourl.com/community)
 
 # Getting Started
 **Note**
