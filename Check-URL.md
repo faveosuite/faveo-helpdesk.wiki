@@ -19,7 +19,7 @@ Name| Data Type| Required/Optional|Description
 Returns success if the url is correct.
 
 **URL Request Example** :
-http://productdemourl.com/community/public/api/v1/helpdesk/check-url?url=http://productdemourl.com/community/public&api_key=9p41T2XFZ34YRZJUNQAdmM7iV0Rr1CjN
+http://www.stablehelpdeskc.faveodemo.com/api/v1/helpdesk/check-url?url=http://productdemourl.com/community/public&api_key=9p41T2XFZ34YRZJUNQAdmM7iV0Rr1CjN
 
 **Success Response** :
 
