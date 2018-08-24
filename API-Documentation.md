@@ -49,3 +49,4 @@ API key is not mandatory by default but it can be made mandatory by going into t
 * [Create Ticket](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Create-Ticket)
 * [Reply to a ticket](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Reply-Ticket)
 * [Edit a ticket](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Edit-Ticket)
+* [Delete a ticket](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Delete-a-Ticket)
