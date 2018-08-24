@@ -1,5 +1,5 @@
 
-**## Description** :
+**Description** :
 Authenticates a Faveo user by returning an authentication token on successful authentication.
 Locating your API Key
 Login to your Faveo Admin Panel. 
@@ -106,8 +106,11 @@ Parameter| Description
 *limit_access* | *id of the user*
 *directory_listing* | *id of the user*
 *vacation_mode* | *id of the user*
-*vacation_mode* | *id of the user*
-*vacation_mode* | *id of the user*
+*company* | *id of the user*
+*role* | *id of the user*
+*role* | *id of the user*
+*role* | *id of the user*
+
 
 
 
