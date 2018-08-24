@@ -10,25 +10,31 @@ This document is explaining how to call a Faveo API and what will be response fo
 It is a good practice to URL encode all values when sending them via the HTTP API. This is especially required when Customer details, Contact details, Passwords, etc. contain special characters.
 
 **Additional Information**
-HTML URL Encoding Reference
+[HTML URL Encoding Reference](https://www.w3schools.com/tags/ref_urlencode.asp)
 
 **Note :** When you try to access any API you should pass the Authentication token.The token you will get from te authentication API with your credentials.
 # Response Formats
 ## Available Response Formats
 The HTTP API currently supports the following response formats:
-XML
-JSON
+* XML
+* JSON
 ## Requesting a specific Response Format
 You can specify the required Response Format as an extension to the URL path as illustrated below:
+
 **Example (JSON):** /api/v1/json
+
 **Example (XML):** /api/v1/xml
+
 **Note**
-JSON response is returned by default, if no response format is specified.
-XML response API is still under construction. ONLY JSON AVAILABLE FOR NOW
+* JSON response is returned by default, if no response format is specified.
+* XML response API is still under construction. ONLY JSON AVAILABLE FOR NOW
 
 **For testing api_key:**  b8q3gMjJ484JTXsxRQyoZccYlruWM0lW
+
 **Authentication Details**
+
 **Admin Username:** demoadmin
+
 **Admin Password:** demopass
 
 **Note :** For security reasons, you should always send API requests using HTTPS. In a fresh installation of faveo, API feature is disabled by default. It can be enabled by going into the admin panel > setting > api  and enabling API under API Configuration. 
