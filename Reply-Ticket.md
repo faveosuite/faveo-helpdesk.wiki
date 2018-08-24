@@ -76,3 +76,23 @@ If the ticket id field is not provided
 }
 ```
 
+**Response Description** :
+
+Parameter| Description
+--- | ---
+*id* | *id of the reply*
+*ticket_id* | *id of the ticket*
+*user_id* | *id of the user*
+*poster* | *here poster indicates the department*
+*source* | *source of the reply*
+*reply_rating* | *it indicates whether this reply related to rating*
+*rating_count* | *count of the rating*
+*is_internal* | *indicates it is a internal note or not*
+*title* | *title of the ticket*
+*body* | *body of the ticket*
+*format* | *format of the reply*
+*ip_address* | *ip address of the system from where reply is posted*
+*created_at* | *reply content created date*
+*updated_at* | *reply content updated date*
+*first_name* | *first name of the replier*
+
