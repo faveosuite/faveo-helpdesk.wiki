@@ -3,7 +3,7 @@ The HTTP API provides a simple way to integrate the functionality of our Faveo p
 
 This document is explaining how to call a Faveo API and what will be response format. 
 
-**Base Url :**  [www.productdemourl.com/community](https://productdemourl.com/community)
+**Base Url :**  [www.stablehelpdeskc.faveodemo.com](https://www.stablehelpdeskc.faveodemo.com)
 
 # Getting Started
 **Note**
@@ -33,7 +33,7 @@ You can specify the required Response Format as an extension to the URL path as 
 
 **Authentication Details**
 
-**Admin Username:** demoadmin
+**Admin Username:** demo_admin
 
 **Admin Password:** demopass
 
