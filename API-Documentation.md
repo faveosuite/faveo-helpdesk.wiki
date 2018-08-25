@@ -59,3 +59,4 @@ API key is not mandatory by default but it can be made mandatory by going into t
 * [Customers Specific information](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Customers---Specific-information)
 * [Fetch one customer by id](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Customer)
 * [Ticket Thread](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Ticket-Threads)
+* [Get all help topic](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Get-Help-Topics)
