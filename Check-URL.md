@@ -6,10 +6,10 @@ This api will check if the url is of a Faveo web application. It basically estab
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*url* | *String* | *Required* | *This is the URL where your helpdesk is located*
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
+`url` | *String* | *Required* | *This is the URL where your helpdesk is located*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
 
 **HTTP Method** : GET
 
