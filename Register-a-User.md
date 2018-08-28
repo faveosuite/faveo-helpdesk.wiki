@@ -7,7 +7,7 @@ This API is used to register a new user in Faveo. To register a user call this a
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
 *username* | *String* | *Required* | *Username of the user*
 *email* | *String* | *Required* | *Email address of the user*
