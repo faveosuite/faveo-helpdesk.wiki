@@ -2,7 +2,7 @@
 **Description** :
 To edit a particular ticket in FAVEO
 
-7. **URL**: api/v1/helpdesk/edit
+7. **URL** : api/v1/helpdesk/edit
 
 **Parameters** :
 
