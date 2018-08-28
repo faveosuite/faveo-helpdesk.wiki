@@ -2,7 +2,7 @@
 **Description** :
 This api return the details of authenticated user
 
-3. **URL**: api/v1/authenticate/user
+3. **URL** : api/v1/authenticate/user
 
 **Parameters** :
 
