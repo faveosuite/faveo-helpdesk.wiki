@@ -31,7 +31,7 @@ Name| Data Type| Required/Optional|Description
 
 http://www.website.com/support/api/v1/database-config?database=mysql&host=localhost&databasename=dbname&dbusername=root&dbpassword=anything&port=8888
 
-**If you have public in your URL then try this mentioned below** :
+**1. If you have public in your URL then try this mentioned below** :
 
 http://www.website.com/support/public/api/v1/database-config?database=mysql&host=localhost&databasename=dbname&dbusername=root&dbpassword=anything&port=8888
 
@@ -43,6 +43,27 @@ http://www.website.com/support/public/api/v1/database-config?database=mysql&host
   4.Databaseusername
   5.Databasepassword
   6.Port
+
+
+**2. Url to migrate database and create admin credentials** :
+
+http://www.website.com/support/api/v1/system-config?firstname=admin&lastname=admin&email=admin%40faveo.com&username=admin%40faveo.com&password=demopass&timezone=Asia%2FKolkata&datetime=d%2Fm%2FY+H%3Ai%3As
+If you have public in your URL then try this mentioned below
+http://www.website.com/support/public/api/v1/system-config?firstname=admin&lastname=admin&email=admin%40faveo.com&username=admin%40faveo.com&password=demopass&timezone=Asia%2FKolkata&datetime=d%2Fm%2FY+H%3Ai%3As
+
+
+**Parameters** :
+
+ 1.firstname
+ 2.lastname
+ 3.email
+ 4.username
+ 5.password
+ 6.timezone
+ 7.datetime
+
+
+
 
 
 
