@@ -7,11 +7,11 @@ To fetch all threads of a ticket by ticket id
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*token* | *String* | *Required* | *token generated for a user*
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*id* | *Integer* | *Required* | *Id of the ticket*
+`token` | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`id` | *Integer* | *Required* | *Id of the ticket*
 
 
 **HTTP Method** : GET
