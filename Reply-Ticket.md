@@ -6,13 +6,13 @@ To reply for a particular ticket
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*ip* | *String* | *optional* | *IP address of the Customer/location where API call is being made from*
-*ticket_ID* | *Integer* | *Required* | *Id of the ticket to reply*
-*reply_content* | *String* | *Required* | *Body of your reply*
-*token* | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`ip` | *String* | *optional* | *IP address of the Customer/location where API call is being made from*
+`ticket_ID` | *Integer* | *Required* | *Id of the ticket to reply*
+`reply_content` | *String* | *Required* | *Body of your reply*
+`token` | *String* | *Required* | *token generated for a user*
 
 **HTTP Method** : POST
 
