@@ -114,30 +114,31 @@ If the token is not provided
 Parameter| Description
 --- | ---
 *id* | *id of the department*
-*title* | *id of the department*
-*ticket_number* | *id of the department*
-*priority* | *id of the department*
-*c_uname* | *id of the department*
-*a_uname* | *id of the department*
-*updated_at* | *id of the department*
-*created_at* | *id of the department*
-*due* | *id of the department*
-*c_uid* | *id of the department*
-*c_fname* | *id of the department*
-*c_lname* | *id of the department*
-*a_uid* | *id of the department*
-*a_fname* | *id of the department*
-*a_lname* | *id of the department*
+*title* | *title of the ticket*
+*ticket_number* | *ticket number*
+*priority* | *priority of the ticket*
+*c_uname* | *username of the user*
+*a_uname* | *username of the agent*
+*updated_at* | *ticket last updated date*
+*created_at* | *ticket creation date*
+*due* | *ticket due date*
+*c_uid* | *id of the user*
+*c_fname* | *first name of user*
+*c_lname* | *last name of user*
+*a_uid* | *id of the agent*
+*a_fname* | *first name of agent*
+*a_lname* | *last name of agent*
 *verified* | *id of the department*
-*name* | *id of the department*
-*assigned_to* | *id of the department*
-*color* | *id of the department*
-*css* | *id of the department*
-*countattachment* | *id of the department*
-*countcollaborator* | *id of the department*
-*countthread* | *id of the department*
-*last_replier* | *id of the department*
-*ticket_title* | *id of the department*
-*duedate* | *id of the department*
-*updated_at2* | *id of the department*
-*created_at2* | *id of the department*
+*name* | *name of the user*
+*assigned_to* | *assigned agent name*
+*color* | *priority color*
+*countattachment* | *total number of file attached to this ticket*
+*countcollaborator* | *total number of collaborator associated with this ticket*
+*countthread* | *total number of thread count*
+*last_replier* | *last replier to the ticket(Client or Agent)*
+*ticket_title* | *ticket title*
+*duedate* | *ticket due date*
+*updated_at2* | *last updated date of the ticket*
+*created_at2* | *ticket created date*
+
+
