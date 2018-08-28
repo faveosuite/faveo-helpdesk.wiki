@@ -78,3 +78,4 @@ API key is not mandatory by default but it can be made mandatory by going into t
 * [Faveo tickets API with filters and order](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-tickets-API-with-filters-and-order)
 * [Webhook integration](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Webhook-Integration)
 * [Installer API](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installer-API)
+
