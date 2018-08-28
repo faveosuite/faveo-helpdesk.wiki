@@ -8,12 +8,12 @@ To Create collaborator in FAVEO.
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*token* | *String* | *Required* | *token generated for a user*
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*ticket_id* | *String* | *Required* | *id of the ticket*
-*email* | *String* | *Required* | *email of the user*
+`token` | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`ticket_id` | *String* | *Required* | *id of the ticket*
+`email` | *String* | *Required* | *email of the user*
 
 **HTTP Method** : POST
 
