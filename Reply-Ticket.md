@@ -2,7 +2,7 @@
 **Description** :
 To reply for a particular ticket
 
-6. **URL**: api/v1/helpdesk/reply
+6. **URL** : api/v1/helpdesk/reply
 
 **Parameters** :
 
