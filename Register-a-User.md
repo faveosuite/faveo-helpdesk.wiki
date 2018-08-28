@@ -9,17 +9,17 @@ This API is used to register a new user in Faveo. To register a user call this a
 
 *Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*username* | *String* | *Required* | *Username of the user*
-*email* | *String* | *Required* | *Email address of the user*
-*password* | *String* | *Required* | *Password of the user*
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
-*gender* | *String* | *Optional* | *Gender of the user*
-*address* | *String* | *Optional* | *Address of the user*
-*first_name* | *String* | *Required* | *First name of the user*
-*last_name* | *String* | *Required* | *Last name of the user*
-*mobile* | *String* | *Optional* | *Mobile number of the suer*
-*company* | *String* | *Optional* | *Company of the user*
-*role* | *String* | *Optional* | *Role of the user*
+`username` | *String* | *Required* | *Username of the user*
+`email` | *String* | *Required* | *Email address of the user*
+`password` | *String* | *Required* | *Password of the user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
+`gender` | *String* | *Optional* | *Gender of the user*
+`address` | *String* | *Optional* | *Address of the user*
+`first_name` | *String* | *Required* | *First name of the user*
+`last_name` | *String* | *Required* | *Last name of the user*
+`mobile` | *String* | *Optional* | *Mobile number of the suer*
+`company` | *String* | *Optional* | *Company of the user*
+`role` | *String* | *Optional* | *Role of the user*
 
 **HTTP Method** : POST
 
