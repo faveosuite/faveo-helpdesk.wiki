@@ -7,23 +7,23 @@ To create a ticket in faveo HELPDESK
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
-*user_id* | *String* | *Optional* | *id of the user*
-*subject* | *String* | *Required* | *Subject of the ticket*
-*body* | *String* | *Required* | *Body of the ticket*
-*helptopic* | *String* | *Required* | *Help topic of the ticket*
-*sla* | *String* | *Required* | *Sla of the ticket*
-*dept* | *String* | *Optional* | *id of the department*
-*token* | *String* | *Required* | *token generated for a user*
-*first_name* | *String* | *Required* | *First name of the requester*
-*last_name* | *String* | *Required* | *Last name of the requester*
-*phone* | *String* | *Optional* | *Phone number of the requester*
-*code* | *String* | *Required if phone is not null, else optional* | *country code of the requestor*
-*mobile* | *String* | *Optional* | *mobile number of the requester*
-*duedate* | *String* | *Optional* | *Due date for the ticket*
-*email* | *String* | *Required* | *Email of the requester*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
+`user_id` | *String* | *Optional* | *id of the user*
+`subject` | *String* | *Required* | *Subject of the ticket*
+`body` | *String* | *Required* | *Body of the ticket*
+`helptopic` | *String* | *Required* | *Help topic of the ticket*
+`sla` | *String* | *Required* | *Sla of the ticket*
+`dept` | *String* | *Optional* | *id of the department*
+`token` | *String* | *Required* | *token generated for a user*
+`first_name` | *String* | *Required* | *First name of the requester*
+`last_name` | *String* | *Required* | *Last name of the requester*
+`phone` | *String* | *Optional* | *Phone number of the requester*
+`code` | *String* | *Required if phone is not null, else optional* | *country code of the requestor*
+`mobile` | *String* | *Optional* | *mobile number of the requester*
+`duedate` | *String* | *Optional* | *Due date for the ticket*
+`email` | *String* | *Required* | *Email of the requester*
 
 **HTTP Method** : POST
 
