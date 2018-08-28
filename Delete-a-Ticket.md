@@ -6,11 +6,11 @@ To delete a particular ticket from FAVEO
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*ticket_id* | *String* | *Required* | *Id of the ticket want to delete*
-*token* | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`ticket_id` | *String* | *Required* | *Id of the ticket want to delete*
+`token` | *String* | *Required* | *token generated for a user*
 
 **HTTP Method** : POST
 
