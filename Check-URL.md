@@ -2,7 +2,7 @@
 **Description** :
 This api will check if the url is of a Faveo web application. It basically establishes connection with Faveo web app and checks url is of Faveo web app or not .
 
-4. **URL**: /api/v1/helpdesk/check-url
+4. **URL** : /api/v1/helpdesk/check-url
 
 **Parameters** :
 
