@@ -67,3 +67,4 @@ API key is not mandatory by default but it can be made mandatory by going into t
 * [Get inbox](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Get-Inbox)
 * [Create internal note](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Create-Internal-Note)
 * [Get trash tickets](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Get-Trash)
+* [Get tickets by agents](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Get-Tickets-By-Agent)
