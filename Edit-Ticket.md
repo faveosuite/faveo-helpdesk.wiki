@@ -6,18 +6,18 @@ To edit a particular ticket in FAVEO
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*ticket_id* | *String* | *Required* | *Id of the ticket to reply*
-*subject* | *String* | *Required* | *Body of your reply*
-*sla_plan* | *String* | *Required* | *Id of the SLA plan*
-*help_topic* | *String* | *Required* | *Id of the Help topic*
-*ticket_type* | *String* | *Required* | *Id of the ticket type*
-*ticket_source* | *String* | *Required* | *Id of the ticket source*
-*ticket_priority* | *String* | *Required* | *Id of the ticket priority*
-*token* | *String* | *Required* | *token generated for a user*
-*status* | *String* | *Required* | *Status of the ticket*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`ticket_id` | *String* | *Required* | *Id of the ticket to reply*
+`subject` | *String* | *Required* | *Body of your reply*
+`sla_plan` | *String* | *Required* | *Id of the SLA plan*
+`help_topic` | *String* | *Required* | *Id of the Help topic*
+`ticket_type` | *String* | *Required* | *Id of the ticket type*
+`ticket_source` | *String* | *Required* | *Id of the ticket source*
+`ticket_priority` | *String* | *Required* | *Id of the ticket priority*
+`token` | *String* | *Required* | *token generated for a user*
+`status` | *String* | *Required* | *Status of the ticket*
 
 **HTTP Method** : POST
 
