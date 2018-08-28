@@ -7,11 +7,11 @@ To search for specific collaborator in FAVEO.
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*token* | *String* | *Required* | *token generated for a user*
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*term* | *String* | *Required* | *Key word of user, like first name, last name, email or username*
+`token` | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`term` | *String* | *Required* | *Key word of user, like first name, last name, email or username*
 
 **HTTP Method** : GET
 
