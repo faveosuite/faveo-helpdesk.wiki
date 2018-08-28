@@ -11,7 +11,7 @@ Name| Data Type| Required/Optional|Description
 *token* | *String* | *Required* | *token generated for a user*
 *api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
 
-**HTTP Method** : POST
+**HTTP Method** : GET
 
 **Response Format** : JSON
 
