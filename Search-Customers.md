@@ -6,11 +6,11 @@ To fetch all customers registered in the System based on search criteria. Maximu
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*token* | *String* | *Required* | *token generated for a user*
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*seacrh* | *String* | *Required* | *key word or letter to search the customer, name,email, first_name and las_name*
+`token` | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`seacrh` | *String* | *Required* | *key word or letter to search the customer, name,email, first_name and las_name*
 
 
 **HTTP Method** : GET
