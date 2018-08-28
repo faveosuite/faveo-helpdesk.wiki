@@ -18,7 +18,7 @@ Name| Data Type| Required/Optional|Description
 **Response Format** : JSON
 
 **Response** :
-Returns all the tickets assigned to specific agent in FAVEO.In case of any errors, an error message will be returned.
+Returns all the tickets created by specific user in FAVEO.In case of any errors, an error message will be returned.
 
 **URL Request Example** :
 http://www.stablehelpdeskc.faveodemo.com/api/v1/helpdesk/my-tickets-user?api_key=9p41T2XFZ34YRZJUNQAdmM7iV0Rr1CjN&ip=null&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOlwvXC9wcm9kdWN0ZGVtb3VybC5jb21cL2NvbW11bml0eVwvcHVibGljXC9hcGlcL3YxXC9hdXRoZW50aWNhdGUiLCJpYXQiOjE1MzUwMTUyMTUsImV4cCI6MTUzNTAxNTQ1NSwibmJmIjoxNTM1MDE1MjE1LCJqdGkiOiI2aEZiaTI1Rml5Q0FlRXhCIiwic3ViIjoxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIn0.yNAkUAskbOVyHGqIY5gO7NOgxPYShUOt4uPoj0u4eDQ&user_id=10
