@@ -72,4 +72,4 @@ API key is not mandatory by default but it can be made mandatory by going into t
 * [Create collaborator](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Collaborator-Create)
 * [Search for collaborator](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Collaborator-Search)
 * [Collaborator Fetch Associated with Ticket](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Collaborator-Fetch-Associated-with-Ticket)
-*[Collaborator remove](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Collaborator-Remove)
+* [Collaborator remove](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Collaborator-Remove)
