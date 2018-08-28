@@ -71,4 +71,4 @@ If the token is not provided
 Parameter| Description
 --- | ---
 *name* | *name of the priority*
-*id* | *id os the priority*
+*id* | *id of the priority*
