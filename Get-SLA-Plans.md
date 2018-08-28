@@ -1,8 +1,8 @@
 
 **Description** :
-To fetch the all SLA plans
+To fetch the all SLA plans listed in FAVEO
 
-18. **URL** : api/v1/helpdesk/sla-plan
+19. **URL** : api/v1/helpdesk/sla-plan
 
 
 **Parameters** :
