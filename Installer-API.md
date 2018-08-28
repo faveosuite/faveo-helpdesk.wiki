@@ -37,12 +37,14 @@ http://www.website.com/support/public/api/v1/database-config?database=mysql&host
 
 **Parameters** :
 
+```
   1.Database
   2.Host
   3.Databsename
   4.Databaseusername
   5.Databasepassword
   6.Port
+```
 
 
 **2. Url to migrate database and create admin credentials** :
@@ -54,6 +56,7 @@ http://www.website.com/support/public/api/v1/system-config?firstname=admin&lastn
 
 **Parameters** :
 
+```
  1.firstname
  2.lastname
  3.email
@@ -62,8 +65,39 @@ http://www.website.com/support/public/api/v1/system-config?firstname=admin&lastn
  6.timezone
  7.datetime
 
+```
 
+**Explanation of the URL’s** :
 
+**Here we have two urls** :
+
+1.In the first url one can configure the config database file.
+2.In the second url one needs to migrate the database and register the user details to the database.
+
+**Response** :
+
+**Success response** :
+
+```
+{‘response'=>'success','status'=>'1'}
+```
+
+**Failure response** :
+
+**For re-installation** :
+
+```
+{'response'=>'fail','reason'=>'this system is already installed', 'status'=>'0'}
+```
+ 
+
+**For insufficient/error in parameters** :
+
+* {"response":"fail","reason":"The firstname field is required,The lastname field is required,The email field is required,The username field is required,The password field is required,The timezone field is required,The datetime field is required","status":"0"}
+* {"response":"fail","reason":"The database field is required,The host field is required,The databasename field is required,The dbusername field is required","status":"0"}
+* {'response'=>'fail','reason'=>'insufficient parameters','status'=>'0'}
+* {'response'=>'fail','reason'=>'Invalid time-zone','status'=>'0'}
+* {'response'=>'fail','reason'=>'invalid date-time format','status'=>'0'}
 
 
 
