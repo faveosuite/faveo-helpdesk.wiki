@@ -6,10 +6,10 @@ This api return the details of authenticated user
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
-*token* | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls. To make it required login to Admin panel and go to API setting and make it mandatory*
+`token` | *String* | *Required* | *token generated for a user*
 
 **HTTP Method** : GET
 
