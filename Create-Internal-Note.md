@@ -6,13 +6,13 @@ To insert the internal note for a ticket
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*token* | *String* | *Required* | *token generated for a user*
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*ticketid* | *String* | *Required* | *id of the ticket want to insert internal note*
-*userid* | *String* | *Required* | *user id of the inserted user*
-*body* | *String* | *Required* | *content of the internal note*
+`token` | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`ticketid` | *String* | *Required* | *id of the ticket want to insert internal note*
+`userid` | *String* | *Required* | *user id of the inserted user*
+`body` | *String* | *Required* | *content of the internal note*
 
 
 **HTTP Method** : POST
