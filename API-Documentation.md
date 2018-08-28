@@ -41,7 +41,7 @@ You can specify the required Response Format as an extension to the URL path as 
 API key is not mandatory by default but it can be made mandatory by going into the admin panel > setting > api  and enabling “API key mandatory” under API Configuration. It generates an API key, which has to be passed with all the APIs for APIs to be accessible.
 
 
-**Common API's**
+***Common API's***
 * [Access and authentication](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Access-and-Authentication)
 * [Register a User](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Register-a-User)
 * [Get Authenticated User](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Get-Authenticated-User)
