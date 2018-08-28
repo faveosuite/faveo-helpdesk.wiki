@@ -21,7 +21,7 @@ Name| Data Type| Required/Optional|Description
 **Response Format** : JSON
 
 **Response** :
-Remove collaborator from the ticket.In case of any errors, an error message will be returned.
+Give list of all meta data in FAVEO.In case of any errors, an error message will be returned.
 
 **URL Request Example** :
 http://www.stablehelpdeskc.faveodemo.com/api/v1/helpdesk/dependency?api_key=9p41T2XFZ34YRZJUNQAdmM7iV0Rr1CjN&ip=null&token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOlwvXC9wcm9kdWN0ZGVtb3VybC5jb21cL2NvbW11bml0eVwvcHVibGljXC9hcGlcL3YxXC9hdXRoZW50aWNhdGUiLCJpYXQiOjE1MzUwMTY5MTMsImV4cCI6MTUzNTAxNzE1MywibmJmIjoxNTM1MDE2OTEzLCJqdGkiOiI3eURrVmZveWhkQlQxNmNBIiwic3ViIjoxLCJwcnYiOiI4N2UwYWYxZWY5ZmQxNTgxMmZkZWM5NzE1M2ExNGUwYjA0NzU0NmFhIn0.mPeLz6HFP7EGi7hUXJA2OmWytIOPwCBVUmR_7aqggmQ
