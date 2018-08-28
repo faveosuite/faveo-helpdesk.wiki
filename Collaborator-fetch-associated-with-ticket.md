@@ -8,11 +8,11 @@ To fetch collaborator's associated with the ticket in FAVEO.
 
 **Parameters** :
 
-Name| Data Type| Required/Optional|Description
+*Name*| *Data Type*| *Required/Optional*|*Description*
 --- | --- | --- | ---
-*token* | *String* | *Required* | *token generated for a user*
-*api_key* | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
-*ticket_id* | *String* | *Required* | *id of the ticket*
+`token` | *String* | *Required* | *token generated for a user*
+`api_key` | *String* | *Optional* | *An alphanumeric code that can be used to authenticate your API calls*
+`ticket_id` | *String* | *Required* | *id of the ticket*
 
 
 **HTTP Method** : POST
