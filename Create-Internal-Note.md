@@ -2,7 +2,7 @@
 **Description** :
 To insert the internal note for a ticket
 
-23. **URL** : api/v1/helpdesk/internal-note
+24. **URL** : api/v1/helpdesk/internal-note
 
 **Parameters** :
 
