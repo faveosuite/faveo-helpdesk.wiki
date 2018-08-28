@@ -4,7 +4,7 @@
 This API can be used for getting and filtering ticket. This api can replace all other APIs used for getting inbox, closed, answered, unassigned tickets etc.
 
 
-2. **URL**: api/v2/helpdesk/tickets
+35. **URL**: api/v2/helpdesk/tickets
 
 
 **Parameters** :
