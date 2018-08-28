@@ -7,7 +7,7 @@ Click API.
 Your unique API Key will be displayed. 
 You may generate a fresh API Key by clicking the Generate link.
 
-1. **URL**: api/v1/authenticate
+1. **URL** : api/v1/authenticate
 
 
 **Parameters** :
