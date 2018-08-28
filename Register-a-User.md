@@ -3,7 +3,7 @@
 **Description** :
 This API is used to register a new user in Faveo. To register a user call this api with required fields. By default the role of the user created is client, incase the api is being called by admin user then role can be defined to agent or admin.
 
-2. **URL**: api/v1/helpdesk/register
+2. **URL** : api/v1/helpdesk/register
 
 **Parameters** :
 
