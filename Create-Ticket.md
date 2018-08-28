@@ -3,7 +3,7 @@
 To create a ticket in faveo HELPDESK
 
 
-5. **URL**: api/v1/helpdesk/create
+5. **URL** : api/v1/helpdesk/create
 
 **Parameters** :
 
