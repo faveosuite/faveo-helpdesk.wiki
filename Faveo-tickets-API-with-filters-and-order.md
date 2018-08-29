@@ -94,11 +94,11 @@ http://www.stablehelpdeskc.faveodemo.com/api/v1/helpdesk/tickets?token=eyJ0eXAiO
 ```
 
 
-`Please note :` **‘total’** and **‘last_page’** will not be available if any of below args is passed in the request.<Br/>
-duo-on
-<Br/>created
-<Br/>updated
-<Br/>last-response-by
+**Please note :** **‘total’** and **‘last_page’** will not be available if any of below args is passed in the request.
+                <Br/>**`duo-on`**
+                <Br/>**`created`**
+                <Br/>**`updated`**
+                <Br/>**`last-response-by`**
 
 
 
