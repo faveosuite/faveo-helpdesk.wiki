@@ -21,9 +21,9 @@ The HTTP API currently supports the following response formats:
 ## Requesting a specific Response Format
 You can specify the required Response Format as an extension to the URL path as illustrated below:
 
-**Example (JSON):** /api/v1/json
+**Example (JSON):** `/api/v1/json`
 
-**Example (XML):** /api/v1/xml
+**Example (XML):** `/api/v1/xml`
 
 **Note**
 * JSON response is returned by default, if no response format is specified.
@@ -33,9 +33,9 @@ You can specify the required Response Format as an extension to the URL path as 
 
 **Authentication Details**
 
-**Admin Username:** demo_admin
+**Admin Username:** `demo_admin`
 
-**Admin Password:** demopass
+**Admin Password:** `demopass`
 
 **Note :** For security reasons, you should always send API requests using HTTPS. In a fresh installation of faveo, API feature is disabled by default. It can be enabled by going into the admin panel > setting > api  and enabling API under API Configuration. 
 API key is not mandatory by default but it can be made mandatory by going into the admin panel > setting > api  and enabling “API key mandatory” under API Configuration. It generates an API key, which has to be passed with all the APIs for APIs to be accessible.
