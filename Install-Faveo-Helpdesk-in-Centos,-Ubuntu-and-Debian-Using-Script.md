@@ -2,13 +2,13 @@
 
 This document will list on how to install fresh Faveo Helpdesk on a new CentOS, Ubuntu and Debian Server using a script.
 
-Steps:
+**Steps:**
 
 Download the script, you don’t have to manually download. Just need to run the commands listed below.
 Give permission to script
 Execute the script
 
-Note: 
+**Note:** 
 Run this script only in a newly created server which is not having any valuable data. 
 Don’t run this script for Faveo helpdesk upgrade, this is only for fresh installation of Faveo helpdesk
 This script works only on Faveo Helpdesk Community version
