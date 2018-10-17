@@ -18,7 +18,7 @@ Execute the script
 ```
 
 **Note:** 
-Run this script only in a newly created server which is not having any valuable data. 
+Run this script as root user only in a newly created server which is not having any valuable data. 
 Don’t run this script for Faveo helpdesk upgrade, this is only for fresh installation of Faveo helpdesk
 This script works only on Faveo Helpdesk Community version
 
