@@ -58,6 +58,6 @@ Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdes
 You can access Faveo url in the browser
 
 **PS:** 
-* You have to reset the firewall and iptables to your specifications
+* You have to open port 80 in your firewall configuration
 * You need to follow steps yourself to harden the security of your server, server security is not covered in this article
 * Always use SSL/HTTPS URL for Faveo
