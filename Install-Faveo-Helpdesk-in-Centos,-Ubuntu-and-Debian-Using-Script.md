@@ -24,27 +24,27 @@ This script works only on Faveo Helpdesk Community version
 
 ## Start Installation
 
-Step 1:  Download the script
+**Step 1:**  Download the script
 ```
 # wget https://www.faveohelpdesk.com/user-manual/faveohelpdesk-scripts/Faveo-helpdesk.zip
 ```
 
-Step 2: Unzip the file
+**Step 2:** Unzip the file
 ```
 # unzip Faveo-helpdesk.zip
 ```
 
-Step 3: open the extracted folder
+**Step 3:** open the extracted folder
 ```
 # cd Faveo-helpdesk
 ```
 
-Step 4: Give permission to script
+**Step 4:** Give permission to script
 ```
 # chmod +x install.sh
 ```
 
-Step 5: Execute the script
+**Step 5:** Execute the script
 ```
 # ./install.sh
 ```
