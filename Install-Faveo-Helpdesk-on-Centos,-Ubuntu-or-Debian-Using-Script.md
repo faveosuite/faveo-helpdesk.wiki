@@ -51,12 +51,6 @@ This script works only on Faveo Helpdesk Community version
 
 In the last step script will show the id & password to login to Faveo. Open the browser and access Faveo URL and login with the id & password given on screen.
 
-## Start Gui Installation
-
-Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
-
-You can access Faveo url in the browser
-
 **PS:** 
 * You have to open port 80 in your firewall configuration
 * You need to follow steps yourself to harden the security of your server, server security is not covered in this article
