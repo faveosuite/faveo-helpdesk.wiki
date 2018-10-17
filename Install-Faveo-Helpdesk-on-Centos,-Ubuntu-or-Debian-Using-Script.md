@@ -20,6 +20,7 @@ Centos
 Ubuntu/Debian
 ```
 # apt-get install -y wget unzip
+```
 
 **Note:** 
 Run this script as root user only in a newly created server which is not having any valuable data. 
