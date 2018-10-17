@@ -8,11 +8,6 @@ Download the script, you don’t have to manually download. Just need to run the
 Give permission to script
 Execute the script
 
-**Note:** 
-Run this script only in a newly created server which is not having any valuable data. 
-Don’t run this script for Faveo helpdesk upgrade, this is only for fresh installation of Faveo helpdesk
-This script works only on Faveo Helpdesk Community version
-
 ## Pre Requirements
 
 * Wget 
@@ -21,6 +16,11 @@ This script works only on Faveo Helpdesk Community version
 ```
 # yum install -y wget unzip
 ```
+
+**Note:** 
+Run this script only in a newly created server which is not having any valuable data. 
+Don’t run this script for Faveo helpdesk upgrade, this is only for fresh installation of Faveo helpdesk
+This script works only on Faveo Helpdesk Community version
 
 ## Start Installation
 
