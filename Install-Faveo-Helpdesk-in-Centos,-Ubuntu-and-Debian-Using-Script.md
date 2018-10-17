@@ -15,8 +15,8 @@ This script works only on Faveo Helpdesk Community version
 
 Pre Requirements
 
-Wget 
-Unzip
+* Wget 
+* Unzip
 
 ```
 # yum install -y wget unzip
