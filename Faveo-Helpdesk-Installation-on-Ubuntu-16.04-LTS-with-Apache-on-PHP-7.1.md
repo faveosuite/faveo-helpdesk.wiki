@@ -117,6 +117,12 @@ mkdir -p /var/www/faveo/faveo-helpdesk
 
 git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/faveo-helpdesk
 ```
+## Copy Faveo Help Desk via SSH
+Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step
+Login to directory
+```
+Scp filename.zip username@ip:/location/to/
+```
 ## Give correct file permission to Faveo files
 
 ```
@@ -136,12 +142,7 @@ chmod -R 755 /var/www/faveo/faveo-helpdesk/storage/
 
 chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
 ```
-## Copy Faveo Help-Desk via SSH
-Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step
-Login to directory
-```
-Scp filename.zip username@ip:/location/to/
-```
+
 ## Install Composer
 ```
 curl -sS https://getcomposer.org/installer | php
