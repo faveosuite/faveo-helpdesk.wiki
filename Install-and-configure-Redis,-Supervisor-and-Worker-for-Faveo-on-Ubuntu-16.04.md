@@ -54,6 +54,15 @@ autorestart=true
 numprocs=8
 redirect_stderr=true
 stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/worker.log
+
+[program:faveo-recur]
+process_name=%(program_name)s_%(process_num)02d
+command=php  /var/www/faveo/faveo-helpdesk/artisan queue:work redis --queue=recurring --sleep=3 --tries=3
+autostart=true
+autorestart=true
+numprocs=1
+redirect_stderr=true
+stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/worker.log
 ```
 
 ## Restart the Supervisor
