@@ -115,7 +115,7 @@ Create a folder for Faveo and clone Faveo Help Desk Community latest release fro
 ```
 mkdir -p /var/www/faveo/faveo-helpdesk
 
-git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/faveo-helpdesk
+git clone https://github.com/ladybirdweb/faveo-helpdesk.git /var/www/faveo/faveo-helpdesk
 ```
 ## Copy Faveo Help Desk via SSH
 Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step
@@ -181,6 +181,8 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 
 ```
+
+##Activate the new apache configuration and restart apache and mysql services
 ```
 a2ensite faveo.conf
 
