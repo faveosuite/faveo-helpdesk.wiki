@@ -151,7 +151,7 @@ mv composer.phar /usr/bin/composer
 
 chmod +x /usr/bin/composer
 ```
-Create a Virtual Host Configuration
+## Create a Virtual Host Configuration
 
 ```
 vim /etc/apache2/sites-available/faveo.conf
@@ -182,7 +182,7 @@ CustomLog ${APACHE_LOG_DIR}/access.log combined
 
 ```
 
-##Activate the new apache configuration and restart apache and mysql services
+## Activate the new apache configuration and restart apache and mysql services
 ```
 a2ensite faveo.conf
 
