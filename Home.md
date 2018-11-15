@@ -25,7 +25,7 @@ Welcome to the Faveo Helpdesk wiki!
 * [Install and configure a simple mail server for sending mails using PHP mail function in Faveo on Centos 7 server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-a-simple-mail-server-for-sending-mails-using-PHP-mail-function-in-Faveo-on-Centos-7-server)
 * [Faveo Helpdesk Pro Installation on Windows Server 2012 R2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Pro-Installation-on-Windows-Server-2012-R2)
 * [Install Active Directory Domain Services in Windows Server 2012 R2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Active-Directory-Domain-Services-in-Windows-Server-2012-R2)
-* [Install Faveo Helpdesk Community on Centos, Ubuntu or Debian Using Script](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-Helpdesk-on-CentOS Linux 7 (Core),-Ubuntu 16.04.5 LTS,-Ubuntu 18.04.1 LTS-or-Debian GNU/Linux 9.5 (stretch)-Using-Script)
+* [Install Faveo Helpdesk Community on Centos, Ubuntu or Debian Using Script](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-Helpdesk-on-Centos,-Ubuntu-or-Debian-Using-Script)
 
 
 **Administrator's Guide**
