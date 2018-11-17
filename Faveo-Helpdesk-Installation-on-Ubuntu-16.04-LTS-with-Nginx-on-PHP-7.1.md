@@ -176,7 +176,7 @@ service nginx stop
 
 mv /etc/nginx/nginx.conf /etc/nginx/nginx.conf.back
 
-wget -O /etc/nginx/nginx.conf https://support.ladybirdweb.com/uploads/ubuntu16.04/faveo-nginx-conf.txt
+wget -O /etc/nginx/nginx.conf https://support.faveohelpdesk.com/uploads/ubuntu16.04/faveo-nginx-conf.txt
 ```
 
 Create a config file for nginx 
