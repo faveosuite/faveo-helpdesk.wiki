@@ -58,3 +58,7 @@ zip -r $files_bkp_directory/files-bkp-$date.zip $app_directory >> /dev/null 2>&1
 find $db_bkp_directory/ -mtime +7 -exec rm {} \;
 find $files_bkp_directory/ -mtime +7 -exec rm {} \;
 ```
+
+## Other Backup Tools
+
+We also recommend using efficient tools like [Code Guard](https://store.ladybirdwebhost.com/codeguard.php) for the backup process which will be much easy to configure for non technical persons also.
