@@ -25,6 +25,7 @@
 * [Faveo Helpdesk Pro Installation on Windows Server 2012 R2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Pro-Installation-on-Windows-Server-2012-R2)
 * [Install Active Directory Domain Services in Windows Server 2012 R2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Active-Directory-Domain-Services-in-Windows-Server-2012-R2)
 * [Install Faveo Helpdesk on Centos, Ubuntu or Debian Using Script](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-Helpdesk-on-Centos,-Ubuntu-or-Debian-Using-Script)
+* [Configure Automatic Backup For Faveo On Linux Server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configure-Automatic-Backup-For-Faveo-On-Linux-Server)
 
 **Administrator's Guide**
 * [Faveo File Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-File-Storage)
