@@ -1,3 +1,5 @@
+> These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements).
+
 It is recommended that you install Faveo onto one of your subdomains. Suppose your domain name is `mydomain.com` , then you may want to install Faveo on a subdomain like `support.mydomain.com`
 
 The steps are as follows
