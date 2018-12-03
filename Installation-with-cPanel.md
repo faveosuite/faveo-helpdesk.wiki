@@ -1,5 +1,5 @@
 # 1. Introduction
-Faveo is an open source software ticket based support system built on the PHP based Laravel framework. The word Faveo comes from Latin, and means "to be favourable". It provides businesses[1][2] with an automated helpdesk system to manage customer support.[3] It has an inbuilt knowledge base for self-service by the customer.
+Faveo is an open source software ticket based support system built on the PHP based Laravel framework. The word Faveo comes from Latin, and means "to be favourable". It provides businesses with an automated helpdesk system to manage customer support.It has an inbuilt knowledge base for self-service by the customer.
 
 The open source version is available for free download on GitHub, with plugin modules available to extend and expand its core functionality, including ResellerClub integration, Envato integration, LDAP authentication, MSG91 SMS integration, and Facebook social login. Faveo is being used in various industries such as manufacturing, health care, web hosting, IT and NGOs.
 
