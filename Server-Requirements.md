@@ -7,15 +7,21 @@ The Faveo has a few system requirements.
 
 Below are the PHP extensions that are required for installing Faveo:
 
-* OpenSSL PHP Extension
-* PDO PHP Extension
-* Mbstring PHP Extension
-* Tokenizer PHP Extension
-* IMAP PHP Extension
-* PHP Zip Archive
-* Socket
-* GD PHP extension
-* Disable asp tags in php
+* PHP ioncube Extension
+* curl Extension
+* ctype Extension
+* imap Extension
+* mbstring Extension
+* openssl Extension
+* tokenizer Extension
+* zip Extension
+* pdo Extension
+* mysqli Extension
+* bcmath Extension
+* iconv Extension
+* XML Extension
+* json Extension
+* fileinfo Extension
 
 These are the major extension we have listed which are usually not enabled or disabled on the server, there might be many other extension or commonly used extension which we have not listed.
 
