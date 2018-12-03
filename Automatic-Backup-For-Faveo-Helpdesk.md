@@ -4,15 +4,15 @@ This document explain how to set up automatic backup in Linux Server for Faveo-H
 
 ## Create Script
 
-Step1: Create a new file
+**Step1:** Create a new file
 ```
 #touch file_name.sh
 ```
-Step2: Open the file using your favourite editor. Here i'm using vim
+**Step2:** Open the file using your favourite editor. Here i'm using vim
 ```
 #vi filename.sh
 ```
-Step3: Paste the below script in the file
+**Step3:** Paste the below script in the file
 ## SCRIPT
 
 ```
@@ -37,13 +37,13 @@ find $db_bkp_directory/ -mtime +7 -exec rm {} \;
 find $files_bkp_directory/ -mtime +7 -exec rm {} \;
 ```
 
-Step4: Give permission to the script
+**Step4:** Give permission to the script
 ```
 #chmod +x file_name.sh
 ```
 ## Configure Crontab
 
-Step5: Set the script in cron to execute daily at your preferred time. Here i’m setting to execute it daily 12:00 am.
+**Step5:** Set the script in cron to execute daily at your preferred time. Here i’m setting to execute it daily 12:00 am.
 
 Open cron tab
 ```
