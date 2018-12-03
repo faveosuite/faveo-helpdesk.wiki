@@ -59,6 +59,9 @@ find $db_bkp_directory/ -mtime +7 -exec rm {} \;
 find $files_bkp_directory/ -mtime +7 -exec rm {} \;
 ```
 
-## Other Backup Tools
+## Windows Backup Tools
+
+* [personal-backup](http://personal-backup.rathlev-home.de/index-e.html)
+* [Iperiusbackup](https://www.iperiusbackup.com/backup-mysql.aspx)
 
 We also recommend using efficient tools like [Code Guard](https://store.ladybirdwebhost.com/codeguard.php) for the backup process which will be much easy to configure for non technical persons also.
