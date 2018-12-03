@@ -64,4 +64,4 @@ find $files_bkp_directory/ -mtime +7 -exec rm {} \;
 * [personal-backup](http://personal-backup.rathlev-home.de/index-e.html)
 * [Iperiusbackup](https://www.iperiusbackup.com/backup-mysql.aspx)
 
-We also recommend using efficient tools like [Code Guard](https://store.ladybirdwebhost.com/codeguard.php) for the backup process which will be much easy to configure for non technical persons also.
+These are two commonly used backup tools for data and database backup. We recommend using efficient tools like [Code Guard](https://store.ladybirdwebhost.com/codeguard.php) for the backup process which will be much easy to configure for non technical persons also.
