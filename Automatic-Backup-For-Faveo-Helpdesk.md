@@ -62,6 +62,7 @@ Open cron tab
 Below are two tools for backup option in Windows.
 
 * [Personal Backup](http://personal-backup.rathlev-home.de/index-e.html)
-* [Iperius Backup](https://www.iperiusbackup.com/backup-mysql.aspx)
+
+* Iperius Backup
 
 These are two commonly used backup tools for data and database backup. We recommend using efficient tools like [Code Guard](https://store.ladybirdwebhost.com/codeguard.php) for the backup process which will be much easy to configure for non technical users also.
