@@ -1,8 +1,6 @@
 
 ## Introduction
-This document explain how to set up automatic backup in Linux Server for Faveo
-
-## To create a full backup, perform the following steps:
+This document explain how to set up automatic backup in Linux Server for Faveo-Helpdesk
 
 ## Create Script
 
