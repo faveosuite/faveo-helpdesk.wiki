@@ -1,13 +1,7 @@
-# 1. Introduction
-Faveo is an open source software ticket based support system built on the PHP based Laravel framework.The word Faveo comes from Latin, and means "to be favourable". It provides businesses with an automated helpdesk system to manage customer support.It has an inbuilt knowledge base for self-service by the customer.
+> These instructions will work only after server has been configured. If you have not yet configured the server please read the instructions here [Server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements).
 
-The open source version is available for free download on GitHub, with plugin modules available to extend and expand its core functionality, including ResellerClub integration, Envato integration, LDAP authentication, MSG91 SMS integration, and Facebook social login. Faveo is being used in various industries such as manufacturing, health care, web hosting, IT and NGOs.
 
-# 2. Installation
-Faveo is a self-hosted web application written in PHP, on top of the Laravel 5.6 framework. Check the below server requirements before you start installing Faveo
-* [Server-Requirements](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
-
-## 2.1. Installation with cPanel
+## Installation with cPanel
 It is recommended that you install Faveo onto one of your subdomains. Suppose your domain name is `mydomain.com` , then you may want to install Faveo on a subdomain like `support.mydomain.com`
 
 The steps are as follows
@@ -24,7 +18,7 @@ The steps are as follows
 
 ![Cron](https://www.faveohelpdesk.com/user-manual/images/cpanel/cpanel2.jpg)
 
-## 3. Configuration wizard
+## Configuration wizard
 
 - Now you can access Faveo at: `https://support.mydomain.com`. Follow the [GUI Install Wizard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) and you will get Faveo installed on your own host.
 
