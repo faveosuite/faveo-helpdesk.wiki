@@ -1,5 +1,3 @@
-# Configuring Cron Job Scheduler
-
 ## Introduction
 Once Faveo has been installed & configured, a Job scheduler needs to be configured to run Faveo Cron URL which will allow Faveo application to perform tasks such as Fetch email, generate reports etc
 
