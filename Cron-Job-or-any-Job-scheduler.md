@@ -5,7 +5,7 @@ Once Faveo has been installed & configured, a Job scheduler needs to be configur
 
 To configure your Cron Job URL browse to following path in Faveo.
 
-Path: Admin Panel >> Setting >> Cron
+**Path:** Admin Panel >> Setting >> Cron
 
 ```
 Note: If Job scheduler is not configured Faveo will not be able to read emails or send emails and many other functionalities of Faveo will not work as expected
@@ -16,6 +16,7 @@ There are two cron URL’s available which can be configured as per preference
 * Curl Cron - This has multiple cron URL's for different services. This is not recommended to be used
 
 ![cron Job in C panel](https://faveohelpdesk.com/user-manual/images/cpanel/cron_new.png)
+**Screenshot of cron job page from cPanel**
 
 ## Configuration of Cron using CLI Cron
 In order to configure cron using CLI we need to type the cron URL under Cron settings:
