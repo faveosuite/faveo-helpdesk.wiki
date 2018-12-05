@@ -42,6 +42,8 @@ Note: We need to put your server PHP path in front of the cron URL. The path sho
 ```
 **Once the Cron URL has been set we can choose which job to run along with our preferred time interval**
 
+![Admin cron settings](https://faveohelpdesk.com/user-manual/images/cpanel/cronadminpanel.png)
+
 Faveo allows Admin to configure cron job for following tasks.
 
 * Email fetching: In order to allow Faveo to read email and create ticket we need to enable ‘Email fetching’ cron job by checking the box ‘Fetch on auto-cron’. We recommend to run this Cron URL at the interval of 5 minutes.
