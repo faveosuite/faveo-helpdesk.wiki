@@ -22,18 +22,17 @@ In order to configure cron using CLI we need to type the cron URL under Cron set
 
 Cron URL Example:
 ```
-/usr/bin/php-cli -q  /home/faveo/public_html/support/artisan schedule:run >> /dev/null 2>&1
+/usr/bin/php-cli  /home/faveo/public_html/support/artisan schedule:run >> /dev/null 2>&1
 ```
 Where:
 ```
-* /usr/bin/php-cli: Cron Trigger Location. This is the path where PHP is installed & configured on your server
-* -q: the query command
-* >>  is for redirect
-* /dev/null is a black hole where any data sent, will be discarded
-* 2 is the file descriptor for Standard Error
-* > is for redirect
-* & is the symbol for file descriptor (without it, the following 1 would be considered a filename)
-* 1 is the file descriptor for Standard Out
+*  /usr/bin/php-cli is Cron Trigger Location. This is the path where PHP is installed & configured on your server
+*  >>  is for redirect
+*  /dev/null is a black hole where any data sent, will be discarded
+*  2 is the file descriptor for Standard Error
+*  > is for redirect
+*  & is the symbol for file descriptor (without it, the following 1 would be considered a filename)
+*  1 is the file descriptor for Standard Out
 ```
 ```
 Note: We need to put your server PHP path in front of the cron URL. The path shown in the link above is for reference purpose and will vary according to your server PHP install location.
