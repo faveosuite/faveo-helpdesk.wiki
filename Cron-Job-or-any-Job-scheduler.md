@@ -18,7 +18,7 @@ There are two cron URL’s available which can be configured as per preference
 * **CLI Cron** - This is a single cron URL for all services
 * **Curl Cron** - This has multiple cron URL's for different services. This is not recommended to be used
 
-![cron Job in C panel](https://faveohelpdesk.com/user-manual/images/cpanel/cron_new.png)
+![cron Job in C panel](https://faveohelpdesk.com/user-manual/images/cpanel/crondec6.png)
 **Screenshot of cron job page from cPanel**
 
 ## Configuration of Cron using CLI Cron
