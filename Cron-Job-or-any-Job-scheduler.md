@@ -10,7 +10,8 @@ To configure your Cron Job URL browse to following path in Faveo.
 ![Cron settings in Admin panel](https://faveohelpdesk.com/user-manual/images/cpanel/adminpanelcron.png)
 
 ```
-Note: If Job scheduler is not configured Faveo will not be able to read emails or send emails and many other functionalities of Faveo will not work as expected
+Note: If Job scheduler is not configured Faveo will not be able to read emails or send emails and many 
+other functionalities of Faveo will not work as expected
 ```
 There are two cron URL’s available which can be configured as per preference
 
@@ -38,7 +39,8 @@ Where:
 *  1 is the file descriptor for Standard Out
 ```
 ```
-Note: We need to put your server PHP path in front of the cron URL. The path shown in the link above is for reference purpose and will vary according to your server PHP install location.
+Note: We need to put your server PHP path in front of the cron URL. The path shown in the link above is
+for reference purpose and will vary according to your server PHP install location
 ```
 **Once the Cron URL has been set we can choose which job to run along with our preferred time interval**
 
@@ -54,7 +56,8 @@ Faveo allows Admin to configure cron job for following tasks.
 For example, if we have set the ticket to be auto close after 15 days and no activity/update has been performed on the ticket by either agent or user then the Cron will check for these ticket – calculate the number of days as per ‘close ticket workflow’ and if eligible for closure will close the ticket at the end of the day
 
 ```
-Note: The auto close workflow only lists the ticket under auto closure where last reply is from users and not agents.
+Note: The auto close workflow only lists the ticket under auto closure where last reply is 
+from users and not agents
 ```
 * **SLA Escalation:** This cron will look for all the ticket whose predefined SLA has been breached and escalate them to the configured next level. We recommend to run this URL every 30 minutes.
 
