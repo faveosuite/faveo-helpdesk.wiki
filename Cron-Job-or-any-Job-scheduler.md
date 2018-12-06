@@ -7,6 +7,8 @@ To configure your Cron Job URL browse to following path in Faveo.
 
 **Path:** Admin Panel >> Setting >> Cron
 
+![Cron settings in Admin panel](https://faveohelpdesk.com/user-manual/images/cpanel/adminpanelcron.png)
+
 ```
 Note: If Job scheduler is not configured Faveo will not be able to read emails or send emails and many other functionalities of Faveo will not work as expected
 ```
