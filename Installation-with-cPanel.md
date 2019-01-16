@@ -23,3 +23,6 @@ The steps are as follows
 - Now you can access Faveo at: `https://support.mydomain.com`. Follow the [GUI Install Wizard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) and you will get Faveo installed on your own host.
 
 **Note:** if you are on other web hosting manager like Plesk, DirectAdmin, Kloxo... the same rules apply. The key is to set Faveo `public` folder as the document root of your domain or subdomain.
+
+# Installation Video
+[View here](https://www.youtube.com/watch?v=SIB5-3FUh7A)
