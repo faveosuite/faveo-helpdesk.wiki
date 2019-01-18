@@ -101,8 +101,7 @@ sudo supervisorctl update
 ## Start the Worker
 **Replace the worker name according to your configuration**
 ```
-sudo supervisorctl start faveo-worker:*
-sudo supervisorctl start faveo-recur:*
+sudo supervisorctl start all
 ```
 
 ### To check the Status use the below command
