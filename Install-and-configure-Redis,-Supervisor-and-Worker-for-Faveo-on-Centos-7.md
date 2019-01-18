@@ -99,7 +99,7 @@ sudo supervisorctl reread
 sudo supervisorctl update
 ```
 ## Start the Worker
-** start all configured workers **
+**start all configured workers**
 ```
 sudo supervisorctl start all
 ```
