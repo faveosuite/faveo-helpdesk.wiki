@@ -69,6 +69,7 @@ process_name=%(program_name)s_%(process_num)02d
 command=php  /var/www/faveo/faveo-helpdesk/artisan queue:work redis --queue=reports --sleep=3 --tries=3
 autostart=true
 autorestart=true
+user=apache
 numprocs=1
 redirect_stderr=true
 stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/reports-worker.log
