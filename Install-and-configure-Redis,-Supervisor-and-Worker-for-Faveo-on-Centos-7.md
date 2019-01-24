@@ -78,6 +78,7 @@ command=php  /var/www/faveo/faveo-helpdesk/artisan queue:work redis --queue=repo
 autostart=true
 autorestart=true
 numprocs=1
+user=apache
 redirect_stderr=true
 stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/reports-worker.log
 
