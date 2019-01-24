@@ -63,6 +63,24 @@ autorestart=true
 numprocs=1
 redirect_stderr=true
 stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/worker.log
+
+[program:faveo-Reports]
+process_name=%(program_name)s_%(process_num)02d
+command=php  /var/www/faveo/faveo-helpdesk/artisan queue:work redis --queue=reports --sleep=3 --tries=3
+autostart=true
+autorestart=true
+numprocs=1
+redirect_stderr=true
+stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/reports-worker.log
+
+[program:faveo-Horizon]
+process_name=%(program_name)s
+command=php /var/www/faveo/faveo-helpdesk/artisan horizon
+autostart=true
+autorestart=true
+user=apache
+redirect_stderr=true
+stdout_logfile=/var/www/faveo/faveo-helpdesk/storage/logs/horizon-worker.log
 ```
 
 ## Restart the Supervisor
