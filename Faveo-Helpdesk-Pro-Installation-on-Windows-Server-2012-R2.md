@@ -10,12 +10,7 @@ We will install following dependencies in order to make Faveo Help Desk work
 - Task Scheduler
 
 
-## Download & install Web platform installer
-
-To make the installation easy and smooth, we will be using Web platform Installer. It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link [https://www.microsoft.com/web/downloads/platform.aspx](https://www.microsoft.com/web/downloads/platform.aspx)
-
-
-## Install IIS server
+## Step 1: Install IIS server
 
 To install IIS, open windows manager and go to Manage button on top. Click add/remover role and select IIS in server Roles and click next..
 
@@ -38,8 +33,11 @@ Click Next and confirm the settings. It will get the IIS installed on the server
 
 `http://localhost`
 
+## Step 2: Download & install Web platform installer
 
-## Installation of Packages
+To make the installation easy and smooth, we will be using Web platform Installer. It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link [https://www.microsoft.com/web/downloads/platform.aspx](https://www.microsoft.com/web/downloads/platform.aspx)
+
+## Step 3: Installation of Packages
 
 Open the Web Platform Installer and search the following Extensions to add
 
@@ -47,6 +45,7 @@ Open the Web Platform Installer and search the following Extensions to add
 - PHP Manager for IIS
 - URLRewrite
 - MySQL for Windows 5.5
+- MySQL Connector/Net
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/3.png)
 
@@ -56,7 +55,7 @@ Click on install. It will ask you to set password for mysql ‘root’ user. Ent
 
 The installation should take few minutes to complete
 
-## Enable Cacert.pem file in php.ini file
+## Step 4: Enable Cacert.pem file in php.ini file
 
 Download and extract the pem file save it inside your php directory 
 
@@ -72,7 +71,7 @@ curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/12.png)
 
-## Install Ioncube Loader
+## Step 5: Install Ioncube Loader
 
 Download the Ioncube loader from the below link and extract
 
@@ -106,7 +105,7 @@ Run the below URL
 ![url](https://faveohelpdesk.com/user-manual/images/faveo_pro_installation_windows/ioncubeloaderurl.jpg)
 
 
-## Create Database
+## Step 6: Create Database
 
 Open MySQL 5.5 Command Line Client and run the below commands.
 ```
@@ -119,14 +118,14 @@ FLUSH PRIVILEGES;
 quit 
 ```
 
-## Downloading Faveo
+## Step 7: Downloading Faveo
 
 You need to download Faveo Helpdesk from Faveo billing account. Extract the Faveo content to some folder. 
 
 Copy the Faveo folder to `c:/inetpub/wwwroot/ `
 
 
-## Configure web.config file for IIS
+## Step 8: Configure web.config file for IIS
 
 Copy the Contents Below and save the file under /faveo/public/ as web.config.
 ```
@@ -166,7 +165,7 @@ Copy the Contents Below and save the file under /faveo/public/ as web.config.
 ```
 
 
-## Give Permissions to the Faveo folder
+## Step 9: Give Permissions to the Faveo folder
 
 We need to give full write permission to following folders 
 ```
@@ -179,7 +178,7 @@ Faveo folder
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/11.jpg)
 
-## Configure IIS Hosting
+## Step 10: Configure IIS Hosting
  
 Open IIS and go to default website.
 
@@ -199,7 +198,7 @@ Go to Bindings option on right pane and select “HTTP” and edit the hostname 
 Now you can open the browser and enter the IP or Domain Name to open Faveo
 
 
-## Configure Task Scheduler
+## Step 11: Configure Task Scheduler
 
 In Windows there is a task scheduler. You open it by pressing  ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/windows.png)  +  R and Type "taskschd.msc".
 
@@ -229,7 +228,7 @@ Select the schedule and click Edit and set the cron to run every 10 minutes. You
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/10.jpg)
 
-## Start Installation
+## Step 12: Start Installation
 
 Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
 
