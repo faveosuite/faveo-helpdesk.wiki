@@ -35,7 +35,8 @@ Click Next and confirm the settings. It will get the IIS installed on the server
 
 ## Step 2: Download & install Web platform installer
 
-To make the installation easy and smooth, we will be using Web platform Installer. It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link [https://www.microsoft.com/web/downloads/platform.aspx](https://www.microsoft.com/web/downloads/platform.aspx)
+To make the installation easy and smooth, we will be using Web platform Installer. It is a special tool provided by Microsoft for quick installation of most of our requirement. You can download it from following link 
+- [Click here to download Web platform installer](https://www.microsoft.com/web/downloads/platform.aspx)
 
 ## Step 3: Installation of Packages
 
