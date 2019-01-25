@@ -57,13 +57,15 @@ The installation should take few minutes to complete
 
 ## Step 4: Enable Cacert.pem file in php.ini file
 
-Download and extract the pem file save it inside your php directory 
+
+**Step 4(a):** Download and extract the pem file save it inside your php directory 
 
 (C:\Program Files\iis express\PHP\v7.1)
 
 [Download pem file](https://www.faveohelpdesk.com/user-manual/windows_installation/pem_file.zip)
 
-Uncomment the below line and add the directory of the file in your php.ini file
+
+**Step 4(b):** Uncomment the below line and add the directory of the file in your php.ini file
 
 curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 
@@ -73,11 +75,11 @@ curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 
 ## Step 5: Install Ioncube Loader
 
-Download the Ioncube loader from the below link and extract
+**Step 5(a):** Download the Ioncube loader from the below link and extract
 
 [Download IonCube](http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_win_nonts_vc14_x86-64.zip)
 
-Copy the ioncube folder and paste it in your **document root** and **ext folder** inside your php folder
+**Step 5(b):** Copy the ioncube folder contents and paste it in your **document root** and **ext folder** inside your php folder
 
 
 ![](https://faveohelpdesk.com/user-manual/images/faveo_pro_installation_windows/ioncubeloaderloaderwizarddocumentroot.jpg)
@@ -89,7 +91,7 @@ Copy the ioncube folder and paste it in your **document root** and **ext folder*
 ![abc](https://faveohelpdesk.com/user-manual/images/faveo_pro_installation_windows/phpioncubephpextfolder2.jpg)
 
 
-add the below line in your php.ini file
+**Step 5(c):** Add the below line in your php.ini file
 ```
 zend_extension = "C:\Program Files\iis express\PHP\v7.1\ext\ioncube/ioncube_loader_win_7.1.dll"
 ```
@@ -97,7 +99,7 @@ zend_extension = "C:\Program Files\iis express\PHP\v7.1\ext\ioncube/ioncube_load
 
 ![ini](https://faveohelpdesk.com/user-manual/images/faveo_pro_installation_windows/ioncubeloaderphp.inifile.jpg)
 
-Run the below URL
+**Step 5(d):** Run the below URL
 
 **your_domain_name**/loader-wizard.php
 
