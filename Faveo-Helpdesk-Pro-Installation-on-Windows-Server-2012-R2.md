@@ -49,7 +49,7 @@ Open the Web Platform Installer and search the following Extensions to add
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/3.png)
 
-[Alternative Link For Downloading PHP Manager](https://www.faveohelpdesk.com/user-manual/windows_installation/phpmanager.zip)
+- [Alternative Link For Downloading PHP Manager](https://www.faveohelpdesk.com/user-manual/windows_installation/phpmanager.zip)
 
 Click on install. It will ask you to set password for mysql ‘root’ user. Enter some strong password and remember it for later use. 
 
@@ -62,7 +62,7 @@ The installation should take few minutes to complete
 
 (C:\Program Files\iis express\PHP\v7.1)
 
-[Download pem file](https://www.faveohelpdesk.com/user-manual/windows_installation/pem_file.zip)
+- [Alternative Link For Downloading pem file](https://www.faveohelpdesk.com/user-manual/windows_installation/pem_file.zip)
 
 
 **Step 4(b):** Uncomment the below line and add the directory of the file in your php.ini file
@@ -77,7 +77,7 @@ curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 
 **Step 5(a):** Download the Ioncube loader from the below link and extract
 
-[Download IonCube](http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_win_nonts_vc14_x86-64.zip)
+- [Alternative Link For Downloading IonCube](http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_win_nonts_vc14_x86-64.zip)
 
 **Step 5(b):** Copy the ioncube folder contents and paste it in your **document root** and **ext folder** inside your php folder
 
