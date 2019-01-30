@@ -9,7 +9,7 @@ To Contribute to Faveo Helpdesk open source version, do read and follow below gu
 # Guides
 **Code of conduct:** https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
 
-**Programming standards:** https://github.com/ladybirdweb/agorainvoicing/wiki/Programming-Standards
+**Programming standards:** https://github.com/ladybirdweb/faveo-helpdesk/wiki/Programming-Standards
 
 **Code of conduct:** https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
 
