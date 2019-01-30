@@ -7,8 +7,6 @@ The Faveo source code is managed on Github
 To Contribute to Faveo Helpdesk open source version, do read and follow below guidelines
 
 # Guides
-**Programming standards:** https://docs.google.com/document/d/1cPwRfkw5BMD9t0CLxDz-5wnPcpZGUjMT4ZR37CZn49U/
-
 **Code of conduct:** https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
 
 **Programming standards:** https://github.com/ladybirdweb/agorainvoicing/wiki/Programming-Standards
