@@ -13,7 +13,7 @@ To Contribute to Faveo Helpdesk open source version, do read and follow below gu
 
 **Code of conduct:** https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
 
-**PHP IDE & Debugging for Laravel:** https://github.com/ladybirdweb/agorainvoicing/wiki/PHP-IDE-&-Debugging-for-Laravel
+**PHP IDE & Debugging for Laravel:** https://github.com/ladybirdweb/faveo-helpdesk/wiki/PHP-IDE-&-Debugging-for-Laravel
 
 **Plugin creation:** https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Plugin-creation-guide
 
