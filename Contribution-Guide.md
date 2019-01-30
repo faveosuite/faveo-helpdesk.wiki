@@ -11,15 +11,17 @@ To Contribute to Faveo Helpdesk open source version, do read and follow below gu
 
 **Code of conduct:** https://github.com/ladybirdweb/faveo-helpdesk/blob/master/code_of_conduct.md
 
-**PHP code standards tools and their usage:** https://docs.google.com/document/d/1EfKx04t_wv_e5n8suZsM2MQHv5_ELDgGQ8HfmShCbXo/
+**Programming standards:** https://github.com/ladybirdweb/agorainvoicing/wiki/Programming-Standards
 
-**PHP coding standards:** https://docs.google.com/document/d/1wgAa8QHWHQPAKdyqu3OzFui58iY2XT5dT_ZnfLK5rdE/
+**Code of conduct:** https://github.com/ladybirdweb/agorainvoicing/blob/master/code_of_conduct.md
 
-**Plugin creation:** https://docs.google.com/document/d/1PGcpB19Vr42rM_DrCzC3snujzEL8N9Ocy0yewfPNWqU/
+**PHP IDE & Debugging for Laravel:** https://github.com/ladybirdweb/agorainvoicing/wiki/PHP-IDE-&-Debugging-for-Laravel
 
-**API:** https://docs.google.com/document/d/1WjpxazjUjbI8Hs5GYbbEE0ESDvpp_mVicfRbsoysH1A/edit?usp=sharing
+**Plugin creation:** https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Plugin-creation-guide
 
-**Event list:** https://docs.google.com/document/d/1pXpsQKcTyX5x6H4xA8unYxd5Duw2k94xt7wevTdoF_E/
+**API:** https://github.com/ladybirdweb/faveo-helpdesk/wiki/API-Documentation
+
+**Event list:** https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Event-List
 
 # Core Development Discussion
 Discussion regarding bugs, new features, and implementation of existing features takes place in the Skype group.
