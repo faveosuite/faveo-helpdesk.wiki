@@ -1,112 +1,202 @@
-### Downloading **FAVEO**
-```diff
-1.To download paid and freelancer versions of FAVEO visit
-+ https://billing.faveohelpdesk.com
-2.To download FAVEO COMMUNITY visit
-+ https://github.com/ladybirdweb/faveo-helpdesk
+## Introduction
+This document will list on how to install Faveo Helpdesk on a new CentOS server.
+
+We will install following dependencies in order to make Faveo Helpdesk work
+* Apache
+* PHP 7.1
+* PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
+* MySQL/MariaDB
+* Composer
+* Cron Job
+
+Read the detailed list of [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
+
+We are using vi editor throughout to open and edit file, you can use nano editor also
+
+## Configure IP Tables
+Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
+
+This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required. Mainly on local network server this step is required. If you are purchasing/renting server in a data center this step might not be required.
+
+```
+iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
+
+iptables -A OUTPUT -p tcp --sport 22 -m conntrack --ctstate ESTABLISHED -j ACCEPT
+
+iptables -A INPUT -p tcp --dport 80 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
+
+iptables -A OUTPUT -p tcp --sport 80 -m conntrack --ctstate ESTABLISHED -j ACCEPT
+
+iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
+
+iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCEPT
 ```
 
+**PS:**
+* You have to reset the firewall and iptables to your specifications
+* This step might vary for different data centres or cloud service providers, Please check with your hosting company on opening port number and correct settings
 
-### Install necessary dependency packages using RPM package manager
-```diff
-1.Install latest epl release
-- rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
-2.Install webtatic package
-- rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
+## Download EPEL keys
+```
+rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+
+rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 ```
 
-
-### Install Apache web server and necessary tools using yum package manager
-```diff
-1.Install Git, Curl, Zip, Unzip, Wget, Openssl and Apache
-- yum install -y git curl openssl zip wget unzip httpd && systemctl enable httpd && systemctl start httpd
-
-2.Install Composer using Curl
-- curl -sS https://getcomposer.org/installer | php && mv composer.phar /usr/bin/composer && chmod +x /usr/bin/composer
-
-3.Install PHP 7.1 and required extension
-- yum install -y  php71w-cli.x86_64 php71w-common.x86_64 php71w-fpm.x86_64 php71w-gd.x86_64 php71w-mbstring.x86_64 php71w-mcrypt.x86_64 php71w-mysql.x86_64 php71w-odbc.x86_64 php71w-pdo.x86_64 php71w-xml.x86_64 mod_php71w php71w-opcache php71w-imap.x86_64 php71w-bcmath.x86_64
+## Update Yum
+```
+yum update -y
 ```
 
+In this step we install following
 
-### Install MySQL
-**FAVEO** uses a MySQL database to store all settings and data. You will be asked to enter database details during the installation process, so best to create one beforehand
-```diff
-1. Install MySQL and configure
-- yum install -y mariadb-server mariadb && systemctl enable mariadb && systemctl start mariadb && mysql_secure_installation
+* PHP and Extensions
+* MariaDB
+* Git
+* Curl
+* Openssl
 
-Note: The prompt will ask you for your current root password. Since you just installed MySQL, you most likely won’t have one, so leave it blank by pressing enter. Then the prompt will ask you if you want to set a root password. Go ahead and enter Y, and follow the instructions
+## Start Installation
+```
+yum install -y git curl openssl httpd 
 
-2.Create a database for FAVEO
+yum install -y  php71w-cli.x86_64 php71w-common.x86_64 php71w-fpm.x86_64 php71w-gd.x86_64 php71w-mbstring.x86_64 php71w-mcrypt.x86_64 php71w-mysql.x86_64 php71w-odbc.x86_64 php71w-pdo.x86_64 php71w-xml.x86_64 mod_php71w php71w-opcache php71w-imap.x86_64 php71w-bcmath.x86_64                                                                            
+```
+### Start Apache service
+```
+systemctl start httpd
+```
+You can do a spot check right away to verify that everything went as planned by visiting your server's public IP address in your web browser (see the note under the next heading to find out what your public IP address is if you do not have this information already):
+```
+http://your_server_IP_address/
+```
+You will see the default CentOS 7 Apache web page, which is there for informational and testing purposes. It should look something like this:
 
-a.Login to MySQL
-- mysql -u root -p
+![Httpd default page](https://faveohelpdesk.com/user-manual/images/faveoinstallation-centos7-apache/Httpd%20default%20page.jpg)
 
-b.Create a database called faveo
-- CREATE DATABASE faveo;
+If you are able to see this default page then continue to next step. If not review your basic server settings again
 
-c.Create a database user and give permission to access faveo database
-- GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';
 
-Note : "faveo" is the database name, "faveouser" is the username and "faveouserpass" is the password for faveouser
+### Install,Start Mysql and Create Database for Faveo
+```
+yum install -y mariadb-server mariadb
 
-d.Type quit to exit from MySQL console
-- quit
+systemctl start mariadb
+
+mysql_secure_installation
+```
+The prompt will ask you for your current root password. Since you just installed MySQL, you most likely won’t have one, so leave it blank by pressing enter. Then the prompt will ask you if you want to set a root password. Go ahead and enter Y, and follow the instructions:
+
+
+![Mysql conf](https://faveohelpdesk.com/user-manual/images/faveoinstallation-centos7-apache/mariadb%20setup.png)
+
+
+```
+mysql -u root -p
+
+CREATE DATABASE faveo;
+
+GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';
+
+FLUSH PRIVILEGES;
+
+quit
 ```
 
+### Install ionCube Loader
 
-### Installing Ioncube loader
-Other than FAVEO ENTERPRISE and COMMUNITY all free and paid premium versions is encrypted using Ioncube to protect the source code. These days most servers/webhosts have Ioncube support compiled into the PHP build by default so you don't normally need to do anything extra for it. However if you find you do need to install Ioncube on your server, then you can can follow below steps
-```diff
-1.Download Ioncube loader using wget
-- wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
+ionCube is not required for Community edition
 
-2.Un-tar downloaded Ioncube loader files
-- tar xfz ioncube_loaders_lin_x86-64.tar.gz
+```
+wget http://downloads3.ioncube.com/loader_downloads/ioncube_loaders_lin_x86-64.tar.gz
 
-3.Check your PHP extension directory using
-- php -i | grep extension_dir
+tar xfz ioncube_loaders_lin_x86-64.tar.gz
 
-4.Copy ioncube loader to PHP extension directory based on your php version
-- cp ioncube/ioncube_loader_lin_7.1.so /usr/lib64/php/modules
+ls ioncube
 
-Note : where /usr/lib64/php/modules/ will be the php extension directory
+php -i | grep extension_dir
+```
+Copy the Path for PHP modules according to your php v
+```
+cp ioncube/ioncube_loader_lin_7.1.so /usr/lib64/php/modules
+
+where /usr/lib64/php/modules/ will be the php module path directory
+
+vi /etc/php.ini
 ```
 
-
-### Configure php.ini for Ioncube loader
-```diff
-1.Open php.ini file in vi editor
-- vi /etc/php.ini
-
-2.Add the below line to php.ini file
+Add the below line to php.ini file
+```
 zend_extension = /usr/lib64/php/modules/ioncube_loader_lin_7.1.so
-
-3. By checking php version we can verify the Ioncube loader installed version
-- php -v
+```
+By checking php version we can verify the loader installed version
+```
+php -v
 ```
 
+### Install Composer by changing the directory to Faveo folder
+```
+curl -sS https://getcomposer.org/installer | php
 
-### Configure Faveo on server
-```diff
-1.Create a directory for FAVEO
-- mkdir -p /var/www/faveo
+mv composer.phar /usr/bin/composer
 
-2.Upload FAVEO files
-+ upload to /var/www/faveo and name the FAVEO folder as faveo-helpdesk
-
-3.Set the right permissions on the Faveo folder
-- chmod -R 755 /var/www/faveo/faveo-helpdesk && chown -R apache:apache /var/www/faveo/faveo-helpdesk
+chmod +x /usr/bin/composer
 ```
 
+## Copy Faveo Helpdesk from Github
+Faveo files can be manually uploaded to server or copied from Github, if you have access to Github account then use this step, else follow the next step
+Create a folder for Faveo and upload Faveo Help-Desk Community
+```
+mkdir -p /var/www/faveo/faveo-helpdesk
 
-### Configure Apache to work with FAVEO files
-```diff
-1.Create faveo-helpdesk.conf using vi editor
-- vi /etc/httpd/conf.d/faveo-helpdesk.conf
+git clone https://github.com/ladybirdweb/Faveo-Helpdesk-Pro.git /var/www/faveo/faveo-helpdesk
 
-2.Copy and paste below contents to faveo-helpdesk.conf file
+```
+## OR Copy Faveo Helpdesk via SSH
+Incase you want to upload the Faveo files from your local system to your server and not use Github, then follow this step Download the Faveo zip file from our billing site https://www.faveohelpdesk.com Use a File transferring client like Filezilla, WinSCP to upload the files to our server directory. Open Filezilla and enter the root Credentials of the server and login.
 
+Create a folder for faveo inside that in the path /var/www/faveo/faveo-helpdesk
+
+Now continue the process by logging in back to ssh terminal
+
+### To upload files via SSH
+
+Login to the File directory
+```
+scp faveo.zip username@destination:/var/www/faveo
+```
+
+Once the transfer is completed unzip the faveo.zip file and rename it to faveo-helpdesk.
+For unzip tool installation and unzipping you can use the below command
+```
+yum install -y unzip
+```
+then
+```
+unzip faveo.zip
+```
+### Make sure that you have extracted all the files under that folder /var/www/faveo/faveo-helpdesk/
+
+### Give correct file permission to Faveo files
+```
+chown -R apache:apache /var/www/
+chown -R apache:apache /var/www/faveo/
+chown -R apache:apache /var/www/faveo/faveo-helpdesk/
+chmod -R 755 /var/www/
+chmod -R 755 /var/www/faveo/
+chmod -R 755 /var/www/faveo/faveo-helpdesk/
+chmod -R 755 /var/www/faveo/faveo-helpdesk/storage/
+chmod -R 755 /var/www/faveo/faveo-helpdesk/bootstrap/
+
+systemctl start httpd
+systemctl enable httpd
+```
+## Configure Apache
+```
+vi /etc/httpd/conf.d/faveo-helpdesk.conf
+```
+Copy the contents below to above file
+```
 <VirtualHost *:80>
 ServerName localhost
 ServerAdmin webmaster@localhost
@@ -116,43 +206,39 @@ AllowOverride All
 </Directory>
 ErrorLog /var/log/httpd/faveo-error.log
 </VirtualHost>
-
-3.Restart Apache service
-- systemctl restart httpd.service
 ```
 
+Save and exit
+ 
+### Restart Apache service
+```
+systemctl restart httpd.service
+```
 
-### Create a cron job for FAVEO 
-Cron job is to fetch emails from your email id to create tickets
-```diff
-1.Open crontab file for user apache
-- crontab -u apache -e
-
-2.Add the below line at the end of the file
+## Setup Cron
+Path can vary according to your server. This cron is set for every 1 minute fetching.
+```
+crontab -u apache -e
 * * * * * /usr/bin/php /var/www/faveo/faveo-helpdesk/artisan schedule:run >> /dev/null 2>&1
-
-Note : This cron is set for every 1 minute fetching
 ```
 
+### Restart services
+```
+service mariadb restart
 
-### Optional configurations
-If you are using firewalld open port 80, 443, 587, 993
-```diff
-1.Open port 80
-- firewall-cmd --permanent --zone=public --add-port=80/tcp
-
-2.Open port 443
-- firewall-cmd --permanent --zone=public --add-port=443/tcp
-
-Note : Open other ports also if required
+systemctl restart httpd
 ```
 
-### Start **FAVEO** Installation
-```
-1.Open your server ip/domain in browser to install Faveo
-```
+## Start Installation
 
-### Related articles
-- Install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI)
-- [Redis](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-Redis,-Supervisor-and-Worker-for-Faveo-on-Centos-7) is recommended for messaging que and improving system performance
-- Install Let’s Encrypt free [SSL/HTTPS](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Let%E2%80%99s-Encrypt-SSL-on-CentOS-7-Running-Apache-Web-Server) for Faveo
+Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
+
+You can access Faveo url in the browser
+
+**PS:** 
+* You have to reset the firewall and iptables to your specifications
+* You need to follow steps yourself to harden the security of your server, server security is not covered in this article
+* Redis is recommended for messaging que and improving system performance
+* Always use SSL/HTTPS URL for Faveo
+
+
