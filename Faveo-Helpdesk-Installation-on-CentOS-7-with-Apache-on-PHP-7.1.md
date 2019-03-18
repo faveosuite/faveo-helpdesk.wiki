@@ -48,6 +48,8 @@ b.Create a database called faveo
 c.Create a database user and give permission to access faveo database
 - GRANT ALL PRIVILEGES ON faveo.* TO 'faveouser'@'localhost' IDENTIFIED BY 'faveouserpass';
 
+Note : "faveo" is the database name, "faveouser" is the username and "faveouserpass" is the password for faveouser
+
 d.Type quit to exit from MySQL console
 - quit
 ```
