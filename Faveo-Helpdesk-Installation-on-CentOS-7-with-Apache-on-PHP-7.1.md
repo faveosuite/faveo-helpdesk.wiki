@@ -147,7 +147,7 @@ If you are using firewalld open port 80, 443, 587, 993
 Note : Open other ports also if required
 ```
 
-### Start Installation
+### Start **FAVEO** Installation
 ```
 1.Open your server ip/domain in browser to install Faveo
 ```
