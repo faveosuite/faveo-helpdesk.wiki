@@ -1,4 +1,4 @@
-## Downloading **FAVEO**
+### Downloading **FAVEO**
 ```diff
 1.To download paid and freelancer versions of FAVEO visit
 + https://billing.faveohelpdesk.com
@@ -7,7 +7,7 @@
 ```
 
 
-## Install necessary dependency packages using RPM package manager
+### Install necessary dependency packages using RPM package manager
 ```diff
 1.Install latest epl release
 - rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
@@ -16,7 +16,7 @@
 ```
 
 
-## Install Apache web server and necessary tools using yum package manager
+### Install Apache web server and necessary tools using yum package manager
 ```diff
 1.Install Git, Curl, Zip, Unzip, Wget, Openssl and Apache
 - yum install -y git curl openssl zip wget unzip httpd && systemctl enable httpd && systemctl start httpd
@@ -29,7 +29,7 @@
 ```
 
 
-## Install MySQL
+### Install MySQL
 **FAVEO** uses a MySQL database to store all settings and data. You will be asked to enter database details during the installation process, so best to create one beforehand
 ```diff
 1. Install MySQL and configure
@@ -53,7 +53,7 @@ d.Type quit to exit from MySQL console
 ```
 
 
-## Installing Ioncube loader
+### Installing Ioncube loader
 Other than FAVEO ENTERPRISE and COMMUNITY all free and paid premium versions is encrypted using Ioncube to protect the source code. These days most servers/webhosts have Ioncube support compiled into the PHP build by default so you don't normally need to do anything extra for it. However if you find you do need to install Ioncube on your server, then you can can follow below steps
 ```diff
 1.Download Ioncube loader using wget
@@ -72,7 +72,7 @@ Note : where /usr/lib64/php/modules/ will be the php extension directory
 ```
 
 
-## Configure php.ini for Ioncube loader
+### Configure php.ini for Ioncube loader
 ```diff
 1.Open php.ini file in vi editor
 - vi /etc/php.ini
@@ -85,7 +85,7 @@ zend_extension = /usr/lib64/php/modules/ioncube_loader_lin_7.1.so
 ```
 
 
-## Configure Faveo on server
+### Configure Faveo on server
 ```diff
 1.Create a directory for FAVEO
 - mkdir -p /var/www/faveo
@@ -98,7 +98,7 @@ zend_extension = /usr/lib64/php/modules/ioncube_loader_lin_7.1.so
 ```
 
 
-## Configure Apache to work with FAVEO files
+### Configure Apache to work with FAVEO files
 ```diff
 1.Create faveo-helpdesk.conf using vi editor
 - vi /etc/httpd/conf.d/faveo-helpdesk.conf
@@ -120,7 +120,7 @@ ErrorLog /var/log/httpd/faveo-error.log
 ```
 
 
-## Create a cron job for FAVEO 
+### Create a cron job for FAVEO 
 Cron job is to fetch emails from your email id to create tickets
 ```diff
 1.Open crontab file for user apache
@@ -133,7 +133,7 @@ Note : This cron is set for every 1 minute fetching
 ```
 
 
-## Optional configurations
+### Optional configurations
 If you are using firewalld open port 80, 443, 587, 993
 ```diff
 1.Open port 80
@@ -145,7 +145,7 @@ If you are using firewalld open port 80, 443, 587, 993
 Note : Open other ports also if required
 ```
 
-## Start Installation
+### Start Installation
 Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
 
 You can access Faveo url in the browser
