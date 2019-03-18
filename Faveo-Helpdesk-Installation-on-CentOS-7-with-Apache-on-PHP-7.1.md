@@ -148,13 +148,11 @@ Note : Open other ports also if required
 ```
 
 ### Start Installation
-```diff
-1. Now you can install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI).
 ```
+1.Open your server ip/domain in browser to install Faveo
 ```
-Note :
-- You have to reset the firewall and iptables to your specifications
-- You need to follow steps yourself to harden the security of your server, server security is not covered in this article
-- Redis is recommended for messaging que and improving system performance
-- Always use SSL/HTTPS URL for Faveo
-```
+
+### Related articles
+- Install Faveo via [GUI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard) Wizard or [CLI](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI)
+- [Redis](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-Redis,-Supervisor-and-Worker-for-Faveo-on-Centos-7) is recommended for messaging que and improving system performance
+- Install Let’s Encrypt free [SSL/HTTPS](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Let%E2%80%99s-Encrypt-SSL-on-CentOS-7-Running-Apache-Web-Server) for Faveo
