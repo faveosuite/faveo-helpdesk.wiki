@@ -98,8 +98,8 @@ zend_extension = "C:\Program Files\iis express\PHP\v7.1\ext\ioncube/ioncube_load
 
 Uncomment the below MySQL extension's in php.ini file
 
-;extension=php_mysqli.dll
-;extension=php_pdo_mysql.dll 
+extension=php_mysqli.dll
+extension=php_pdo_mysql.dll 
 ```
 
 
