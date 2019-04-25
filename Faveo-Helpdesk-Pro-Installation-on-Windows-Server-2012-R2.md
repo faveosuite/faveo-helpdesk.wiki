@@ -95,6 +95,11 @@ curl.cainfo = "C:\Program Files\iis express\PHP\v7.1\cacert.pem"
 **Step 5(c):** Add the below line in your php.ini file
 ```
 zend_extension = "C:\Program Files\iis express\PHP\v7.1\ext\ioncube/ioncube_loader_win_7.1.dll"
+
+Uncomment the below MySQL extension's in php.ini file
+
+;extension=php_mysqli.dll
+;extension=php_pdo_mysql.dll 
 ```
 
 
