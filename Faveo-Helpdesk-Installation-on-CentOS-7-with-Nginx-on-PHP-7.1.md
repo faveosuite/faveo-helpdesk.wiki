@@ -262,6 +262,13 @@ crontab -u www-data -e
 service mariadb restart
 systemctl restart nginx.service php-fpm.service
 ```
+##ERROR: unable to bind listening socket for address '/opt/faveo/faveo-helpdesk/faveo_php
+If you get this error while run a command systemctl start php-fpm.service. 
+Then run a commands 
+```
+SELINUX=enforcing
+setenforce 0
+```
 Below command is to flush iptables. Use this command only if you made changes to iptables
 ```
 iptables -F
