@@ -105,6 +105,11 @@ Add below line to before Windows Extensions in vi /etc/php/7.1/apache2/php.ini a
 
 zend_extension = "/usr/lib/php/20160303/ioncube_loader_lin_7.1.so"
 ```
+Also Uncomment the below MySQL extension's in php.ini file
+
+extension=php_mysqli.dll
+extension=php_pdo_mysql.dll 
+```
 Save and exit.
 ```
 systemctl restart apache2.service
