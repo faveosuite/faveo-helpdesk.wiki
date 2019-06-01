@@ -225,7 +225,7 @@ C:\Windows\System32\cmd.exe
 
 Add following value in Argument :
 ```
-/c php "c:\inetpub\wwwroot\artisan" schedule:run
+/c php "c:\inetpub\wwwroot\faveo\artisan" schedule:run
 ```
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/9.jpg)
