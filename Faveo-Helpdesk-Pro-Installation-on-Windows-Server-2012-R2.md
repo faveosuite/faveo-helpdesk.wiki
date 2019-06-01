@@ -192,7 +192,7 @@ Open IIS and go to default website.
 
 Click on Basic Setting on the right pane. And set the path of root folder to following 
 ```
-C:\inetpub\wwwroot\public
+C:\inetpub\wwwroot\faveo\public
 ```
 
 ![](https://www.faveohelpdesk.com/user-manual/images/faveoinstallationwindows/6.jpg)
