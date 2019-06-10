@@ -1,6 +1,6 @@
 # Introduction
 
-This document will list steps on how to install **Faveo Helpdesk Community version v1.9.6** on a new **Ubuntu 16.04 LTS**.
+This document will list steps on how to install **Faveo Helpdesk Community version v1.9.6** on a new **Ubuntu 18.04 LTS**.
 
 We will install following dependencies in order to make Faveo Helpdesk work:
 - Nginx
