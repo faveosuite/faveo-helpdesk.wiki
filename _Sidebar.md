@@ -8,11 +8,8 @@
 * [Cron Job or any Job scheduler](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler)
 * [Faveo Helpdesk Installation on CentOS 7 with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-CentOS-7-with-Apache-on-PHP-7.1)
 * [Faveo Helpdesk Installation on CentOS 7 with Nginx on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-CentOS-7-with-Nginx-on-PHP-7.1)
-
-* [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Apache-on-PHP-7.1)
 * [Faveo Helpdesk Installation on Ubuntu 18.04 LTS with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-18.04-LTS-with-Apache-on-PHP-7.1)
 * [Faveo Helpdesk Installation on Ubuntu 18.04 LTS with Nginx on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-18.04-LTS-with-Nginx-on-PHP-7.1)
-* [Faveo Helpdesk Installation on Ubuntu 16.04 LTS with Nginx on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-16.04-LTS-with-Nginx-on-PHP-7.1)
 * [Faveo Helpdesk Installation on Debian 9 with Nginx on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Debian-9-with-Nginx-on-PHP-7.1)
 * [Faveo Helpdesk Installation on Debian 9 with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Debian-9-with-Apache-on-PHP-7.1)
 * [Migrating Faveo from one server to another](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Migrating-Faveo-from-one-server-to-another)
