@@ -1,8 +1,8 @@
 # Introduction
 
-This document will list steps on how to install **Faveo Helpdesk Community version v1.9.6** on a new **Ubuntu 18.04 LTS**.
+This document will list steps on how to install **Faveo Helpdesk** on a new **Ubuntu 18.04 LTS**.
 
-We will install following dependencies in order to make Faveo Helpdesk work:
+We will install the following dependencies in order to make Faveo Helpdesk work:
 - Nginx
 - PHP 7.1
 - PHP Extensions: listed in [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
@@ -12,12 +12,12 @@ We will install following dependencies in order to make Faveo Helpdesk work:
 
 Read the detailed list of [server requirement](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
 
-We are using vi editor throughout to open and edit file, you can use nano editor also
+We are using vi editor throughout to open and edit the file, you can use nano editor also
 
 ## Configure IP Tables
-Please note that you have to make changes in the iptables configurations. This allows to open ports that are necessary in Faveo installation.
+Please note that you have to make changes in the IPtables configurations. This allows opening ports that are necessary for Faveo installation.
 
-This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required.Mainly on local network server this step is required. If you are purchasing/renting server in a data centre this step might not be required.
+This is an **optional step**, If you are able to access your server remotely on Public IP. This step will not be required. Mainly on the local network server, this step is required. If you are purchasing/renting server in a data center this step might not be required.
 
 ```
 iptables -A INPUT -p tcp --dport 22 -m conntrack --ctstate NEW,ESTABLISHED -j ACCEPT
@@ -35,7 +35,7 @@ iptables -A OUTPUT -p tcp --sport 443 -m conntrack --ctstate ESTABLISHED -j ACCE
 
 **PS:**
 * You have to reset the firewall and iptables to your specifications
-* This step might vary for different data centres or cloud service providers, Please check with your hosting company on opening port number and correct settings
+* This step might vary for different data centers or cloud service providers, Please check with your hosting company on opening port number and correct settings
 ## Create a user for Faveo and update all the repos
 
 ```
@@ -57,7 +57,7 @@ apt-get update && apt-get upgrade
 
 ## Install Nginx,PHP, MySQL and PHP extensions
 
-In this step we install following
+In this step, we install the following
 * PHP
 * Required PHP Extension
 * Git
@@ -67,9 +67,9 @@ In this step we install following
 * Nginx
  
 
-## Installing Nginx,PHP, PHP extensions and MySQL
+## Installing Nginx, PHP, PHP extensions and MySQL
 ```
-sudo apt-get install -y nginx
+sudo apt-get install -y Nginx
 
 apt-get install git sl curl mlocate dos2unix bash-completion openssl  php7.1-xml php7.1-xsl php7.1-mbstring php7.1-readline php7.1-zip php7.1-mysql php7.1-phpdbg php7.1-interbase php7.1-sybase php7.1 php7.1-sqlite3 php7.1-tidy php7.1-opcache php7.1-pspell php7.1-json php7.1-xmlrpc php7.1-curl php7.1-ldap php7.1-bz2 php7.1-cgi php7.1-imap php7.1-cli php7.1-dba php7.1-dev php7.1-intl php7.1-fpm php7.1-recode php7.1-odbc php7.1-gmp php7.1-common php7.1-pgsql php7.1-bcmath php7.1-snmp php7.1-soap php7.1-mcrypt php7.1-gd php7.1-enchant libapache2-mod-php7.1 libphp7.1-embed && updatedb
 
@@ -123,16 +123,15 @@ Save and exit.
 
 
 ## Copy Faveo Help Desk from Github
-Faveo files can be manually uploaded to server or copied from Github, if you have access to Github account then use this step, else follow the next step
+Faveo files can be manually uploaded to the server or copied from Github, if you have access to Github account then use this step, else follow the next step
 
-Create a folder for Faveo and upload Faveo Help-Desk Community
+Create a folder for Faveo and upload Faveo Help-Desk Files
 ```
-mkdir -p /opt/faveo/faveo-helpdesk/ 
-git clone https://github.com/ladybirdweb/faveo-helpdesk.git /opt/faveo/faveo-helpdesk/
+mkdir -p /opt/faveo/faveo-helpdesk/
 ```
 
 ## OR Copy Faveo Help Desk via SSH
-In case you want to upload the Faveo files from your local system to your server and not use Github, then follow this step Download the Faveo zip file from our billing site https://www.faveohelpdesk.com Use a File transferring client like Filezilla, WinSCP to upload the files to our server directory. Open Filezilla and enter the root Credentials of the server and login.
+In case you want to upload the Faveo files from your local system to your server, then follow this step Download the Faveo zip file from our billing site https://www.faveohelpdesk.com Use a File transferring client like Filezilla, WinSCP to upload the files to our server directory. Open Filezilla and enter the root Credentials of the server and log in.
 
 Create a folder for faveo inside that in the path /opt/faveo/faveo-helpdesk/
 
