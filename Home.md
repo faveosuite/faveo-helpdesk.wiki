@@ -1,31 +1,7 @@
 Welcome to the Faveo Helpdesk wiki!
 
 **Installation and Upgrade Guide**
-* [GUI Install Wizard](https://github.com/ladybirdweb/faveo-helpdesk/wiki/GUI-Install-Wizard)
-* [Manual Install](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Manual-Install)
-* [CLI Install](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-via-CLI)
-* [Server Requirements](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Server-Requirements)
-* [Installation with Apache](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installation-with-Apache-2.4)
-* [Installation with cPanel](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Installation-with-cPanel)
-* [Cron Job or any Job scheduler](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Cron-Job-or-any-Job-scheduler)
-* [Faveo Helpdesk Installation on CentOS 7 with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-CentOS-7-with-Apache-on-PHP-7.1)
-* [Faveo Helpdesk Installation on CentOS 7 with Nginx on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-CentOS-7-with-Nginx-on-PHP-7.1)
-* [Faveo Helpdesk Installation on Ubuntu 18.04 LTS with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-18.04-LTS-with-Apache-on-PHP-7.1)
-* [Faveo Helpdesk Installation on Ubuntu 18.04 LTS with Nginx on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Ubuntu-18.04-LTS-with-Nginx-on-PHP-7.1)
-* [Faveo Helpdesk Installation on Debian 9 with Nginx on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Debian-9-with-Nginx-on-PHP-7.1)
-* [Faveo Helpdesk Installation on Debian 9 with Apache on PHP 7.1](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Installation-on-Debian-9-with-Apache-on-PHP-7.1)
-* [Migrating Faveo from one server to another](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Migrating-Faveo-from-one-server-to-another)
-* [Configuration of Redis with Faveo](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Configuration-of-Redis-with-Faveo)
-* [Install and configure Redis, Supervisor and Worker for Faveo on Ubuntu 16.04](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-Redis,-Supervisor-and-Worker-for-Faveo-on-Ubuntu-16.04)
-* [Install Let’s Encrypt SSL on CentOS 7 Running Apache Web Server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Let%E2%80%99s-Encrypt-SSL-on-CentOS-7-Running-Apache-Web-Server)
-* [Install and configure a simple mail server for sending mails using PHP mail function in Faveo on Ubuntu 16.04 server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-a-simple-mail-server-for-sending-mails-using-PHP-mail-function-in-Faveo-on-Ubuntu-16.04-server)
-* [Install and configure Redis, Supervisor and Worker for Faveo on Centos 7](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-Redis,-Supervisor-and-Worker-for-Faveo-on-Centos-7)
-* [Install and configure a simple mail server for sending mails using PHP mail function in Faveo on Centos 7 server](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-and-configure-a-simple-mail-server-for-sending-mails-using-PHP-mail-function-in-Faveo-on-Centos-7-server)
-* [Faveo Helpdesk Pro Installation on Windows Server 2012 R2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-Helpdesk-Pro-Installation-on-Windows-Server-2012-R2)
-* [Install Active Directory Domain Services in Windows Server 2012 R2](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Active-Directory-Domain-Services-in-Windows-Server-2012-R2)
-* [Install Faveo Helpdesk Community on Centos, Ubuntu or Debian Using Script](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Install-Faveo-Helpdesk-on-CentOS-Linux-7-(Core),-Ubuntu-18.04.1-LTS,-Ubuntu-16.04.5-LTS-or-Debian-GNU-Linux-9.5-(stretch)-Using-Script)
-* [Set up automatic backup for Faveo-Helpdesk](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Automatic-Backup-For-Faveo-Helpdesk)
-
+Faveo installation guide is available [here] (https://docs.faveohelpdesk.com/)
 
 **Administrator's Guide**
 * [Faveo File Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-File-Storage)
