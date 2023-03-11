@@ -1,7 +1,8 @@
 Welcome to the Faveo Helpdesk wiki!
 
 **Installation and Upgrade Guide**
-Faveo installation guide is available [here] (https://docs.faveohelpdesk.com/)
+
+Faveo installation guide is available [here](https://docs.faveohelpdesk.com)
 
 **Administrator's Guide**
 * [Faveo File Storage](https://github.com/ladybirdweb/faveo-helpdesk/wiki/Faveo-File-Storage)
